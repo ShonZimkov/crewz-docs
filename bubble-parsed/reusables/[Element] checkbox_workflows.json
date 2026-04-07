@@ -1,0 +1,49 @@
+[
+  {
+    "id": "bTlNJ0",
+    "type": "ButtonClicked",
+    "name": "bTlMy0",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTlMn0"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTlMy0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTlNV0",
+    "type": "ButtonClicked",
+    "name": "bTlMy0",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_false",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTlMn0"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTlMy0"
+    },
+    "actionCount": 2
+  }
+]

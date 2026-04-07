@@ -1,0 +1,327 @@
+{
+  "id": "participation_to_an_event",
+  "name": "Trip",
+  "display": "Trip",
+  "fields": {
+    "date_date": {
+      "display": "Date - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "name_text": {
+      "display": "Name - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "time_date": {
+      "display": "Time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "owner_user": {
+      "display": "Owner",
+      "value": "user"
+    },
+    "tz_id_text": {
+      "display": "TZ ID",
+      "value": "text",
+      "deleted": false
+    },
+    "charge_text": {
+      "display": "Charge - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "to_time_text": {
+      "display": "To Time - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "tz_short_text": {
+      "display": "TZ short",
+      "value": "text",
+      "deleted": false
+    },
+    "charges_number": {
+      "display": "Charges - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "from_time_text": {
+      "display": "From Time - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "detour_time_date": {
+      "display": "Detour Time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "detour_time_text": {
+      "display": "Detour Time - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "giving_time_date": {
+      "display": "giving time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "origin_text_text": {
+      "display": "Origin Text (Display)",
+      "value": "text"
+    },
+    "to_time_api_date": {
+      "display": "Destination end time",
+      "value": "date"
+    },
+    "eta_end_time_date": {
+      "display": "ETA End Time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "address_label_text": {
+      "display": "Origin Tag - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "cancel_reason_text": {
+      "display": "Cancel Reason - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "detour_time_number": {
+      "display": "Detour Time - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "duplicate__boolean": {
+      "display": "Duplicate?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "free_ride__boolean": {
+      "display": "Free Ride?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "from_time_api_date": {
+      "display": "Destination Start time ",
+      "value": "date"
+    },
+    "is_cancel__boolean": {
+      "display": "Is cancel?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "rider_price_number": {
+      "display": "Price - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "round_trip_boolean": {
+      "display": "Round trip",
+      "value": "boolean",
+      "default_val": false
+    },
+    "detour_time1_number": {
+      "display": "Detour time - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "eta_start_time_date": {
+      "display": "ETA Start Time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "phone_number_number": {
+      "display": "Phone Number - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "return_trip_boolean": {
+      "display": "Return Trip",
+      "value": "boolean",
+      "default_val": false
+    },
+    "to_time_option_time": {
+      "display": "To TIme - deleted",
+      "value": "option.time",
+      "deleted": true
+    },
+    "destination_tag_text": {
+      "display": "Destination Tag - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "from_time_option_time": {
+      "display": "From Time - deleted",
+      "value": "option.time",
+      "deleted": true
+    },
+    "tz_destination_id_text": {
+      "display": "TZ Destination ID",
+      "value": "text",
+      "deleted": false
+    },
+    "return_to_time_api_date": {
+      "display": "Return to time API - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "flexible_pickup__boolean": {
+      "display": "Flexible Pickup?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "riding_pref_custam__text": {
+      "display": "Riding pref custom  - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "open_to_uber_lyft_boolean": {
+      "display": "Open to Uber/Lyft - deleted",
+      "value": "boolean",
+      "deleted": true
+    },
+    "origin_geographic_address": {
+      "display": "Origin",
+      "value": "geographic_address"
+    },
+    "return_address_label_text": {
+      "display": "Return Address Label",
+      "value": "text",
+      "deleted": true
+    },
+    "tz_destination_short_text": {
+      "display": "TZ Destination short",
+      "value": "text",
+      "deleted": false
+    },
+    "matched_trips_count_number": {
+      "display": "Matched Trips Count",
+      "value": "number"
+    },
+    "return_address_label1_text": {
+      "display": "Return Address Label - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "return_from_time_api__date": {
+      "display": "Return from time API  - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "return_to_time_option_time": {
+      "display": "Return to Time - deleted",
+      "value": "option.time",
+      "deleted": true
+    },
+    "trip_time__seconds__number": {
+      "display": "Trip Duration (Seconds)",
+      "value": "number"
+    },
+    "attached_event_custom_event": {
+      "display": "Attached Event",
+      "value": "custom.event"
+    },
+    "return_from_time_option_time": {
+      "display": "Return From Time - deleted",
+      "value": "option.time",
+      "deleted": true
+    },
+    "status_option_status_of_trip": {
+      "display": "Trip status",
+      "value": "option.status_of_trip",
+      "default_val": "pending"
+    },
+    "og_trip_of_recurring__boolean": {
+      "display": "OG Trip of Recurring? - deleted",
+      "value": "boolean",
+      "deleted": true
+    },
+    "attached_event___from__boolean": {
+      "display": "Attached Event - From? - deleted",
+      "value": "boolean",
+      "deleted": true
+    },
+    "destination_geographic_address": {
+      "display": "Destination",
+      "value": "geographic_address"
+    },
+    "number_to_be_ordered_by_number": {
+      "display": "Number to be ordered by - deleted",
+      "value": "number",
+      "deleted": true,
+      "default_val": 0
+    },
+    "destination_text__display__text": {
+      "display": "Destination Text (Display)",
+      "value": "text"
+    },
+    "origin_location_custom_location": {
+      "display": "Origin Location - deleted",
+      "value": "custom.location",
+      "deleted": true
+    },
+    "show_in_option_riding_preference": {
+      "display": "Show in",
+      "value": "option.riding_preference"
+    },
+    "return_address_geographic_address": {
+      "display": "Return Address - deleted",
+      "value": "geographic_address",
+      "deleted": true
+    },
+    "notification_24h_scheduled_id_text": {
+      "display": "Notification 24H Scheduled ID - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "destination_location_custom_location": {
+      "display": "Destination Location - deleted",
+      "value": "custom.location",
+      "deleted": true
+    },
+    "event_instance_custom_event_instance": {
+      "display": "Event Instance",
+      "value": "custom.event_instance"
+    },
+    "recurring_trip_custom_recurring_trip": {
+      "display": "Recurring Trip - deleted",
+      "value": "custom.recurring_trip",
+      "deleted": true
+    },
+    "riding_pref_option_riding_preference": {
+      "display": "Riding Pref",
+      "value": "option.riding_preference"
+    },
+    "attached_event_case_option_os_event_trip": {
+      "display": "Attached Event Case",
+      "value": "option.os_event_trip"
+    },
+    "offers_list_custom_offers_for_participation": {
+      "display": "offers",
+      "value": "list.custom.offers_for_participation"
+    },
+    "parent_recurring_series_custom_recurring_trip": {
+      "display": "Parent Recurring Series",
+      "value": "custom.recurring_trip"
+    },
+    "privacy_settings_option_trip_privacy_settings": {
+      "display": "Privacy Settings",
+      "value": "option.trip_privacy_settings",
+      "default_val": "public"
+    },
+    "visible_to_organizations_list_custom_organization": {
+      "display": "Visible to Organizations - deleted",
+      "value": "list.custom.organization",
+      "deleted": true
+    },
+    "related_rider_or_driver_custom_participation_to_an_event": {
+      "display": "Related rider or driver",
+      "value": "custom.participation_to_an_event"
+    }
+  },
+  "privacy_rules": {}
+}

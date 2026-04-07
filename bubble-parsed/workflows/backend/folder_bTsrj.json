@@ -1,0 +1,529 @@
+[
+  {
+    "id": "bTsrp",
+    "name": "edit event related trips",
+    "type": "APIEvent",
+    "folder": "bTsrj",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "event",
+        "value": "custom.event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "text address",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "destination_geographic_address",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "address_geographic_address",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.event",
+                  "event_id": "bTsrk",
+                  "param_id": "event",
+                  "param_name": "event"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "destination_text__display__text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTsrk",
+                      "param_id": "text address",
+                      "param_name": "text address"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "attached_event_custom_event",
+                  "value": {
+                    "properties": {
+                      "btype_id": "custom.event",
+                      "event_id": "bTsrk",
+                      "param_id": "event",
+                      "param_name": "event"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "equals"
+                },
+                "1": {
+                  "key": "attached_event_case_option_os_event_trip",
+                  "value": {
+                    "properties": {
+                      "option_set": "option.os_event_trip",
+                      "option_value": "to_event"
+                    },
+                    "type": "OneOptionValue",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "equals"
+                }
+              },
+              "type_to_find": "custom.participation_to_an_event"
+            },
+            "type": "Search"
+          },
+          "type_to_change": "custom.participation_to_an_event"
+        },
+        "type": "ChangeListOfThings",
+        "id": "bTsrq",
+        "name": "Make changes to a list of Trips...(To Event)"
+      },
+      "1": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "origin_geographic_address",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "address_geographic_address",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.event",
+                  "event_id": "bTsrk",
+                  "param_id": "event",
+                  "param_name": "event"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "origin_text_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTsrk",
+                      "param_id": "text address",
+                      "param_name": "text address"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "attached_event_custom_event",
+                  "value": {
+                    "properties": {
+                      "btype_id": "custom.event",
+                      "event_id": "bTsrk",
+                      "param_id": "event",
+                      "param_name": "event"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "equals"
+                },
+                "1": {
+                  "key": "attached_event_case_option_os_event_trip",
+                  "value": {
+                    "properties": {
+                      "option_set": "option.os_event_trip",
+                      "option_value": "form_event"
+                    },
+                    "type": "OneOptionValue",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "equals"
+                }
+              },
+              "type_to_find": "custom.participation_to_an_event"
+            },
+            "type": "Search"
+          },
+          "type_to_change": "custom.participation_to_an_event"
+        },
+        "type": "ChangeListOfThings",
+        "id": "bTsrv",
+        "name": "Make changes to a list of Trips...(From Event)"
+      }
+    }
+  },
+  {
+    "id": "bTsyg1",
+    "name": "edit event searchable text",
+    "type": "APIEvent",
+    "folder": "bTsrj",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "event",
+        "value": "custom.event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "searchable_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "arbitrary_text": {
+                        "entries": {
+                          "0": "",
+                          "1": {
+                            "next": {
+                              "type": "Message",
+                              "name": "to_lowercase",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "arbitrary_text": {
+                                "entries": {
+                                  "0": "",
+                                  "1": {
+                                    "next": {
+                                      "type": "Message",
+                                      "name": "name_text",
+                                      "is_slidable": false
+                                    },
+                                    "properties": {
+                                      "btype_id": "custom.event",
+                                      "event_id": "bTsyb1",
+                                      "param_id": "event",
+                                      "param_name": "event"
+                                    },
+                                    "type": "APIEventParameter",
+                                    "is_slidable": false
+                                  },
+                                  "2": " ",
+                                  "3": {
+                                    "next": {
+                                      "type": "Message",
+                                      "name": "venue_name_text",
+                                      "is_slidable": false
+                                    },
+                                    "properties": {
+                                      "btype_id": "custom.event",
+                                      "event_id": "bTsyb1",
+                                      "param_id": "event",
+                                      "param_name": "event"
+                                    },
+                                    "type": "APIEventParameter",
+                                    "is_slidable": false
+                                  },
+                                  "4": ""
+                                },
+                                "type": "TextExpression"
+                              }
+                            },
+                            "type": "ArbitraryText"
+                          },
+                          "2": " ",
+                          "3": {
+                            "next": {
+                              "type": "Message",
+                              "name": "to_lowercase",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "arbitrary_text": {
+                                "entries": {
+                                  "0": "",
+                                  "1": {
+                                    "next": {
+                                      "next": {
+                                        "type": "Message",
+                                        "name": "formatted_address",
+                                        "is_slidable": false
+                                      },
+                                      "type": "Message",
+                                      "name": "address_geographic_address",
+                                      "is_slidable": false
+                                    },
+                                    "properties": {
+                                      "btype_id": "custom.event",
+                                      "event_id": "bTsyb1",
+                                      "param_id": "event",
+                                      "param_name": "event"
+                                    },
+                                    "type": "APIEventParameter",
+                                    "is_slidable": false
+                                  },
+                                  "2": " ",
+                                  "3": {
+                                    "next": {
+                                      "next": {
+                                        "properties": {
+                                          "component_to_extract": "city"
+                                        },
+                                        "type": "Message",
+                                        "name": "extract_from_address",
+                                        "is_slidable": true
+                                      },
+                                      "type": "Message",
+                                      "name": "address_geographic_address",
+                                      "is_slidable": false
+                                    },
+                                    "properties": {
+                                      "btype_id": "custom.event",
+                                      "event_id": "bTsyb1",
+                                      "param_id": "event",
+                                      "param_name": "event"
+                                    },
+                                    "type": "APIEventParameter",
+                                    "is_slidable": false
+                                  },
+                                  "4": " ",
+                                  "5": {
+                                    "next": {
+                                      "next": {
+                                        "properties": {
+                                          "component_to_extract": "country"
+                                        },
+                                        "type": "Message",
+                                        "name": "extract_from_address",
+                                        "is_slidable": true
+                                      },
+                                      "type": "Message",
+                                      "name": "address_geographic_address",
+                                      "is_slidable": false
+                                    },
+                                    "properties": {
+                                      "btype_id": "custom.event",
+                                      "event_id": "bTsyb1",
+                                      "param_id": "event",
+                                      "param_name": "event"
+                                    },
+                                    "type": "APIEventParameter",
+                                    "is_slidable": false
+                                  },
+                                  "6": " ",
+                                  "7": {
+                                    "next": {
+                                      "next": {
+                                        "properties": {
+                                          "component_to_extract": "state"
+                                        },
+                                        "type": "Message",
+                                        "name": "extract_from_address",
+                                        "is_slidable": true
+                                      },
+                                      "type": "Message",
+                                      "name": "address_geographic_address",
+                                      "is_slidable": false
+                                    },
+                                    "properties": {
+                                      "btype_id": "custom.event",
+                                      "event_id": "bTsyb1",
+                                      "param_id": "event",
+                                      "param_name": "event"
+                                    },
+                                    "type": "APIEventParameter",
+                                    "is_slidable": false
+                                  },
+                                  "8": ""
+                                },
+                                "type": "TextExpression"
+                              }
+                            },
+                            "type": "ArbitraryText"
+                          },
+                          "4": " ",
+                          "5": {
+                            "next": {
+                              "type": "Message",
+                              "name": "to_lowercase",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "arbitrary_text": {
+                                "entries": {
+                                  "0": "",
+                                  "1": {
+                                    "next": {
+                                      "next": {
+                                        "properties": {
+                                          "content": {
+                                            "entries": {
+                                              "0": {
+                                                "next": {
+                                                  "type": "Message",
+                                                  "name": "tag_text",
+                                                  "is_slidable": false
+                                                },
+                                                "type": "InjectedValue",
+                                                "is_slidable": false
+                                              }
+                                            },
+                                            "type": "TextExpression"
+                                          },
+                                          "delimiter": {
+                                            "entries": {
+                                              "0": " "
+                                            },
+                                            "type": "TextExpression"
+                                          }
+                                        },
+                                        "type": "Message",
+                                        "name": "format_as_text",
+                                        "is_slidable": true
+                                      },
+                                      "type": "Message",
+                                      "name": "tags_list_custom_event_category",
+                                      "is_slidable": false
+                                    },
+                                    "properties": {
+                                      "btype_id": "custom.event",
+                                      "event_id": "bTsyb1",
+                                      "param_id": "event",
+                                      "param_name": "event"
+                                    },
+                                    "type": "APIEventParameter",
+                                    "is_slidable": false
+                                  },
+                                  "2": ""
+                                },
+                                "type": "TextExpression"
+                              }
+                            },
+                            "type": "ArbitraryText"
+                          },
+                          "6": " ",
+                          "7": {
+                            "next": {
+                              "type": "Message",
+                              "name": "to_lowercase",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "arbitrary_text": {
+                                "entries": {
+                                  "0": "",
+                                  "1": {
+                                    "next": {
+                                      "type": "Message",
+                                      "name": "organizer_text",
+                                      "is_slidable": false
+                                    },
+                                    "properties": {
+                                      "btype_id": "custom.event",
+                                      "event_id": "bTsyb1",
+                                      "param_id": "event",
+                                      "param_name": "event"
+                                    },
+                                    "type": "APIEventParameter",
+                                    "is_slidable": false
+                                  },
+                                  "2": ""
+                                },
+                                "type": "TextExpression"
+                              }
+                            },
+                            "type": "ArbitraryText"
+                          },
+                          "8": ""
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "ArbitraryText"
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.event",
+              "event_id": "bTsyb1",
+              "param_id": "event",
+              "param_name": "event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTsyh1"
+      }
+    }
+  }
+]

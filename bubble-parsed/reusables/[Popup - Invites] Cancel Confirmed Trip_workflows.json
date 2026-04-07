@@ -1,0 +1,129 @@
+[
+  {
+    "id": "bThtj2",
+    "type": "ButtonClicked",
+    "name": "bThsu2",
+    "properties": {
+      "element_id": "bThsu2"
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bThtq2",
+    "type": "ButtonClicked",
+    "name": "bThsv2",
+    "properties": {
+      "element_id": "bThsv2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bThuN2",
+    "type": "CustomEvent",
+    "name": "bThuN2",
+    "properties": {
+      "event_name": "open popup",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bThuO2",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bThur2",
+    "type": "CustomEvent",
+    "name": "bThur2",
+    "properties": {
+      "event_name": "send message",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bTgdl0",
+          "param_name": "to user"
+        },
+        "1": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTghD0",
+          "param_name": "content"
+        },
+        "2": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bTmFJ0",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 6
+  },
+  {
+    "id": "bThvK2",
+    "type": "CustomEvent",
+    "name": "bThvK2",
+    "properties": {
+      "event_name": "cancel confirmed trip",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bThvQ2",
+          "param_name": "offer"
+        },
+        "1": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTnew0",
+          "param_name": "reason"
+        },
+        "2": {
+          "is_list": false,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bTnfD0",
+          "param_name": "user"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTmJK0",
+    "type": "CustomEvent",
+    "name": "bTmJK0",
+    "properties": {
+      "event_name": "find conversation",
+      "parameters": {
+        "0": {
+          "is_list": true,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bTmJL0",
+          "param_name": "participants"
+        }
+      },
+      "return_types": {
+        "0": {
+          "display": "conversation",
+          "is_list": false,
+          "btype_id": "custom.conversation",
+          "optional": false,
+          "return_id": "bTmJW0"
+        }
+      }
+    },
+    "actionCount": 4
+  }
+]

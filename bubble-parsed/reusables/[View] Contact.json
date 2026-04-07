@@ -1,0 +1,19 @@
+{
+  "id": "bTzla",
+  "name": "[View] Contact",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "background_style": "none",
+    "min_width_px": 0,
+    "default_width": 480,
+    "min_height_px": 600,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 1,
+  "workflowCount": 1
+}

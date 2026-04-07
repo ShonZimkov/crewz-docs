@@ -1,0 +1,80 @@
+{
+  "id": "bTGbC",
+  "name": "index",
+  "properties": {
+    "height": 1000,
+    "left": 0,
+    "top": 0,
+    "width": 1080,
+    "meta_description": {
+      "entries": {
+        "0": ""
+      },
+      "type": "TextExpression"
+    },
+    "title": {
+      "entries": {
+        "0": "",
+        "1": {
+          "next": {
+            "type": "Message",
+            "name": "text",
+            "is_slidable": false
+          },
+          "properties": {
+            "option_set": "option.app_data",
+            "option_value": "app_name"
+          },
+          "type": "OptionValue",
+          "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+        },
+        "2": ""
+      },
+      "type": "TextExpression"
+    },
+    "repeat_background_horizontal": true,
+    "repeat_background_vertical": true,
+    "row_gap": 40,
+    "use_gap": false,
+    "unique_id": {
+      "entries": {
+        "0": "index_page"
+      },
+      "type": "TextExpression"
+    },
+    "native_app": false,
+    "html_header": {
+      "entries": {
+        "0": "<style>\ndiv#calender_id {\n    height: 450px !important;\n    overflow: hidden !important;\n}\n</style>"
+      },
+      "type": "TextExpression"
+    },
+    "min_width_px": 0,
+    "preset_width": "custom",
+    "default_width": 1080,
+    "new_responsive": true,
+    "wf_folder_list": {
+      "bTUhh": "Navigation",
+      "bTsjV": "Analytics",
+      "bTvrG": "Overlay first time visit popup",
+      "bTzkF": "Ski Resort",
+      "bUBqL": "Loading",
+      "bTebF3": "Create car pool"
+    },
+    "element_version": 5,
+    "backdrop_bgcolor": "var(--color_bTHBQ_default)",
+    "container_layout": "column",
+    "page_breakpoints": {
+      "custom_bTHCl": true,
+      "custom_bTjMF": true,
+      "built-in-mobile": true,
+      "built-in-tablet": true,
+      "built-in-desktop": true,
+      "built-in-mobile-landing": true
+    },
+    "container_vert_alignment": "flex-start",
+    "backdrop_background_style": "bgcolor"
+  },
+  "elementCount": 8,
+  "workflowCount": 13
+}

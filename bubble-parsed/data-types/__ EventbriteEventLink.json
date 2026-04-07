@@ -1,0 +1,32 @@
+{
+  "id": "___eventbriteeventlink",
+  "name": "📢 EventbriteEventLink",
+  "display": "📢 EventbriteEventLink",
+  "fields": {
+    "event_name_text": {
+      "display": "Event Name",
+      "value": "text"
+    },
+    "event_brite_id_text": {
+      "display": "Event Brite ID",
+      "value": "text"
+    },
+    "organization_id_text": {
+      "display": "Organization ID",
+      "value": "text"
+    },
+    "event_start_date_date": {
+      "display": "Event Start Date",
+      "value": "date"
+    },
+    "crewz_enabled__boolean": {
+      "display": "Crewz Enabled?",
+      "value": "boolean"
+    },
+    "crewz_event_custom_event": {
+      "display": "Crewz Event",
+      "value": "custom.event"
+    }
+  },
+  "privacy_rules": {}
+}

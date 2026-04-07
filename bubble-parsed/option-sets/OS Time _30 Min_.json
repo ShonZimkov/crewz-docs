@@ -1,0 +1,13 @@
+{
+  "id": "time",
+  "name": "OS Time (30 Min)",
+  "display": "OS Time (30 Min)",
+  "attributes": {
+    "order": {
+      "display": "Order",
+      "value": "number",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

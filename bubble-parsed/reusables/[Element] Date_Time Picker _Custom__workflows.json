@@ -1,0 +1,32 @@
+[
+  {
+    "id": "bTvxG",
+    "type": "ConditionTrue",
+    "name": "bTvxG",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.trigger_change__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTtmE0"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTvxZ",
+    "type": "InputChanged",
+    "name": "bTtlr0",
+    "properties": {
+      "element_id": "bTtlr0"
+    },
+    "actionCount": 1
+  }
+]

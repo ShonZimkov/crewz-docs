@@ -1,0 +1,28 @@
+{
+  "id": "os_header",
+  "name": "OS Header",
+  "display": "OS Header",
+  "attributes": {
+    "show_logo_": {
+      "display": "Show Logo?",
+      "value": "boolean",
+      "creation_source": "editor"
+    },
+    "middle_text": {
+      "display": "Middle Text",
+      "value": "text",
+      "creation_source": "editor"
+    },
+    "default_back_": {
+      "display": "Default Back?",
+      "value": "boolean",
+      "creation_source": "editor"
+    },
+    "show_notification_icon_": {
+      "display": "Show Notification Icon?",
+      "value": "boolean",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

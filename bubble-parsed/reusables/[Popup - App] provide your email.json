@@ -1,0 +1,27 @@
+{
+  "id": "bTluD1",
+  "name": "[Popup - App] provide your email",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "floating_reference": "top",
+    "element_type": "FloatingGroup",
+    "bgcolor": "var(--color_bTglR_default)",
+    "row_gap": 20,
+    "use_gap": true,
+    "padding_top": 0,
+    "min_width_px": 300,
+    "padding_left": 0,
+    "default_width": 200,
+    "min_height_px": 600,
+    "padding_right": 0,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web",
+    "container_vert_alignment": "center",
+    "floating_reference_horizontal_resp": "center"
+  },
+  "elementCount": 1,
+  "workflowCount": 4
+}

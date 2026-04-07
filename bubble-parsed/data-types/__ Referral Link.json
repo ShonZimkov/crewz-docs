@@ -1,0 +1,37 @@
+{
+  "id": "referral_link",
+  "name": "💰 Referral Link",
+  "display": "💰 Referral Link",
+  "fields": {
+    "token_text": {
+      "display": "Token",
+      "value": "text"
+    },
+    "destination_id_text": {
+      "display": "Destination ID",
+      "value": "text"
+    },
+    "destination_url_text": {
+      "display": "Destination URL",
+      "value": "text"
+    },
+    "destination_kind_text": {
+      "display": "Destination Kind - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "owner___referrer_user": {
+      "display": "Owner - Referrer",
+      "value": "user"
+    },
+    "source_type__ski__text": {
+      "display": "Source Type (Ski)",
+      "value": "text"
+    },
+    "os_destination_kind_option____os_referral_link_destination": {
+      "display": "OS Destination Kind",
+      "value": "option.___os_referral_link_destination"
+    }
+  },
+  "privacy_rules": {}
+}

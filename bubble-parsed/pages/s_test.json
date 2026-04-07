@@ -1,0 +1,28 @@
+{
+  "id": "bTeKI4",
+  "name": "s_test",
+  "properties": {
+    "height": 767,
+    "width": 1080,
+    "title": {
+      "entries": {
+        "0": "Framilies Events"
+      },
+      "type": "TextExpression"
+    },
+    "fixed_width": true,
+    "min_width_px": 0,
+    "default_width": 1080,
+    "min_height_px": 767,
+    "new_responsive": true,
+    "wf_folder_list": {
+      "bTxvr": "Domain verifier",
+      "bTwzL0": "Google Auth"
+    },
+    "element_version": 5,
+    "container_layout": "column",
+    "responsive_version": 1
+  },
+  "elementCount": 13,
+  "workflowCount": 20
+}

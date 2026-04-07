@@ -1,0 +1,33 @@
+{
+  "id": "report",
+  "name": "Report",
+  "display": "Report",
+  "fields": {
+    "reason_text": {
+      "display": "Reason - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "reported_user": {
+      "display": "Reported",
+      "value": "user"
+    },
+    "reporter_user": {
+      "display": "Reporter",
+      "value": "user"
+    },
+    "additional_information_text": {
+      "display": "Additional Information",
+      "value": "text"
+    },
+    "reason_option_os_report_reason": {
+      "display": "Reason",
+      "value": "option.os_report_reason"
+    },
+    "saved_last_10_messages_list_custom_message": {
+      "display": "Saved last 10 messages",
+      "value": "list.custom.message"
+    }
+  },
+  "privacy_rules": {}
+}

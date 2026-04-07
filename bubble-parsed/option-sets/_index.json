@@ -1,0 +1,187 @@
+[
+  {
+    "id": "app_data",
+    "name": "OS App Data",
+    "optionCount": 0
+  },
+  {
+    "id": "time",
+    "name": "OS Time (30 Min)",
+    "optionCount": 0
+  },
+  {
+    "id": "os_faq",
+    "name": "OS FAQ",
+    "optionCount": 0
+  },
+  {
+    "id": "os_cards",
+    "name": "OS Card",
+    "optionCount": 0
+  },
+  {
+    "id": "os_header",
+    "name": "OS Header",
+    "optionCount": 0
+  },
+  {
+    "id": "os_currency",
+    "name": "OS currency",
+    "optionCount": 0
+  },
+  {
+    "id": "os_log_types",
+    "name": "OS Log Types",
+    "optionCount": 0
+  },
+  {
+    "id": "os_user_role",
+    "name": "OS User Role",
+    "optionCount": 0
+  },
+  {
+    "id": "calendar_type",
+    "name": "OS Calendar Type",
+    "optionCount": 0
+  },
+  {
+    "id": "os_admin_menu",
+    "name": "OS Admin Menu",
+    "optionCount": 0
+  },
+  {
+    "id": "os_event_trip",
+    "name": "OS Event Trip",
+    "optionCount": 0
+  },
+  {
+    "id": "os_event_type",
+    "name": "OS Event Type",
+    "optionCount": 0
+  },
+  {
+    "id": "os_navigation",
+    "name": "OS Navigation Pages",
+    "optionCount": 0
+  },
+  {
+    "id": "os_time_input",
+    "name": "OS Time (15 Min)",
+    "optionCount": 0
+  },
+  {
+    "id": "os_trip_rating",
+    "name": "OS Trip Rating",
+    "optionCount": 0
+  },
+  {
+    "id": "status_of_trip",
+    "name": "OS Status of Trip",
+    "optionCount": 0
+  },
+  {
+    "id": "os_faq_category",
+    "name": "OS FAQ category",
+    "optionCount": 0
+  },
+  {
+    "id": "os_tag_category",
+    "name": "OS Tag Category",
+    "optionCount": 0
+  },
+  {
+    "id": "status_of_offer",
+    "name": "OS Status of offer",
+    "optionCount": 0
+  },
+  {
+    "id": "os_referral_kind",
+    "name": "💰 OS Referral Reward Kind",
+    "optionCount": 0
+  },
+  {
+    "id": "os_report_reason",
+    "name": "OS Report Reason",
+    "optionCount": 0
+  },
+  {
+    "id": "organization_type",
+    "name": "Organization Type",
+    "optionCount": 0
+  },
+  {
+    "id": "os_account_status",
+    "name": "OS Account Status",
+    "optionCount": 0
+  },
+  {
+    "id": "riding_preference",
+    "name": "OS Riding Preference",
+    "optionCount": 0
+  },
+  {
+    "id": "os_referral_status",
+    "name": "💰 OS Referral Status",
+    "optionCount": 0
+  },
+  {
+    "id": "os_days_of_the_week",
+    "name": "OS Days of the week",
+    "optionCount": 0
+  },
+  {
+    "id": "os_transaction_type",
+    "name": "OS Transaction Type",
+    "optionCount": 0
+  },
+  {
+    "id": "os_info_bottom_popup",
+    "name": "OS Info Bottom Popup",
+    "optionCount": 0
+  },
+  {
+    "id": "os_notification_type",
+    "name": "OS Notification Type",
+    "optionCount": 0
+  },
+  {
+    "id": "os_menu_settings_tabs",
+    "name": "OS Menu Settings tabs",
+    "optionCount": 0
+  },
+  {
+    "id": "os_registration_steps",
+    "name": "OS Registration Steps",
+    "optionCount": 0
+  },
+  {
+    "id": "os_transaction_status",
+    "name": "OS Transaction Status",
+    "optionCount": 0
+  },
+  {
+    "id": "trip_privacy_settings",
+    "name": "Trip Privacy Settings",
+    "optionCount": 0
+  },
+  {
+    "id": "os_how_it_works_images",
+    "name": "OS How it works images",
+    "optionCount": 0
+  },
+  {
+    "id": "___event_outreach_status",
+    "name": "📢 Event Outreach Status",
+    "optionCount": 0
+  },
+  {
+    "id": "os_referral_qualifying_event",
+    "name": "💰 OS Referral Qualifying Event",
+    "optionCount": 0
+  },
+  {
+    "id": "___os_referral_link_destination",
+    "name": "💰 OS Referral Link Destination",
+    "optionCount": 0
+  }
+]

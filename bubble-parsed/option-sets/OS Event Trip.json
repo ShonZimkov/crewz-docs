@@ -1,0 +1,13 @@
+{
+  "id": "os_event_trip",
+  "name": "OS Event Trip",
+  "display": "OS Event Trip",
+  "attributes": {
+    "case_number": {
+      "display": "Case Number",
+      "value": "number",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

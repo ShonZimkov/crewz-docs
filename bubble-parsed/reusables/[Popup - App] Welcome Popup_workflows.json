@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bTJob",
+    "type": "ButtonClicked",
+    "name": "bUBtQ",
+    "properties": {
+      "element_id": "bUBtQ"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBuN",
+    "type": "ButtonClicked",
+    "name": "bUBuF",
+    "properties": {
+      "element_id": "bUBuF"
+    },
+    "actionCount": 2
+  }
+]

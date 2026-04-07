@@ -1,0 +1,334 @@
+{
+  "bTGyy0": {
+    "properties": {
+      "height": 720,
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "zindex": 2,
+      "order": 1,
+      "row_gap": 32,
+      "use_gap": true,
+      "column_gap": 0,
+      "fit_height": true,
+      "margin_top": 100,
+      "margin_left": 20,
+      "margin_right": 20,
+      "single_width": false,
+      "margin_bottom": 100,
+      "single_height": false,
+      "min_height_css": "0px",
+      "horiz_alignment": "flex-start",
+      "container_layout": "column",
+      "container_horiz_alignment": "center"
+    },
+    "type": "Group",
+    "id": "bTGyM0",
+    "current_parent": "AAL.elements",
+    "default_name": "Group D",
+    "elements": {
+      "bTHDD": {
+        "properties": {
+          "height": 293,
+          "left": 330,
+          "top": 8,
+          "width": 420,
+          "zindex": 11,
+          "order": 2,
+          "row_gap": 24,
+          "use_gap": true,
+          "fit_height": true,
+          "padding_top": 24,
+          "padding_left": 24,
+          "single_width": false,
+          "max_width_css": "420px",
+          "min_width_css": "0px",
+          "padding_right": 24,
+          "single_height": false,
+          "min_height_css": "0px",
+          "padding_bottom": 24,
+          "vert_alignment": "flex-start",
+          "horiz_alignment": "center",
+          "container_layout": "column",
+          "collapse_when_hidden": true,
+          "container_vert_alignment": "center"
+        },
+        "type": "Group",
+        "id": "bTGyf0",
+        "current_parent": "bTJfJ1.elements",
+        "default_name": "Group D",
+        "elements": {
+          "bTGzJ0": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": "Confirm"
+                },
+                "type": "TextExpression"
+              },
+              "height": 45,
+              "left": 16,
+              "top": 227,
+              "width": 150,
+              "zindex": 6,
+              "order": 2,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "48px",
+              "horiz_alignment": "flex-start"
+            },
+            "type": "Button",
+            "id": "bTGyw0",
+            "current_parent": "bTJXL0.elements",
+            "default_name": "Button B",
+            "style": "Button_filled_light_primary_",
+            "order": 4
+          },
+          "bTJXs0": {
+            "properties": {
+              "height": 171,
+              "left": 0,
+              "top": 0,
+              "width": 432,
+              "zindex": 7,
+              "order": 1,
+              "row_gap": 24,
+              "use_gap": true,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "0px",
+              "horiz_alignment": "stretch",
+              "container_layout": "column"
+            },
+            "type": "Group",
+            "id": "bTGyg0",
+            "default_name": "Group D",
+            "elements": {
+              "bTJiD": {
+                "properties": {
+                  "height": 79,
+                  "left": 0,
+                  "top": 0,
+                  "width": 432,
+                  "zindex": 7,
+                  "order": 4,
+                  "row_gap": 4,
+                  "use_gap": true,
+                  "fit_width": true,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "0px",
+                  "horiz_alignment": "stretch",
+                  "container_layout": "column"
+                },
+                "type": "Group",
+                "id": "bTGyh0",
+                "current_parent": "bTJhg.elements",
+                "default_name": "Group D",
+                "elements": {
+                  "bTJhP": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Confirm new password"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 45,
+                      "left": 0,
+                      "top": 0,
+                      "width": 200,
+                      "zindex": 3,
+                      "order": 1,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "stretch"
+                    },
+                    "type": "Text",
+                    "id": "bTGyi0",
+                    "current_parent": "bTJXL0.elements",
+                    "default_name": "Text B",
+                    "style": "Text_body_14_",
+                    "order": 3
+                  },
+                  "bTJXe0": {
+                    "properties": {
+                      "height": 48,
+                      "left": 0,
+                      "top": 0,
+                      "width": 250,
+                      "zindex": 4,
+                      "mandatory": true,
+                      "content_format": "password",
+                      "placeholder": {
+                        "entries": {
+                          "0": "********"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "order": 2,
+                      "fit_height": false,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": true,
+                      "min_height_css": "48px",
+                      "horiz_alignment": "stretch",
+                      "not_submit_on_enter": true
+                    },
+                    "type": "Input",
+                    "id": "bTGyj0",
+                    "default_name": "Input B",
+                    "name": "Input Confirm Password",
+                    "style": "Input_standard_input_"
+                  }
+                },
+                "name": "Group Confirm Password Input",
+                "style": "Group_transparent_",
+                "order": 3
+              },
+              "bTJXu0": {
+                "properties": {
+                  "height": 79,
+                  "left": 0,
+                  "top": 0,
+                  "width": 432,
+                  "zindex": 6,
+                  "order": 3,
+                  "row_gap": 4,
+                  "use_gap": true,
+                  "fit_width": true,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "0px",
+                  "horiz_alignment": "stretch",
+                  "container_layout": "column"
+                },
+                "type": "Group",
+                "id": "bTGyn0",
+                "current_parent": "bTJXL0.elements",
+                "default_name": "Group D",
+                "elements": {
+                  "bTJhP": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "New password"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 45,
+                      "left": 0,
+                      "top": 0,
+                      "width": 200,
+                      "zindex": 3,
+                      "order": 1,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "stretch"
+                    },
+                    "type": "Text",
+                    "id": "bTGyo0",
+                    "current_parent": "bTJXL0.elements",
+                    "default_name": "Text B",
+                    "style": "Text_body_14_",
+                    "order": 3
+                  },
+                  "bTJXe0": {
+                    "properties": {
+                      "height": 48,
+                      "left": 0,
+                      "top": 0,
+                      "width": 250,
+                      "zindex": 4,
+                      "mandatory": true,
+                      "content_format": "password",
+                      "placeholder": {
+                        "entries": {
+                          "0": "********"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "order": 2,
+                      "fit_height": false,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": true,
+                      "min_height_css": "48px",
+                      "horiz_alignment": "stretch",
+                      "not_submit_on_enter": true
+                    },
+                    "type": "Input",
+                    "id": "bTGyp0",
+                    "default_name": "Input B",
+                    "name": "Input Password",
+                    "style": "Input_standard_input_"
+                  }
+                },
+                "name": "Group Password Input",
+                "style": "Group_transparent_",
+                "order": 3
+              }
+            },
+            "name": "Group Form Fields",
+            "style": "Group_transparent_"
+          }
+        },
+        "name": "Card Reset Password",
+        "style": "Group_outline_",
+        "order": 4
+      },
+      "bTKVr0": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Reset your password"
+            },
+            "type": "TextExpression"
+          },
+          "height": 52,
+          "left": 0,
+          "top": 81,
+          "width": 1080,
+          "zindex": 8,
+          "order": 1,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "margin_bottom": 0,
+          "min_width_css": "0px",
+          "single_height": false,
+          "min_height_css": "52px",
+          "horiz_alignment": "center",
+          "nonant_alignment": "ba"
+        },
+        "type": "Text",
+        "id": "bTGyx0",
+        "current_parent": "bTJBW.elements",
+        "default_name": "Text B",
+        "name": "Text Header",
+        "style": "Text_heading_3_",
+        "order": 3
+      }
+    },
+    "name": "Group Reset Password",
+    "style": "Group_transparent_",
+    "order": 6
+  },
+  "length": 1
+}

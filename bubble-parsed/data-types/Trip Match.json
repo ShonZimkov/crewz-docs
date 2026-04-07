@@ -1,0 +1,43 @@
+{
+  "id": "match",
+  "name": "Trip Match",
+  "display": "Trip Match",
+  "fields": {
+    "detour_time_number": {
+      "display": "Detour time Participation Drives",
+      "value": "number"
+    },
+    "isbidirectional__boolean": {
+      "display": "IsBidirectional? - deleted",
+      "value": "boolean",
+      "deleted": true,
+      "default_val": false
+    },
+    "detour_time_trip_a_drives_number": {
+      "display": "Detour time Selected Drives",
+      "value": "number"
+    },
+    "trips_list_custom_participation_to_an_event": {
+      "display": "Trips - deleted",
+      "value": "list.custom.participation_to_an_event",
+      "deleted": true
+    },
+    "selected_related_custom_participation_to_an_event": {
+      "display": "Selected Related",
+      "value": "custom.participation_to_an_event"
+    },
+    "rider_trip_details_custom_participation_to_an_event": {
+      "display": "Selected",
+      "value": "custom.participation_to_an_event"
+    },
+    "driver_trip_details_custom_participation_to_an_event": {
+      "display": "Participation",
+      "value": "custom.participation_to_an_event"
+    },
+    "participation_related_custom_participation_to_an_event": {
+      "display": "Participation Related",
+      "value": "custom.participation_to_an_event"
+    }
+  },
+  "privacy_rules": {}
+}

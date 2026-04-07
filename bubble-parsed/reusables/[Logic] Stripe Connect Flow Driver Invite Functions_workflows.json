@@ -1,0 +1,29 @@
+[
+  {
+    "id": "bTvJo0",
+    "type": "CustomEvent",
+    "name": "bTvJo0",
+    "properties": {
+      "event_name": "Driver - invite to ride"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTvMK0",
+    "type": "CustomEvent",
+    "name": "bTvMK0",
+    "properties": {
+      "event_name": "Driver - Accept Invite",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bTvML0",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 2
+  }
+]

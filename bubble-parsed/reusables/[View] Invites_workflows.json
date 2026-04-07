@@ -1,0 +1,897 @@
+[
+  {
+    "id": "bTfaN",
+    "type": "ButtonClicked",
+    "name": "bTfJm",
+    "properties": {
+      "element_id": "bTfJm",
+      "wf_folder": "bTfhx",
+      "event_color": "green"
+    },
+    "actionCount": 5
+  },
+  {
+    "id": "bTfbC",
+    "type": "ButtonClicked",
+    "name": "bTfPy",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "is_false",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "get_group_data",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTpOm0"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "or_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "is_false",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTpNM0"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTfPy",
+      "wf_folder": "bTfhy",
+      "event_color": "cyan"
+    },
+    "actionCount": 6
+  },
+  {
+    "id": "bTfbr",
+    "type": "ButtonClicked",
+    "name": "bTfVI",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": {
+                "type": "CurrentUser",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "equals",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "driver_user",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTfsF"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTfVI",
+      "wf_folder": "bTfhx",
+      "event_color": "green",
+      "workflow_disabled": false
+    },
+    "actionCount": 5
+  },
+  {
+    "id": "bTfcD",
+    "type": "ButtonClicked",
+    "name": "bTfVI",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": {
+                "type": "CurrentUser",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "type": "Message",
+                      "name": "is_true",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "get_group_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTpQk0"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "equals",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "rider_of_trip_user",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTfsF"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTfVI",
+      "wf_folder": "bTfhx",
+      "event_color": "green",
+      "workflow_disabled": false
+    },
+    "actionCount": 5
+  },
+  {
+    "id": "bTfcQ",
+    "type": "CustomEvent",
+    "name": "bTfcQ",
+    "properties": {
+      "event_name": "Cancel Confirmed Trip (Offer)",
+      "wf_folder": "bTfhx",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bThub2",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTffp",
+    "type": "ConditionTrue",
+    "name": "bTffp",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": "drive",
+          "type": "Message",
+          "name": "equals",
+          "is_slidable": false
+        },
+        "properties": {
+          "value": "text",
+          "parameter_name": {
+            "entries": {
+              "0": "type"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTfhs"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTfgB",
+    "type": "ConditionTrue",
+    "name": "bTfgB",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": "ride",
+          "type": "Message",
+          "name": "equals",
+          "is_slidable": false
+        },
+        "properties": {
+          "value": "text",
+          "parameter_name": {
+            "entries": {
+              "0": "type"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTfhs"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bToGJ",
+    "type": "ConditionTrue",
+    "name": "bToGJ",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": "yes",
+          "next": {
+            "args": {
+              "next": {
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bToNQ1"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "and_",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "equals",
+          "is_slidable": false
+        },
+        "properties": {
+          "parameter_name": {
+            "entries": {
+              "0": "triggerinvite"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTfhx",
+      "breakpoint": false,
+      "workflow_disabled": false
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bToGP",
+    "type": "CustomEvent",
+    "name": "bToGP",
+    "properties": {
+      "event_name": "Driver - Invite to ride",
+      "wf_folder": "bTfhx"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bToHP",
+    "type": "CustomEvent",
+    "name": "bToHP",
+    "properties": {
+      "event_name": "Driver - Accept to drive",
+      "wf_folder": "bTfhx",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bToHj",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTpFJ",
+    "type": "CustomEvent",
+    "name": "bTpFJ",
+    "properties": {
+      "event_name": "Cancel NON-Confirmed Trip (Offer)",
+      "wf_folder": "bTfhx",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bThub2",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTpFZ",
+    "type": "ButtonClicked",
+    "name": "bTpEd",
+    "properties": {
+      "element_id": "bTpEd",
+      "wf_folder": "bTfhx"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTrvd",
+    "type": "ConditionTrue",
+    "name": "bTrvd",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": "yes",
+          "next": {
+            "args": {
+              "next": {
+                "args": "true",
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "test"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "type": "Message",
+            "name": "and_",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "equals",
+          "is_slidable": false
+        },
+        "properties": {
+          "parameter_name": {
+            "entries": {
+              "0": "triggerinvite"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTfhx",
+      "breakpoint": true,
+      "workflow_disabled": false
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTfvd0",
+    "type": "ButtonClicked",
+    "name": "bTfVC",
+    "properties": {
+      "element_id": "bTfVC",
+      "wf_folder": "bTmvV0"
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTgcq0",
+    "type": "ButtonClicked",
+    "name": "bTfJl",
+    "properties": {
+      "element_id": "bTfJl",
+      "wf_folder": "bTgcr0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTgcx0",
+    "type": "CustomEvent",
+    "name": "bTgcx0",
+    "properties": {
+      "event_name": "send message (invites)",
+      "wf_folder": "bTgcr0",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bTgdl0",
+          "param_name": "to user"
+        },
+        "1": {
+          "is_list": false,
+          "btype_id": "custom.conversation",
+          "optional": false,
+          "param_id": "bTggz0",
+          "param_name": "conversation"
+        },
+        "2": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTghD0",
+          "param_name": "content"
+        },
+        "3": {
+          "is_list": true,
+          "btype_id": "custom.participation_to_an_event",
+          "optional": false,
+          "param_id": "bTmKA0",
+          "param_name": "linked carpools"
+        }
+      }
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTgdU0",
+    "type": "ButtonClicked",
+    "name": "bTfPl",
+    "properties": {
+      "element_id": "bTfPl",
+      "wf_folder": "bTgcr0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTgdf0",
+    "type": "ButtonClicked",
+    "name": "bTfVJ",
+    "properties": {
+      "element_id": "bTfVJ",
+      "wf_folder": "bTgcr0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTgfp0",
+    "type": "CustomEvent",
+    "name": "bTgfp0",
+    "properties": {
+      "event_name": "open chat popup",
+      "wf_folder": "bTgcr0",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bTgfq0",
+          "param_name": "to user"
+        },
+        "1": {
+          "is_list": true,
+          "btype_id": "custom.participation_to_an_event",
+          "optional": false,
+          "param_id": "bTmKB0",
+          "param_name": "trips"
+        }
+      }
+    },
+    "actionCount": 5
+  },
+  {
+    "id": "bTggU0",
+    "type": "ButtonClicked",
+    "name": "bTgdx0",
+    "properties": {
+      "element_id": "bTgdx0",
+      "wf_folder": "bTgcr0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTggf0",
+    "type": "ButtonClicked",
+    "name": "bTgeR0",
+    "properties": {
+      "element_id": "bTgeR0",
+      "wf_folder": "bTgcr0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bThsR2",
+    "type": "ButtonClicked",
+    "name": "bTfVa",
+    "properties": {
+      "element_id": "bTfVa",
+      "wf_folder": "bTfhx"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTlxn0",
+    "type": "ConditionTrue",
+    "name": "bTlxn0",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.change_to_drive__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTfGN"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTfhs"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTlxz0",
+    "type": "ConditionTrue",
+    "name": "bTlxz0",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.change_to_ride__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTfGN"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTfhs"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTmGQ0",
+    "type": "ButtonClicked",
+    "name": "bTfVB",
+    "properties": {
+      "element_id": "bTfVB",
+      "wf_folder": "bTmvV0"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTmJp0",
+    "type": "CustomEvent",
+    "name": "bTmJp0",
+    "properties": {
+      "event_name": "find conversation",
+      "wf_folder": "bTgcr0",
+      "parameters": {
+        "0": {
+          "is_list": true,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bTmJL0",
+          "param_name": "participants"
+        }
+      },
+      "return_types": {
+        "0": {
+          "display": "conversation",
+          "is_list": false,
+          "btype_id": "custom.conversation",
+          "optional": false,
+          "return_id": "bTmJW0"
+        }
+      }
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTmvH0",
+    "type": "ButtonClicked",
+    "name": "bTmuq0",
+    "properties": {
+      "element_id": "bTmuq0",
+      "wf_folder": "bTmvV0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTmvU0",
+    "type": "ButtonClicked",
+    "name": "bTmuk0",
+    "properties": {
+      "element_id": "bTmuk0",
+      "wf_folder": "bTmvV0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTnQP0",
+    "type": "ButtonClicked",
+    "name": "bTnPw0",
+    "properties": {
+      "element_id": "bTnPw0",
+      "wf_folder": "bTnQV0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTnQb0",
+    "type": "CustomEvent",
+    "name": "bTnQb0",
+    "properties": {
+      "event_name": "Check Stripe Connect Account",
+      "wf_folder": "bTnQV0",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bTnQf0",
+          "param_name": "user"
+        }
+      },
+      "return_types": {
+        "0": {
+          "display": "hasAccount?",
+          "is_list": false,
+          "btype_id": "boolean",
+          "optional": false,
+          "return_id": "bTnQg0"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTnRP0",
+    "type": "ButtonClicked",
+    "name": "bTnQB0",
+    "properties": {
+      "element_id": "bTnQB0",
+      "wf_folder": "bTnQV0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTohD0",
+    "type": "ButtonClicked",
+    "name": "bTogl0",
+    "properties": {
+      "element_id": "bTogl0",
+      "wf_folder": "bTohJ0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTojj0",
+    "type": "ButtonClicked",
+    "name": "bTojN0",
+    "properties": {
+      "element_id": "bTojN0",
+      "wf_folder": "bTmvV0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTokP0",
+    "type": "ButtonClicked",
+    "name": "bTojR0",
+    "properties": {
+      "element_id": "bTojR0",
+      "wf_folder": "bTmvV0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTomj0",
+    "type": "CustomEvent",
+    "name": "bTomj0",
+    "properties": {
+      "event_name": "Open Google Maps Popup for Mobile",
+      "wf_folder": "bTmvV0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTpQF0",
+    "type": "ButtonClicked",
+    "name": "bTfPy",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "is_true",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "get_group_data",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTpOm0"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "and_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "is_true",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTpNM0"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTfPy",
+      "wf_folder": "bTfhy",
+      "event_color": "cyan"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTpRC0",
+    "type": "ButtonClicked",
+    "name": "bTfVI",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": {
+                "type": "CurrentUser",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "type": "Message",
+                      "name": "is_false",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "get_group_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTpQk0"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "equals",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "rider_of_trip_user",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTfsF"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTfVI",
+      "wf_folder": "bTfhx",
+      "event_color": "green",
+      "workflow_disabled": false
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTpcd0",
+    "type": "CustomEvent",
+    "name": "bTpcd0",
+    "properties": {
+      "event_name": "Post Hog Invite/Cancel",
+      "wf_folder": "bTpce0",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "boolean",
+          "optional": false,
+          "param_id": "bTpck0",
+          "param_name": "invite?"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTsMF0",
+    "type": "CustomEvent",
+    "name": "bTsMF0",
+    "properties": {
+      "event_name": "Show Overlay",
+      "wf_folder": "bTsLz0",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTsMJ0",
+          "param_name": "popup"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTsNF0",
+    "type": "CustomEvent",
+    "name": "bTsNF0",
+    "properties": {
+      "event_name": "Reset and HIde Overlay",
+      "wf_folder": "bTsLz0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTwPF0",
+    "type": "ConditionTrue",
+    "name": "bTwPF0",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.trigger_hide__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bThux2"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTsLz0"
+    },
+    "actionCount": 2
+  }
+]

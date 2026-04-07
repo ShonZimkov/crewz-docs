@@ -1,0 +1,158 @@
+{
+  "id": "bTwhN",
+  "name": "[Logic] Create Trip Input Data Checks",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 13,
+    "element_type": "Group",
+    "order": 42,
+    "fit_width": false,
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": true,
+        "param_id": "bTwhp",
+        "param_name": "origin",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": true,
+        "param_id": "bTwhq",
+        "param_name": "destination",
+        "editor_type": "DynamicValue"
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": true,
+        "param_id": "bTwhr",
+        "param_name": "return",
+        "editor_type": "DynamicValue"
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTwhv",
+        "param_name": "destination date start",
+        "editor_type": "DynamicValue"
+      },
+      "4": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTwhw",
+        "param_name": "destination date end",
+        "editor_type": "DynamicValue"
+      },
+      "5": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTwhx",
+        "param_name": "return date start",
+        "editor_type": "DynamicValue"
+      },
+      "6": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTwiB",
+        "param_name": "return date end",
+        "editor_type": "DynamicValue"
+      },
+      "7": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTwiC",
+        "param_name": "view",
+        "editor_type": "DynamicValue"
+      },
+      "8": {
+        "is_list": false,
+        "btype_id": "custom.event",
+        "optional": true,
+        "param_id": "bTwiD",
+        "param_name": "event",
+        "editor_type": "DynamicValue"
+      },
+      "9": {
+        "is_list": false,
+        "btype_id": "option.riding_preference",
+        "optional": true,
+        "param_id": "bTwiH",
+        "param_name": "preference",
+        "editor_type": "DynamicValue"
+      },
+      "10": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTwix",
+        "param_name": "output clicked create trip?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTwhj"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "11": {
+        "is_list": true,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTwiy",
+        "long_text": false,
+        "param_name": "output invalid text list",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_list_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTwiZ"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "12": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTwkd",
+        "param_name": "recurring box roundtrip empty?",
+        "editor_type": "DynamicValue"
+      }
+    },
+    "max_width_px": 1,
+    "min_width_px": 1,
+    "default_width": 200,
+    "max_height_px": 1,
+    "min_height_px": 1,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 11,
+  "workflowCount": 2
+}

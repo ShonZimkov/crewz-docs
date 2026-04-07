@@ -1,0 +1,32 @@
+{
+  "id": "bTqVT",
+  "name": "[Element] User Name",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "group_type": "user",
+    "background_style": "none",
+    "fit_width": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bTqVd",
+        "param_name": "Short Last ",
+        "editor_type": "Checkbox",
+        "default_value": false
+      }
+    },
+    "single_width": false,
+    "default_width": 200,
+    "min_height_px": 200,
+    "element_version": 5,
+    "container_layout": "column",
+    "responsive_version": 1,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 3,
+  "workflowCount": 1
+}

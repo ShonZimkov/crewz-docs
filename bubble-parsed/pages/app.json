@@ -1,0 +1,85 @@
+{
+  "id": "bTjxL0",
+  "name": "app",
+  "properties": {
+    "height": 1000,
+    "left": 0,
+    "top": 0,
+    "width": 1080,
+    "meta_description": {
+      "entries": {
+        "0": ""
+      },
+      "type": "TextExpression"
+    },
+    "title": {
+      "entries": {
+        "0": "",
+        "1": {
+          "next": {
+            "type": "Message",
+            "name": "text",
+            "is_slidable": false
+          },
+          "properties": {
+            "option_set": "option.app_data",
+            "option_value": "app_name"
+          },
+          "type": "OptionValue"
+        },
+        "2": ""
+      },
+      "type": "TextExpression"
+    },
+    "repeat_background_horizontal": true,
+    "repeat_background_vertical": true,
+    "row_gap": 40,
+    "use_gap": true,
+    "native_app": false,
+    "html_header": {
+      "entries": {
+        "0": "<style>\n/* Global scrollbar hide */\n*::-webkit-scrollbar {\n  display: none !important;\n}\n* {\n  -ms-overflow-style: none !important;\n  scrollbar-width: none !important;\n}\n</style>"
+      },
+      "type": "TextExpression"
+    },
+    "min_width_px": 0,
+    "preset_width": "custom",
+    "default_width": 1080,
+    "min_height_px": 600,
+    "new_responsive": true,
+    "wf_folder_list": {
+      "bTUhh": "Navigation",
+      "bTfvS": "Trip Details",
+      "bTizx": "Popups",
+      "bTsZe": "Create trip States",
+      "bTwAX": "Unnamed Folder",
+      "bTxel": "Notifier",
+      "bTxfL": "Uni/Work Verification flow",
+      "bTxmM": "Instagram banner",
+      "bTzcV": "Ski overlay",
+      "bUBnz": "Referral Link",
+      "bUBpr": "Loading",
+      "bUCMp": "User Routes",
+      "bUCzT": "Trip Creation from Signup",
+      "bTeai4": "Carpool - Best Matches",
+      "bTebF3": "Create car pool",
+      "bTfzf0": "Registartion",
+      "bThxh2": "Page is loaded"
+    },
+    "element_version": 5,
+    "backdrop_bgcolor": "var(--color_bTHBQ_default)",
+    "container_layout": "column",
+    "page_breakpoints": {
+      "custom_bTHCl": true,
+      "custom_bTjMF": true,
+      "built-in-mobile": true,
+      "built-in-tablet": true,
+      "built-in-desktop": true,
+      "built-in-mobile-landing": true
+    },
+    "container_vert_alignment": "flex-start",
+    "backdrop_background_style": "bgcolor"
+  },
+  "elementCount": 12,
+  "workflowCount": 44
+}

@@ -1,0 +1,612 @@
+[
+  {
+    "id": "bUEVP0",
+    "name": "save timezone on trip-or-event",
+    "type": "APIEvent",
+    "folder": "bUEVJ0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "trip",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": true
+      },
+      "1": {
+        "key": "event",
+        "value": "custom.event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": true
+      },
+      "2": {
+        "key": "address",
+        "value": "geographic_address",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "3": {
+        "key": "date",
+        "value": "date",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 7,
+    "actions": {
+      "0": {
+        "properties": {
+          "url_params_LAT,LNG": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "arbitrary_text": {
+                    "entries": {
+                      "0": "",
+                      "1": {
+                        "next": {
+                          "type": "Message",
+                          "name": "latitude",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "btype_id": "geographic_address",
+                          "event_id": "bUEVK0",
+                          "param_id": "address",
+                          "param_name": "address"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      },
+                      "2": ",",
+                      "3": {
+                        "next": {
+                          "type": "Message",
+                          "name": "longitude",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "btype_id": "geographic_address",
+                          "event_id": "bUEVK0",
+                          "param_id": "address",
+                          "param_name": "address"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      },
+                      "4": ""
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "ArbitraryText",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+              }
+            },
+            "type": "TextExpression"
+          },
+          "url_params_UNIX_TIMESTAMP": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "args": 1000,
+                    "type": "Message",
+                    "name": "divide",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "component_to_extract": "UNIX"
+                  },
+                  "type": "Message",
+                  "name": "extract_from_date",
+                  "is_slidable": true
+                },
+                "properties": {
+                  "btype_id": "date",
+                  "event_id": "bUEVK0",
+                  "param_id": "date",
+                  "param_name": "date"
+                },
+                "type": "APIEventParameter",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTIax1.bUEVV0",
+        "id": "bUEVh0"
+      },
+      "1": {
+        "properties": {
+          "AAo": {
+            "entries": {
+              "0": "const timezoneId = \"",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_body.timeZoneId",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bUEVh0"
+                },
+                "type": "PreviousStep",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                "is_slidable": false
+              },
+              "2": "\";\nconst dateIso = \"",
+              "3": {
+                "next": {
+                  "properties": {
+                    "formatting_type": "iso_date"
+                  },
+                  "type": "Message",
+                  "name": "format_date",
+                  "is_slidable": true
+                },
+                "properties": {
+                  "btype_id": "date",
+                  "event_id": "bUEVK0",
+                  "param_id": "date",
+                  "param_name": "date"
+                },
+                "type": "APIEventParameter",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                "is_slidable": false
+              },
+              "4": "\";\n\nconst date = new Date(dateIso);\n\nconst formatted = new Intl.DateTimeFormat(\"en-US\", {\n  timeZone: timezoneId,\n  timeZoneName: \"short\"\n}).format(date);\n\nformatted.split(\" \").pop();"
+            },
+            "type": "TextExpression"
+          },
+          "AAp": "text"
+        },
+        "type": "1488796042609x768734193128308700-AAn",
+        "id": "bUEWd0"
+      },
+      "2": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.event",
+              "event_id": "bUEVK0",
+              "optional": true,
+              "param_id": "event",
+              "param_name": "event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "tz_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_body.timeZoneId",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bUEVh0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "tz_short_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "result",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bUEWd0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.event",
+              "event_id": "bUEVK0",
+              "optional": true,
+              "param_id": "event",
+              "param_name": "event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bUEZX0"
+      },
+      "3": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bUEVK0",
+              "optional": true,
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "tz_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_body.timeZoneId",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bUEVh0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "tz_short_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "result",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bUEWd0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bUEVK0",
+              "optional": true,
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bUEZZ0"
+      },
+      "4": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bUEVK0",
+              "optional": true,
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "url_params_LAT,LNG": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "arbitrary_text": {
+                    "entries": {
+                      "0": "",
+                      "1": {
+                        "next": {
+                          "next": {
+                            "type": "Message",
+                            "name": "latitude",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "destination_geographic_address",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "btype_id": "custom.participation_to_an_event",
+                          "event_id": "bUEVK0",
+                          "optional": true,
+                          "param_id": "trip",
+                          "param_name": "trip"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      },
+                      "2": ",",
+                      "3": {
+                        "next": {
+                          "next": {
+                            "type": "Message",
+                            "name": "longitude",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "destination_geographic_address",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "btype_id": "custom.participation_to_an_event",
+                          "event_id": "bUEVK0",
+                          "optional": true,
+                          "param_id": "trip",
+                          "param_name": "trip"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      },
+                      "4": ""
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "ArbitraryText",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+              }
+            },
+            "type": "TextExpression"
+          },
+          "url_params_UNIX_TIMESTAMP": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "args": 1000,
+                    "type": "Message",
+                    "name": "divide",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "component_to_extract": "UNIX"
+                  },
+                  "type": "Message",
+                  "name": "extract_from_date",
+                  "is_slidable": true
+                },
+                "properties": {
+                  "btype_id": "date",
+                  "event_id": "bUEVK0",
+                  "param_id": "date",
+                  "param_name": "date"
+                },
+                "type": "APIEventParameter",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTIax1.bUEVV0",
+        "id": "bUEZA0"
+      },
+      "5": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bUEVK0",
+              "optional": true,
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "AAo": {
+            "entries": {
+              "0": "const timezoneId = \"",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_body.timeZoneId",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bUEZA0"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "2": "\";\nconst dateIso = \"",
+              "3": {
+                "next": {
+                  "properties": {
+                    "formatting_type": "iso_date"
+                  },
+                  "type": "Message",
+                  "name": "format_date",
+                  "is_slidable": true
+                },
+                "properties": {
+                  "btype_id": "date",
+                  "event_id": "bUEVK0",
+                  "param_id": "date",
+                  "param_name": "date"
+                },
+                "type": "APIEventParameter",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                "is_slidable": false
+              },
+              "4": "\";\n\nconst date = new Date(dateIso);\n\nconst formatted = new Intl.DateTimeFormat(\"en-US\", {\n  timeZone: timezoneId,\n  timeZoneName: \"short\"\n}).format(date);\n\nformatted.split(\" \").pop();"
+            },
+            "type": "TextExpression"
+          },
+          "AAp": "text"
+        },
+        "type": "1488796042609x768734193128308700-AAn",
+        "id": "bUEZF0"
+      },
+      "6": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bUEVK0",
+              "optional": true,
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "tz_destination_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_body.timeZoneId",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bUEZA0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "tz_destination_short_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "result",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bUEZF0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bUEVK0",
+              "optional": true,
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bUEZe0"
+      }
+    }
+  }
+]

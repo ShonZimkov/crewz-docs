@@ -1,0 +1,61 @@
+{
+  "id": "app_data",
+  "name": "App Data",
+  "display": "App Data",
+  "fields": {
+    "app_fee_number": {
+      "display": "App Fee - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "zero_platform_costs__boolean": {
+      "display": "Zero Platform Costs? (App fee)",
+      "value": "boolean"
+    },
+    "best_matches_miles_filter_number": {
+      "display": "Best Matches Miles Filter",
+      "value": "number"
+    },
+    "best_matches_notification_time_date": {
+      "display": "Best Matches Notification Time",
+      "value": "date"
+    },
+    "reffreal_signup_reward__cents__number": {
+      "display": "💰[Referrer] Referral Signup Reward (Cents)",
+      "value": "number"
+    },
+    "best_matches_detour_time_filter_number": {
+      "display": "Best Matches Notification Detour Time Threshold",
+      "value": "number"
+    },
+    "report_threshold_to_freeze_account_number": {
+      "display": "Report Threshold to FREEZE Account",
+      "value": "number"
+    },
+    "best_matches_notification_scheduled_id_text": {
+      "display": "Best Matches Notification Scheduled ID",
+      "value": "text"
+    },
+    "charge_transaction_fee_for_free_rides__boolean": {
+      "display": "Charge App fee for free rides?",
+      "value": "boolean"
+    },
+    "___referee__referral_signup_reward__cents__number": {
+      "display": "💰[Referee] Referral Signup Reward (Cents)",
+      "value": "number"
+    },
+    "___referral_first_transaction_reward__cents__number": {
+      "display": "💰[Referrer] Referral First Transaction Reward (Cents)",
+      "value": "number"
+    },
+    "match_detour_time_threshold_for_viewing_matches_number": {
+      "display": "Match Detour Time Threshold for Viewing Matches",
+      "value": "number"
+    },
+    "___referee__referral_first_transaction_reward__cents__number": {
+      "display": "💰[Referee] Referral First Transaction Reward (Cents)",
+      "value": "number"
+    }
+  },
+  "privacy_rules": {}
+}

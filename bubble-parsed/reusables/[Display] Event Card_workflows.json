@@ -1,0 +1,47 @@
+[
+  {
+    "id": "bTsbR",
+    "type": "ButtonClicked",
+    "name": "bTsbJ",
+    "properties": {
+      "element_id": "bTsbJ"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTode0",
+    "type": "ButtonClicked",
+    "name": "bTodT0",
+    "properties": {
+      "element_id": "bTodT0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bToeO0",
+    "type": "ButtonClicked",
+    "name": "bTodk0",
+    "properties": {
+      "element_id": "bTodk0"
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTrxt1",
+    "type": "ButtonClicked",
+    "name": "bTrxb1",
+    "properties": {
+      "element_id": "bTrxb1"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTswV1",
+    "type": "ButtonClicked",
+    "name": "bTdgT",
+    "properties": {
+      "element_id": "bTdgT"
+    },
+    "actionCount": 1
+  }
+]

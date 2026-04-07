@@ -1,0 +1,36 @@
+{
+  "id": "bTgrT",
+  "name": "[View] PrivacyAndTos",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 0,
+    "width": 0,
+    "zindex": 22,
+    "element_type": "Group",
+    "order": 61,
+    "fit_width": false,
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTlUR0",
+        "param_name": "Privacy?",
+        "editor_type": "DynamicValue",
+        "default_value": true
+      }
+    },
+    "min_width_px": 40,
+    "default_width": 200,
+    "min_height_px": 40,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 0
+}

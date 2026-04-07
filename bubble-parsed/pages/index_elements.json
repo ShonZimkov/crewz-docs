@@ -1,0 +1,1535 @@
+{
+  "bTJjX0": {
+    "elements": {
+      "bTgrv": {
+        "properties": {
+          "height": 0,
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "zindex": 37,
+          "floating_reference": "top",
+          "custom_id": "bTgrS",
+          "is_visible": false,
+          "order": 1421,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "40px",
+          "single_height": false,
+          "lock_in_editor": false,
+          "min_height_css": "100%",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "args": "privacy",
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "page"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "CustomElement",
+        "id": "bTgrq",
+        "default_name": "[View] PrivacyAndTos A",
+        "name": "[View] PrivacyAndTos"
+      },
+      "bTrbP": {
+        "properties": {
+          "height": 280,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 46,
+          "floating_reference": "top",
+          "custom_id": "bTrZP",
+          "is_visible": false,
+          "order": 1422,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": true,
+          "margin_top": 10,
+          "single_width": false,
+          "min_width_css": "40px",
+          "single_height": false,
+          "min_height_css": "100%",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "args": "faq",
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "tab"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "CustomElement",
+        "id": "bTrbN",
+        "default_name": "[View] FAQ A"
+      },
+      "bTzkL": {
+        "properties": {
+          "height": 200,
+          "left": 0,
+          "top": 0,
+          "width": 200,
+          "zindex": 46,
+          "floating_reference": "top",
+          "custom_id": "bTysm",
+          "data_source": {
+            "next": {
+              "next": {
+                "args": {
+                  "properties": {
+                    "value": "custom.event",
+                    "parameter_name": {
+                      "entries": {
+                        "0": "university"
+                      },
+                      "type": "TextExpression"
+                    }
+                  },
+                  "type": "GetParamFromUrl"
+                },
+                "next": {
+                  "args": {
+                    "next": {
+                      "type": "Message",
+                      "name": "get_group_data",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "element_id": "bTozh0"
+                    },
+                    "type": "GetElement",
+                    "is_slidable": false
+                  },
+                  "next": {
+                    "type": "Message",
+                    "name": "first_element",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "plus_element",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "plus_element",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "convert_to_list",
+              "is_slidable": false
+            },
+            "properties": {
+              "value": "custom.event",
+              "parameter_name": {
+                "entries": {
+                  "0": "ski_resort"
+                },
+                "type": "TextExpression"
+              }
+            },
+            "type": "GetParamFromUrl"
+          },
+          "is_visible": false,
+          "order": 1423,
+          "max_width": 100,
+          "min_width": 0,
+          "unique_id": {
+            "entries": {
+              "0": ""
+            },
+            "type": "TextExpression"
+          },
+          "fit_height": false,
+          "single_width": false,
+          "min_width_css": "0px",
+          "single_height": false,
+          "min_height_css": "100%",
+          "horiz_alignment": "center",
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "args": {
+                  "next": {
+                    "type": "Message",
+                    "name": "display",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "option_set": "option.os_navigation",
+                    "option_value": "ski_rideshare"
+                  },
+                  "type": "OptionValue"
+                },
+                "next": {
+                  "args": {
+                    "next": {
+                      "args": {
+                        "properties": {
+                          "option_set": "option.os_navigation",
+                          "option_value": "landing"
+                        },
+                        "type": "OneOptionValue",
+                        "is_slidable": false
+                      },
+                      "next": {
+                        "args": {
+                          "next": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "is_false",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "multi_day_event__boolean",
+                              "is_slidable": false
+                            },
+                            "type": "Message",
+                            "name": "get_group_data",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "element_id": "bTozh0"
+                          },
+                          "type": "GetElement",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "and_",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "equals",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "value": "option.os_navigation",
+                      "parameter_name": {
+                        "entries": {
+                          "0": "page"
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "GetParamFromUrl"
+                  },
+                  "type": "Message",
+                  "name": "or_",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "page"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl",
+              "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "CustomElement",
+        "id": "bTzkG",
+        "current_parent": "bTJjV0",
+        "default_name": "[View] Rideshare Portal A",
+        "custom_definition_name": "[View] Rideshare Portal"
+      },
+      "bTzmv": {
+        "properties": {
+          "height": 200,
+          "left": 0,
+          "top": 0,
+          "width": 200,
+          "zindex": 47,
+          "floating_reference": "top",
+          "custom_id": "bTzlZ",
+          "is_visible": false,
+          "order": 1424,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": false,
+          "single_width": false,
+          "min_width_css": "0px",
+          "single_height": false,
+          "min_height_css": "100%",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "args": {
+                  "next": {
+                    "type": "Message",
+                    "name": "display",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "option_set": "option.os_navigation",
+                    "option_value": "contact"
+                  },
+                  "type": "OptionValue"
+                },
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "page"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl",
+              "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "CustomElement",
+        "id": "bTzmt",
+        "default_name": "[View] Contact A"
+      },
+      "bUCAk": {
+        "properties": {
+          "height": 200,
+          "left": 0,
+          "top": 0,
+          "width": 200,
+          "zindex": 48,
+          "floating_reference": "top",
+          "custom_id": "bUCAX",
+          "is_visible": false,
+          "order": 1425,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "0px",
+          "single_height": false,
+          "min_height_css": "490px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "args": {
+                  "properties": {
+                    "option_set": "option.os_navigation",
+                    "option_value": "address_credit"
+                  },
+                  "type": "OneOptionValue",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "value": "option.os_navigation",
+                "parameter_name": {
+                  "entries": {
+                    "0": "page"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "CustomElement",
+        "id": "bUCAf",
+        "default_name": "[View] Address Credit (Signup) A"
+      },
+      "bTend1": {
+        "properties": {
+          "height": 280,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 30,
+          "floating_reference": "top",
+          "custom_id": "bTdrX4",
+          "data_source": {
+            "next": {
+              "type": "Message",
+              "name": "get_group_data",
+              "is_slidable": false
+            },
+            "properties": {
+              "element_id": "bTozh0"
+            },
+            "type": "GetElement",
+            "is_slidable": false
+          },
+          "is_visible": false,
+          "order": 23,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": false,
+          "single_width": false,
+          "min_width_css": "280px",
+          "single_height": false,
+          "lock_in_editor": false,
+          "min_height_css": "100%",
+          "horiz_alignment": "flex-start",
+          "overflow_scroll": true,
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "args": "landing",
+                "next": {
+                  "args": {
+                    "next": {
+                      "next": {
+                        "type": "Message",
+                        "name": "multi_day_event__boolean",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "get_group_data",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "element_id": "bTozh0"
+                    },
+                    "type": "GetElement",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "and_",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "page"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "CustomElement",
+        "id": "bTenY1",
+        "default_name": "View_Create_Carpool A",
+        "name": "[View] Create_Carpool",
+        "custom_states": {
+          "showpopupexactaddress__": {
+            "display": "ShowPopupExactAddress?",
+            "value": "boolean",
+            "make_static": true
+          }
+        }
+      },
+      "bTgRJ0": {
+        "properties": {
+          "height": 200,
+          "left": 0,
+          "top": 0,
+          "width": 200,
+          "zindex": 33,
+          "floating_reference": "top",
+          "custom_id": "bTgKN1",
+          "is_visible": false,
+          "order": 22,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": true,
+          "param_bTkLv2": {
+            "next": {
+              "type": "Message",
+              "name": "get_group_data",
+              "is_slidable": false
+            },
+            "properties": {
+              "element_id": "bTkLo2"
+            },
+            "type": "GetElement",
+            "is_slidable": false
+          },
+          "single_width": false,
+          "min_width_css": "0px",
+          "single_height": false,
+          "lock_in_editor": false,
+          "min_height_css": "100%",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "args": "register",
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "page"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "CustomElement",
+        "id": "bTgRH0",
+        "default_name": "View_Registration A",
+        "name": "[View] Registration",
+        "custom_states": {
+          "loading_screen__": {
+            "display": "Loading Screen?",
+            "value": "boolean",
+            "make_static": true
+          }
+        }
+      },
+      "bThah0": {
+        "properties": {
+          "height": 280,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 40,
+          "floating_reference": "top",
+          "custom_id": "bThUo0",
+          "is_visible": false,
+          "order": 25,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "280px",
+          "single_height": false,
+          "lock_in_editor": false,
+          "min_height_css": "100%",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "args": "allevents",
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "page"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "CustomElement",
+        "id": "bThac0",
+        "default_name": "[View] Events A"
+      },
+      "bThmj2": {
+        "properties": {
+          "height": 280,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 42,
+          "floating_reference": "top",
+          "custom_id": "bThil0",
+          "data_source": {
+            "next": {
+              "type": "Message",
+              "name": "get_group_data",
+              "is_slidable": false
+            },
+            "properties": {
+              "element_id": "bTozh0"
+            },
+            "type": "GetElement",
+            "is_slidable": false
+          },
+          "is_visible": false,
+          "order": 28,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "280px",
+          "single_height": false,
+          "lock_in_editor": false,
+          "min_height_css": "100%",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "args": "createvent",
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "page"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "CustomElement",
+        "id": "bThmh2",
+        "default_name": "[View] Event Creation A"
+      },
+      "bTlGP0": {
+        "properties": {
+          "height": 0,
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "zindex": 45,
+          "floating_reference": "top",
+          "custom_id": "bTkzL0",
+          "is_visible": false,
+          "order": 9,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "40px",
+          "single_height": false,
+          "lock_in_editor": true,
+          "min_height_css": "100%",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "type": "Message",
+                "name": "is_empty",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "page"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl",
+              "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "CustomElement",
+        "id": "bTlGN0",
+        "default_name": "[View] Landing Page A"
+      }
+    },
+    "properties": {
+      "height": 0,
+      "left": 0,
+      "top": 0,
+      "width": 0,
+      "zindex": 20,
+      "vertical_centering": true,
+      "background_style": "bgcolor",
+      "bgcolor": "var(--color_bTGzq_default)",
+      "order": 34,
+      "use_gap": false,
+      "fit_width": false,
+      "unique_id": {
+        "entries": {
+          "0": ""
+        },
+        "type": "TextExpression"
+      },
+      "fit_height": true,
+      "single_width": false,
+      "max_width_css": "992px",
+      "min_width_css": "40px",
+      "single_height": true,
+      "lock_in_editor": false,
+      "min_height_css": "100%",
+      "horiz_alignment": "center",
+      "overflow_scroll": true,
+      "container_layout": "column",
+      "collapse_when_hidden": true,
+      "container_vert_alignment": "flex-start"
+    },
+    "states": {
+      "3": {
+        "condition": {
+          "next": {
+            "next": {
+              "type": "Message",
+              "name": "is_true",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "custom.loading__",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTGYf"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        },
+        "properties": {
+          "is_visible": false
+        },
+        "type": "State"
+      },
+      "4": {
+        "condition": {
+          "next": {
+            "type": "Message",
+            "name": "is_visible",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTlxK0"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        },
+        "properties": {
+          "padding_top": 63
+        },
+        "type": "State"
+      }
+    },
+    "type": "Group",
+    "id": "bTJjV0",
+    "default_name": "Group BZZZZ",
+    "name": "Group  Wrapper",
+    "style": "Group_transparent_"
+  },
+  "bTdZN": {
+    "properties": {
+      "height": 200,
+      "left": 367.5,
+      "top": 21,
+      "width": 200,
+      "zindex": 31,
+      "floating_reference": "top",
+      "custom_id": "bTdYt",
+      "is_visible": false,
+      "order": 7,
+      "max_width": 100,
+      "min_width": 0,
+      "fit_height": true,
+      "param_bTqhH": {
+        "next": {
+          "type": "Message",
+          "name": "custom.show_confirmation_screen__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTgRH0"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "single_width": false,
+      "min_width_css": "100%",
+      "single_height": false,
+      "min_height_css": "100%",
+      "horiz_alignment": "flex-start",
+      "floating_reference_horizontal": "none",
+      "floating_reference_horizontal_resp": "left"
+    },
+    "states": {
+      "0": {
+        "condition": {
+          "next": {
+            "next": {
+              "type": "Message",
+              "name": "is_true",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "custom.loading__",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTGYf"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        },
+        "properties": {
+          "is_visible": true
+        },
+        "type": "State"
+      },
+      "1": {
+        "condition": {
+          "next": {
+            "type": "Message",
+            "name": "param_bTqbp",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTgRH0"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        },
+        "properties": {
+          "is_visible": true
+        },
+        "type": "State"
+      },
+      "2": {
+        "condition": {
+          "next": {
+            "type": "Message",
+            "name": "custom.show_confirmation_screen__",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTgRH0"
+          },
+          "type": "GetElement",
+          "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+          "is_slidable": false
+        },
+        "properties": {
+          "is_visible": true
+        },
+        "type": "State"
+      },
+      "3": {
+        "condition": {
+          "next": {
+            "args": "loading",
+            "type": "Message",
+            "name": "equals",
+            "is_slidable": false
+          },
+          "properties": {
+            "parameter_name": {
+              "entries": {
+                "0": "overlay"
+              },
+              "type": "TextExpression"
+            }
+          },
+          "type": "GetParamFromUrl"
+        },
+        "properties": {
+          "is_visible": true
+        },
+        "type": "State"
+      },
+      "4": {
+        "condition": {
+          "next": {
+            "type": "Message",
+            "name": "custom.show_loading_screen__",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTzkM"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        },
+        "properties": {
+          "is_visible": true
+        },
+        "type": "State"
+      }
+    },
+    "type": "CustomElement",
+    "id": "bTdZL",
+    "default_name": "Loading Screen A",
+    "name": "[Overlay] Loading Screen"
+  },
+  "bTzkR": {
+    "properties": {
+      "height": 200,
+      "left": 0,
+      "top": 0,
+      "width": 200,
+      "zindex": 43,
+      "floating_reference": "top",
+      "custom_id": "bTzcH",
+      "data_source": {
+        "next": {
+          "next": {
+            "args": {
+              "properties": {
+                "value": "custom.event",
+                "parameter_name": {
+                  "entries": {
+                    "0": "university"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "next": {
+              "args": {
+                "next": {
+                  "type": "Message",
+                  "name": "first_element",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "constraints": {
+                    "0": {
+                      "key": "Slug",
+                      "value": {
+                        "entries": {
+                          "0": {
+                            "properties": {
+                              "parameter_name": {
+                                "entries": {
+                                  "0": "Event"
+                                },
+                                "type": "TextExpression"
+                              }
+                            },
+                            "type": "GetParamFromUrl"
+                          }
+                        },
+                        "type": "TextExpression"
+                      },
+                      "constraint_type": "equals"
+                    }
+                  },
+                  "type_to_find": "custom.event"
+                },
+                "type": "Search"
+              },
+              "next": {
+                "type": "Message",
+                "name": "first_element",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "plus_element",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "plus_element",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "convert_to_list",
+          "is_slidable": false
+        },
+        "properties": {
+          "value": "custom.event",
+          "parameter_name": {
+            "entries": {
+              "0": "ski_resort"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "is_visible": false,
+      "order": 9,
+      "fit_width": false,
+      "max_width": 100,
+      "min_width": 0,
+      "fit_height": false,
+      "single_width": false,
+      "max_width_css": "992px",
+      "min_width_css": "0px",
+      "single_height": false,
+      "horiz_alignment": "flex-start",
+      "floating_reference_horizontal": "none",
+      "floating_reference_horizontal_resp": "center"
+    },
+    "states": {
+      "1": {
+        "condition": {
+          "next": {
+            "args": "skicreation",
+            "type": "Message",
+            "name": "equals",
+            "is_slidable": false
+          },
+          "properties": {
+            "parameter_name": {
+              "entries": {
+                "0": "overlay"
+              },
+              "type": "TextExpression"
+            }
+          },
+          "type": "GetParamFromUrl"
+        },
+        "properties": {
+          "is_visible": true
+        },
+        "type": "State"
+      }
+    },
+    "type": "CustomElement",
+    "id": "bTzkM",
+    "current_parent": "bTGYf",
+    "default_name": "[Overlay] Ski Resort Multi-day creation A",
+    "custom_definition_name": "[Overlay] Ski Resort Multi-day creation"
+  },
+  "bTkLn2": {
+    "properties": {
+      "height": 280,
+      "left": 0,
+      "top": 0,
+      "width": 280,
+      "zindex": 39,
+      "vertical_centering": true,
+      "order": 32,
+      "fit_width": false,
+      "fit_height": true,
+      "single_width": true,
+      "min_width_css": "1px",
+      "single_height": true,
+      "min_height_css": "0px",
+      "horiz_alignment": "flex-start",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "Group",
+    "id": "bTkLi2",
+    "default_name": "Group A",
+    "elements": {
+      "bTvqz": {
+        "properties": {
+          "height": 150,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 4,
+          "html": {
+            "entries": {
+              "0": "<script>\ndocument.addEventListener(\"DOMContentLoaded\", function() {\n  // 🔍 Check if user has already seen the popup\n  const hasSeenPopup = localStorage.getItem(\"crewz_popup_seen\");\n\n  if (!hasSeenPopup) {\n    // Show Bubble popup\n    if (typeof bubble_fn_showCrewzPopup === \"function\") {\n      bubble_fn_showCrewzPopup();\n    }\n  }\n\n  // Define handler for when user clicks \"Let's Crewz!\"\n  window.markCrewzPopupSeen = function() {\n    localStorage.setItem(\"crewz_popup_seen\", \"true\");\n  };\n});\n</script>"
+            },
+            "type": "TextExpression"
+          },
+          "vertical_centering": true,
+          "order": 4,
+          "fit_height": true,
+          "single_width": true,
+          "min_width_css": "1px",
+          "single_height": true,
+          "min_height_css": "0px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "HTML",
+        "id": "bTvqu",
+        "current_parent": "bTkLi2",
+        "default_name": "HTML A",
+        "name": "HTML LocalStorage Logic",
+        "style": "HTML_default_"
+      },
+      "bTvrF": {
+        "properties": {
+          "height": 1,
+          "left": 80,
+          "top": 0,
+          "width": 1,
+          "zindex": 5,
+          "AAQ": {
+            "entries": {
+              "0": "showCrewzPopup"
+            },
+            "type": "TextExpression"
+          },
+          "AAR": true,
+          "order": 5,
+          "collapse_when_hidden": true
+        },
+        "type": "1488796042609x768734193128308700-AAP",
+        "id": "bTvrA",
+        "current_parent": "bTkLi2",
+        "default_name": "JavascripttoBubble A",
+        "name": "JavascripttoBubble showCrewzPopup"
+      },
+      "bTozm0": {
+        "properties": {
+          "height": 280,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 39,
+          "data_source": {
+            "properties": {
+              "value": "custom.event",
+              "parameter_name": {
+                "entries": {
+                  "0": "Event"
+                },
+                "type": "TextExpression"
+              }
+            },
+            "type": "GetParamFromUrl"
+          },
+          "group_type": "custom.event",
+          "vertical_centering": true,
+          "order": 2,
+          "fit_width": false,
+          "fit_height": true,
+          "single_width": true,
+          "min_width_css": "1px",
+          "single_height": true,
+          "min_height_css": "0px",
+          "horiz_alignment": "flex-start",
+          "container_layout": "column",
+          "collapse_when_hidden": true
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "next": {
+                  "type": "Message",
+                  "name": "is_not_empty",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "first_element",
+                "is_slidable": false
+              },
+              "properties": {
+                "constraints": {
+                  "0": {
+                    "key": "Slug",
+                    "value": {
+                      "entries": {
+                        "0": {
+                          "properties": {
+                            "value": "text",
+                            "parameter_name": {
+                              "entries": {
+                                "0": "Event"
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "GetParamFromUrl",
+                          "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                        }
+                      },
+                      "type": "TextExpression"
+                    },
+                    "constraint_type": "equals"
+                  }
+                },
+                "type_to_find": "custom.event"
+              },
+              "type": "Search"
+            },
+            "properties": {
+              "data_source": {
+                "next": {
+                  "type": "Message",
+                  "name": "first_element",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "constraints": {
+                    "0": {
+                      "key": "Slug",
+                      "value": {
+                        "entries": {
+                          "0": {
+                            "properties": {
+                              "value": "text",
+                              "parameter_name": {
+                                "entries": {
+                                  "0": "Event"
+                                },
+                                "type": "TextExpression"
+                              }
+                            },
+                            "type": "GetParamFromUrl",
+                            "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                          }
+                        },
+                        "type": "TextExpression"
+                      },
+                      "constraint_type": "equals"
+                    }
+                  },
+                  "type_to_find": "custom.event"
+                },
+                "type": "Search",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+              }
+            },
+            "type": "State"
+          }
+        },
+        "type": "Group",
+        "id": "bTozh0",
+        "current_parent": "bTkLi2",
+        "default_name": "Group C",
+        "name": "var - event",
+        "style": "Group_transparent_"
+      },
+      "bTpSd0": {
+        "properties": {
+          "height": 280,
+          "left": 10,
+          "top": 10,
+          "width": 280,
+          "zindex": 39,
+          "data_source": {
+            "properties": {
+              "value": "option.os_info_bottom_popup",
+              "parameter_name": {
+                "entries": {
+                  "0": "infopopup"
+                },
+                "type": "TextExpression"
+              }
+            },
+            "type": "GetParamFromUrl"
+          },
+          "group_type": "option.os_info_bottom_popup",
+          "vertical_centering": true,
+          "order": 3,
+          "fit_width": false,
+          "fit_height": true,
+          "single_width": true,
+          "min_width_css": "1px",
+          "single_height": true,
+          "min_height_css": "0px",
+          "horiz_alignment": "flex-start",
+          "container_layout": "column",
+          "collapse_when_hidden": true
+        },
+        "type": "Group",
+        "id": "bTpSb0",
+        "current_parent": "bTkLi2",
+        "default_name": "Group D",
+        "name": "var - Info Popup",
+        "style": "Group_transparent_"
+      }
+    },
+    "name": "vars",
+    "style": "Group_transparent_"
+  },
+  "bTlxP0": {
+    "properties": {
+      "height": 0,
+      "left": 0,
+      "top": 0,
+      "width": 0,
+      "zindex": 39,
+      "floating_reference": "top",
+      "custom_id": "bTOXB",
+      "order": 55,
+      "max_width": 100,
+      "min_width": 0,
+      "fit_height": true,
+      "param_bTizN": {
+        "next": {
+          "type": "Message",
+          "name": "header",
+          "is_slidable": false
+        },
+        "properties": {
+          "value": "option.os_navigation",
+          "parameter_name": {
+            "entries": {
+              "0": "page"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "param_bTlyj0": false,
+      "single_width": false,
+      "max_width_css": "992px",
+      "single_height": false,
+      "min_height_css": "40px",
+      "horiz_alignment": "flex-start",
+      "floating_reference_horizontal": "none",
+      "floating_reference_horizontal_resp": "center"
+    },
+    "states": {
+      "0": {
+        "condition": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "args": "register",
+                  "type": "Message",
+                  "name": "equals",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "parameter_name": {
+                    "entries": {
+                      "0": "page"
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "GetParamFromUrl"
+              },
+              "type": "Message",
+              "name": "or_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "is_empty",
+            "is_slidable": false
+          },
+          "properties": {
+            "parameter_name": {
+              "entries": {
+                "0": "page"
+              },
+              "type": "TextExpression"
+            }
+          },
+          "type": "GetParamFromUrl"
+        },
+        "properties": {
+          "is_visible": false
+        },
+        "type": "State"
+      }
+    },
+    "type": "CustomElement",
+    "id": "bTlxK0",
+    "current_parent": "bTGYf",
+    "default_name": "[Header] Main Header A",
+    "custom_definition_name": "[Header] Main Header"
+  },
+  "bTpSX0": {
+    "properties": {
+      "height": 200,
+      "left": 0,
+      "top": 0,
+      "width": 200,
+      "zindex": 40,
+      "floating_reference": "top",
+      "custom_id": "bTpJF0",
+      "is_visible": false,
+      "order": 57,
+      "max_width": 100,
+      "min_width": 0,
+      "fit_height": false,
+      "param_bTpJt0": {
+        "next": {
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTpSb0"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "single_width": false,
+      "max_width_css": "992px",
+      "single_height": false,
+      "horiz_alignment": "flex-start",
+      "floating_reference_horizontal": "none",
+      "floating_reference_horizontal_resp": "center"
+    },
+    "states": {
+      "0": {
+        "condition": {
+          "next": {
+            "type": "Message",
+            "name": "is_not_empty",
+            "is_slidable": false
+          },
+          "properties": {
+            "parameter_name": {
+              "entries": {
+                "0": "infopopup"
+              },
+              "type": "TextExpression"
+            }
+          },
+          "type": "GetParamFromUrl"
+        },
+        "properties": {
+          "is_visible": true
+        },
+        "type": "State"
+      }
+    },
+    "type": "CustomElement",
+    "id": "bTpSV0",
+    "default_name": "[Bottom Popup] Info Popup A"
+  },
+  "bTqTb0": {
+    "properties": {
+      "height": 1,
+      "left": 0,
+      "top": 0,
+      "width": 4,
+      "zindex": 41,
+      "floating_reference": "top",
+      "custom_id": "bTqSx0",
+      "order": 58,
+      "fit_width": false,
+      "max_width": 100,
+      "min_width": 0,
+      "fit_height": true,
+      "single_width": false,
+      "max_width_css": "420px",
+      "min_width_css": "320px",
+      "single_height": false,
+      "min_height_css": "0px",
+      "horiz_alignment": "flex-start",
+      "floating_reference_horizontal": "none",
+      "floating_reference_horizontal_resp": "left"
+    },
+    "type": "CustomElement",
+    "id": "bTqTZ0",
+    "default_name": "[Popup] Frozen Account A"
+  },
+  "length": 2
+}

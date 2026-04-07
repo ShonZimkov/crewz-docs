@@ -1,0 +1,122 @@
+[
+  {
+    "id": "bTrvk",
+    "name": "magic-login",
+    "type": "APIEvent",
+    "folder": "bTrve",
+    "exposed": true,
+    "parameters": {
+      "0": {
+        "key": "unique id",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 3,
+    "actions": {
+      "0": {
+        "properties": {
+          "to_change": {
+            "next": {
+              "type": "Message",
+              "name": "first_element",
+              "is_slidable": false
+            },
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "_id",
+                  "value": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTrvf",
+                      "param_id": "unique id",
+                      "param_name": "unique id"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  },
+                  "constraint_type": {
+                    "type": "Empty"
+                  }
+                }
+              },
+              "type_to_find": "user"
+            },
+            "type": "Search"
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTrvq"
+      },
+      "1": {
+        "properties": {
+          "email": {
+            "next": {
+              "type": "Message",
+              "name": "email",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTrvq"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "failure_page": "bTGYf",
+          "success_page": "bTjfx0",
+          "just_make_link": true,
+          "success_customize": true,
+          "valid_link_time_frame": 1,
+          "add_parameters_success": true,
+          "url_parameters_success": {
+            "0": {
+              "key": "page",
+              "value": {
+                "entries": {
+                  "0": {
+                    "type": "Empty"
+                  },
+                  "1": "Calendar"
+                },
+                "type": "TextExpression"
+              }
+            }
+          }
+        },
+        "type": "SendMagicLink",
+        "id": "bTrvl"
+      },
+      "2": {
+        "properties": {
+          "parameters_actions": {
+            "0": {
+              "key": "link",
+              "value": "text",
+              "content": {
+                "properties": {
+                  "action_id": "bTrvl"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "list": {
+                "type": "Empty"
+              }
+            }
+          }
+        },
+        "type": "APIReturnData",
+        "id": "bTrvv"
+      }
+    }
+  }
+]

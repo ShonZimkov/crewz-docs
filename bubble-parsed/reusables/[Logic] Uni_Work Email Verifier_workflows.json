@@ -1,0 +1,56 @@
+[
+  {
+    "id": "bTxvA",
+    "type": "CustomEvent",
+    "name": "bTxvA",
+    "properties": {
+      "event_name": "check uni list",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTxvB",
+          "param_name": "email"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTxwC",
+    "type": "1488796042609x768734193128308700-AAX",
+    "name": "bTxup",
+    "properties": {
+      "element_id": "bTxup"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxwO",
+    "type": "CustomEvent",
+    "name": "bTxwO",
+    "properties": {
+      "event_name": "check free domain list (work)",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTxvB",
+          "param_name": "email"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTxwb",
+    "type": "1488796042609x768734193128308700-AAX",
+    "name": "bTxwP",
+    "properties": {
+      "element_id": "bTxwP"
+    },
+    "actionCount": 1
+  }
+]

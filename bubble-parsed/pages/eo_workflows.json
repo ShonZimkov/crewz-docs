@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bUDJJ",
+    "type": "ConditionTrue",
+    "name": "bUDJJ",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_not_empty",
+          "is_slidable": false
+        },
+        "type": "CurrentPageItem",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTtBH1",
+    "type": "ButtonClicked",
+    "name": "bTszn1",
+    "properties": {
+      "element_id": "bTszn1"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTtHH1",
+    "type": "ButtonClicked",
+    "name": "bTtGk1",
+    "properties": {
+      "element_id": "bTtGk1"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTtHU1",
+    "type": "ButtonClicked",
+    "name": "bTtGp1",
+    "properties": {
+      "element_id": "bTtGp1"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTtHh1",
+    "type": "ButtonClicked",
+    "name": "bTtAH1",
+    "properties": {
+      "element_id": "bTtAH1"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTtHs1",
+    "type": "ButtonClicked",
+    "name": "bTtAL1",
+    "properties": {
+      "element_id": "bTtAL1"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTtID1",
+    "type": "ButtonClicked",
+    "name": "bTtAF1",
+    "properties": {
+      "element_id": "bTtAF1"
+    },
+    "actionCount": 1
+  }
+]

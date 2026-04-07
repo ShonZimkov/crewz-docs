@@ -1,0 +1,173 @@
+[
+  {
+    "id": "bTziI",
+    "type": "ConditionTrue",
+    "name": "bTziI",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_not_empty",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTzhj"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTziT",
+    "type": "ButtonClicked",
+    "name": "bTyyC",
+    "properties": {
+      "element_id": "bTyyC"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTzjd",
+    "type": "ButtonClicked",
+    "name": "bTzhq",
+    "properties": {
+      "element_id": "bTzhq"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUAON",
+    "type": "ButtonClicked",
+    "name": "bUAOF",
+    "properties": {
+      "element_id": "bUAOF"
+    },
+    "actionCount": 5
+  },
+  {
+    "id": "bUAln",
+    "type": "ButtonClicked",
+    "name": "bUAkO",
+    "properties": {
+      "element_id": "bUAkO"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bUBZw",
+    "type": "ButtonClicked",
+    "name": "bUAkl",
+    "properties": {
+      "element_id": "bUAkl"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUBmr",
+    "type": "ButtonClicked",
+    "name": "bUBmg",
+    "properties": {
+      "element_id": "bUBmg"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUBzK",
+    "type": "ButtonClicked",
+    "name": "bTyuT",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_false",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "custom.expand__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTyuA"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTyuT"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUBzV",
+    "type": "ButtonClicked",
+    "name": "bTyuT",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.expand__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTyuA"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTyuT"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUCAN",
+    "type": "ButtonClicked",
+    "name": "bUByf",
+    "properties": {
+      "element_id": "bUByf"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUDNP0",
+    "type": "ConditionTrue",
+    "name": "bUDNP0",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "next": {
+                "type": "Message",
+                "name": "not_logged_in",
+                "is_slidable": false
+              },
+              "type": "CurrentUser",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "and_",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTysm"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 1
+  }
+]

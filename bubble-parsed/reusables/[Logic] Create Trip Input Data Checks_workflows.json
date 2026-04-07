@@ -1,0 +1,32 @@
+[
+  {
+    "id": "bTwiN",
+    "type": "ConditionTrue",
+    "name": "bTwiN",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTwhM"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTwim",
+    "type": "CustomEvent",
+    "name": "bTwim",
+    "properties": {
+      "event_name": "Check All Data is Valid"
+    },
+    "actionCount": 1
+  }
+]

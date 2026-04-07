@@ -1,0 +1,24 @@
+{
+  "id": "organization",
+  "name": "Organization",
+  "display": "Organization",
+  "fields": {
+    "name_text": {
+      "display": "name",
+      "value": "text"
+    },
+    "domain_text": {
+      "display": "domain",
+      "value": "text"
+    },
+    "privatenetwork__boolean": {
+      "display": "PrivateNetwork?",
+      "value": "boolean"
+    },
+    "organization_type_option_organization_type": {
+      "display": "Organization Type",
+      "value": "option.organization_type"
+    }
+  },
+  "privacy_rules": {}
+}

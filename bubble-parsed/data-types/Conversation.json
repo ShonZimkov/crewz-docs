@@ -1,0 +1,35 @@
+{
+  "id": "conversation",
+  "name": "Conversation",
+  "display": "Conversation",
+  "fields": {
+    "participants_list_user": {
+      "display": "Participants",
+      "value": "list.user"
+    },
+    "conversation_title_text": {
+      "display": "Conversation Title",
+      "value": "text"
+    },
+    "messages_list_custom_message": {
+      "display": "Messages - deleted",
+      "value": "list.custom.message",
+      "deleted": true
+    },
+    "latest_message_custom_message": {
+      "display": "Latest Message",
+      "value": "custom.message"
+    },
+    "linked_offer_custom_offers_for_participation": {
+      "display": "Linked Offer - deleted",
+      "value": "custom.offers_for_participation",
+      "deleted": true
+    },
+    "linked_carpool_custom_participation_to_an_event": {
+      "display": "Linked Carpool - deleted",
+      "value": "custom.participation_to_an_event",
+      "deleted": true
+    }
+  },
+  "privacy_rules": {}
+}

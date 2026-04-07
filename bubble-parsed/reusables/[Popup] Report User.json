@@ -1,0 +1,31 @@
+{
+  "id": "bTqGZ1",
+  "name": "[Popup] Report User",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 1,
+    "width": 4,
+    "zindex": 15,
+    "element_type": "Popup",
+    "group_type": "custom.conversation",
+    "order": 21,
+    "row_gap": 40,
+    "use_gap": false,
+    "fit_width": true,
+    "fit_height": true,
+    "padding_top": 16,
+    "min_width_px": 320,
+    "padding_left": 16,
+    "default_width": 200,
+    "padding_right": 16,
+    "padding_bottom": 16,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 4,
+  "workflowCount": 6
+}

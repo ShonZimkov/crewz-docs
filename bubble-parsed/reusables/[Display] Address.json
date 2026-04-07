@@ -1,0 +1,84 @@
+{
+  "id": "bTnhB",
+  "name": "[Display] Address",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "background_style": "none",
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "custom.offers_for_participation",
+        "optional": true,
+        "param_id": "bTnhF",
+        "param_name": "Related Offer",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "custom.participation_to_an_event",
+        "optional": true,
+        "param_id": "bTnhG",
+        "param_name": "Related Trip",
+        "editor_type": "DynamicValue"
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": false,
+        "param_id": "bTnhN",
+        "param_name": "Geo Address",
+        "editor_type": "DynamicValue"
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": false,
+        "param_id": "bTnhR",
+        "param_name": "Text Address",
+        "editor_type": "DynamicValue"
+      },
+      "4": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bTnia",
+        "param_name": "Bold?",
+        "editor_type": "Checkbox",
+        "default_value": false
+      },
+      "5": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bTniz",
+        "param_name": "12px",
+        "editor_type": "Checkbox",
+        "default_value": false
+      },
+      "6": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bTokm0",
+        "param_name": "13px",
+        "editor_type": "Checkbox",
+        "default_value": false
+      },
+      "7": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTrub",
+        "param_name": "text element ID",
+        "editor_type": "DynamicValue"
+      }
+    },
+    "min_width_px": 0,
+    "default_width": 200,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 3,
+  "workflowCount": 0
+}

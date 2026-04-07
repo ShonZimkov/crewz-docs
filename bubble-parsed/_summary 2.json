@@ -1,0 +1,18 @@
+{
+  "exportFile": "framilies-events.bubble",
+  "parsedAt": "2026-02-03T00:08:00.502Z",
+  "counts": {
+    "pages": 14,
+    "reusables": 87,
+    "backendWorkflows": 119,
+    "dataTypes": 38,
+    "optionSets": 37
+  },
+  "structure": {
+    "pages": "pages/_index.json",
+    "reusables": "reusables/_index.json",
+    "backendWorkflows": "workflows/backend/_index.json",
+    "dataTypes": "data-types/_index.json",
+    "optionSets": "option-sets/_index.json"
+  }
+}

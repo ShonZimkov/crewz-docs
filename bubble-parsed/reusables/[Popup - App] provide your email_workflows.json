@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bTNGH",
+    "type": "ButtonClicked",
+    "name": "bTltb1",
+    "properties": {
+      "element_id": "bTltb1"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTnrB",
+    "type": "CustomEvent",
+    "name": "bTnrB",
+    "properties": {
+      "event_name": "open popup Change Email"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTkQn0",
+    "type": "ButtonClicked",
+    "name": "bTlta1",
+    "properties": {
+      "element_id": "bTlta1"
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTkRh0",
+    "type": "CustomEvent",
+    "name": "bTkRh0",
+    "properties": {
+      "event_name": "open popup SMS off"
+    },
+    "actionCount": 3
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "id": "bTuMr0",
+  "name": "[Component] Create Trip Instance",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 0,
+    "width": 0,
+    "zindex": 13,
+    "element_type": "Group",
+    "group_type": "custom.event_instance",
+    "order": 4,
+    "fit_width": false,
+    "unique_id": {
+      "entries": {
+        "0": "scroll-create-carpool"
+      },
+      "type": "TextExpression"
+    },
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTuvS0",
+        "param_name": "init?",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "number",
+        "optional": false,
+        "param_id": "bTuxc",
+        "param_name": "index",
+        "editor_type": "DynamicValue"
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTwNg1",
+        "param_name": "midnight checkbox?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bUAPx"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "3": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bTzjJ",
+        "param_name": "ski resort?",
+        "editor_type": "Checkbox"
+      },
+      "4": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bUAOv",
+        "param_name": "universty?",
+        "editor_type": "Checkbox"
+      }
+    },
+    "min_width_px": 40,
+    "default_width": 992,
+    "min_height_px": 0,
+    "wf_folder_list": {
+      "bTuwV": "1st Form Updates",
+      "bTuiP0": "Tooltips",
+      "bTuiQ0": "Trigger UX",
+      "bTuic0": "Toggles",
+      "bTuid0": "Locations",
+      "bTujG0": "Trip Creation",
+      "bTutU0": "Trip Summary"
+    },
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "overflow_scroll": true,
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 56
+}

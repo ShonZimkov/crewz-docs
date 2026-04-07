@@ -1,0 +1,26 @@
+{
+  "id": "bTkkx",
+  "name": "[Element] Notifications Icon",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 30,
+    "width": 30,
+    "zindex": 15,
+    "element_type": "Group",
+    "order": 4,
+    "fit_width": true,
+    "fit_height": true,
+    "min_width_px": 40,
+    "default_width": 40,
+    "min_height_px": 40,
+    "vert_alignment": "center",
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "relative",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 1,
+  "workflowCount": 1
+}

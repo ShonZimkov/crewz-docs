@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bTocW0",
+    "type": "ConditionTrue",
+    "name": "bTocW0",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_hovered",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTobb0"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bToci0",
+    "type": "ConditionTrue",
+    "name": "bToci0",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "isnt_hovered",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTobb0"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 1
+  }
+]

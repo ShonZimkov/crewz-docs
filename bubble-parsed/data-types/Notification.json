@@ -1,0 +1,40 @@
+{
+  "id": "notification",
+  "name": "Notification",
+  "display": "Notification",
+  "fields": {
+    "user_user": {
+      "display": "User",
+      "value": "user"
+    },
+    "notif_title_text": {
+      "display": "Notif Title",
+      "value": "text"
+    },
+    "notif_content_text": {
+      "display": "Notif Content",
+      "value": "text"
+    },
+    "linked_event_custom_event": {
+      "display": "Linked Event",
+      "value": "custom.event"
+    },
+    "type_option_os_notification_type": {
+      "display": "Type",
+      "value": "option.os_notification_type"
+    },
+    "linked_conversation_custom_conversation": {
+      "display": "Linked Conversation",
+      "value": "custom.conversation"
+    },
+    "linked_offer_custom_offers_for_participation": {
+      "display": "Linked offer",
+      "value": "custom.offers_for_participation"
+    },
+    "linked_carpool_custom_participation_to_an_event": {
+      "display": "Linked Carpool",
+      "value": "custom.participation_to_an_event"
+    }
+  },
+  "privacy_rules": {}
+}

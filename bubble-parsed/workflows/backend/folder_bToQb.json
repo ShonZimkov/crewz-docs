@@ -1,0 +1,640 @@
+[
+  {
+    "id": "bToQh",
+    "name": "edit-trip-update-preference",
+    "type": "APIEvent",
+    "folder": "bToQb",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "trip",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "new pref",
+        "value": "option.riding_preference",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 3,
+    "actions": {
+      "0": {
+        "properties": {
+          "condition": {
+            "next": {
+              "args": {
+                "properties": {
+                  "option_set": "option.riding_preference",
+                  "option_value": "ride___drive"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "args": {
+                        "properties": {
+                          "option_set": "option.riding_preference",
+                          "option_value": "ride___drive"
+                        },
+                        "type": "OneOptionValue",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "not_equals",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "riding_pref_option_riding_preference",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "btype_id": "custom.participation_to_an_event",
+                    "event_id": "bToQc",
+                    "param_id": "trip",
+                    "param_name": "trip"
+                  },
+                  "type": "APIEventParameter",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "not_equals",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "option.riding_preference",
+              "event_id": "bToQc",
+              "param_id": "new pref",
+              "param_name": "new pref"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "riding_pref_option_riding_preference",
+              "value": {
+                "properties": {
+                  "btype_id": "option.riding_preference",
+                  "event_id": "bToQc",
+                  "param_id": "new pref",
+                  "param_name": "new pref"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "show_in_option_riding_preference",
+              "value": {
+                "properties": {
+                  "btype_id": "option.riding_preference",
+                  "event_id": "bToQc",
+                  "param_id": "new pref",
+                  "param_name": "new pref"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bToQc",
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bToRH"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "args": {
+                "properties": {
+                  "option_set": "option.riding_preference",
+                  "option_value": "ride___drive"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "args": {
+                        "properties": {
+                          "option_set": "option.riding_preference",
+                          "option_value": "ride___drive"
+                        },
+                        "type": "OneOptionValue",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "not_equals",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "riding_pref_option_riding_preference",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "btype_id": "custom.participation_to_an_event",
+                    "event_id": "bToQc",
+                    "param_id": "trip",
+                    "param_name": "trip"
+                  },
+                  "type": "APIEventParameter",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "equals",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "option.riding_preference",
+              "event_id": "bToQc",
+              "param_id": "new pref",
+              "param_name": "new pref"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bToRq",
+          "_wf_param_trip": {
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bToQc",
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_new pref": {
+            "properties": {
+              "btype_id": "option.riding_preference",
+              "event_id": "bToQc",
+              "param_id": "new pref",
+              "param_name": "new pref"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bToSI"
+      },
+      "2": {
+        "properties": {
+          "condition": {
+            "next": {
+              "args": {
+                "properties": {
+                  "option_set": "option.riding_preference",
+                  "option_value": "ride___drive"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "args": {
+                        "properties": {
+                          "option_set": "option.riding_preference",
+                          "option_value": "ride___drive"
+                        },
+                        "type": "OneOptionValue",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "equals",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "riding_pref_option_riding_preference",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "btype_id": "custom.participation_to_an_event",
+                    "event_id": "bToQc",
+                    "param_id": "trip",
+                    "param_name": "trip"
+                  },
+                  "type": "APIEventParameter",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "not_equals",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "option.riding_preference",
+              "event_id": "bToQc",
+              "param_id": "new pref",
+              "param_name": "new pref"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bToRS",
+          "_wf_param_trip": {
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bToQc",
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_new pref": {
+            "properties": {
+              "btype_id": "option.riding_preference",
+              "event_id": "bToQc",
+              "param_id": "new pref",
+              "param_name": "new pref"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bToSN"
+      }
+    }
+  },
+  {
+    "id": "bToRX",
+    "name": "edit-trip-pref-was-ride-or-drive",
+    "type": "APIEvent",
+    "folder": "bToQb",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "trip",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "new pref",
+        "value": "option.riding_preference",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "show_in_option_riding_preference",
+              "value": {
+                "properties": {
+                  "btype_id": "option.riding_preference",
+                  "event_id": "bToRS",
+                  "param_id": "new pref",
+                  "param_name": "new pref"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "riding_pref_option_riding_preference",
+              "value": {
+                "properties": {
+                  "btype_id": "option.riding_preference",
+                  "event_id": "bToRS",
+                  "param_id": "new pref",
+                  "param_name": "new pref"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bToRS",
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bToRj"
+      },
+      "1": {
+        "properties": {
+          "to_delete": {
+            "next": {
+              "type": "Message",
+              "name": "related_rider_or_driver_custom_participation_to_an_event",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bToRS",
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "DeleteThing",
+        "id": "bToRl"
+      }
+    }
+  },
+  {
+    "id": "bToRx",
+    "name": "edit-trip-pref-now-turned-ride-or-drive",
+    "type": "APIEvent",
+    "folder": "bToQb",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "trip",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "new pref",
+        "value": "option.riding_preference",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "show_in_option_riding_preference",
+              "value": {
+                "properties": {
+                  "option_set": "option.riding_preference",
+                  "option_value": "riding"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "riding_pref_option_riding_preference",
+              "value": {
+                "properties": {
+                  "btype_id": "option.riding_preference",
+                  "event_id": "bToRq",
+                  "param_id": "new pref",
+                  "param_name": "new pref"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bToRq",
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bToRv"
+      },
+      "1": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTehM0",
+          "_wf_param_trip": {
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bToRq",
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_event": {
+            "next": {
+              "type": "Message",
+              "name": "attached_event_custom_event",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bToRq",
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bToSD"
+      }
+    }
+  },
+  {
+    "id": "bTogH",
+    "name": "edit-trip-calendar-view",
+    "type": "APIEvent",
+    "folder": "bToQb",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "trip",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "date_for_ordering_date",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "from_time_api_date",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTogF",
+                  "param_id": "trip",
+                  "param_name": "trip"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "next": {
+              "type": "Message",
+              "name": "first_element"
+            },
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "attached_carpool_custom_participation_to_an_event",
+                  "value": {
+                    "properties": {
+                      "btype_id": "custom.participation_to_an_event",
+                      "event_id": "bTogF",
+                      "param_id": "trip",
+                      "param_name": "trip"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "equals"
+                }
+              },
+              "type_to_find": "custom.calendar_view"
+            },
+            "type": "Search"
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTogL"
+      }
+    }
+  }
+]

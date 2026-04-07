@@ -1,0 +1,221 @@
+{
+  "id": "bTtKP0",
+  "name": "[Logic] Invalid Adress Check",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "background_style": "none",
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": false,
+        "param_id": "bTtKT0",
+        "param_name": "origin",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTtKa0",
+        "param_name": "invalid same address origin/destination?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTtKU0"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": true,
+        "param_id": "bTwcH",
+        "param_name": "destination",
+        "editor_type": "DynamicValue"
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": true,
+        "param_id": "bTwcI",
+        "param_name": "return address",
+        "editor_type": "DynamicValue"
+      },
+      "4": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTwdv",
+        "param_name": "origin invalid type?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTwdP"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "5": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTwdz",
+        "param_name": "destination invalid type?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTwdj"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "6": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTweA",
+        "param_name": "return invalid type?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTwdp"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "7": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTwgF",
+        "param_name": "Overall invalid?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "next": {
+              "next": {
+                "args": {
+                  "next": {
+                    "type": "Message",
+                    "name": "get_group_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTwdP"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "next": {
+                  "args": {
+                    "next": {
+                      "type": "Message",
+                      "name": "get_group_data",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "element_id": "bTwdj"
+                    },
+                    "type": "GetElement",
+                    "is_slidable": false
+                  },
+                  "next": {
+                    "args": {
+                      "next": {
+                        "type": "Message",
+                        "name": "get_group_data",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "element_id": "bTwdp"
+                      },
+                      "type": "GetElement",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "or_",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "or_",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "or_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "is_true",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTtKU0"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "8": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTwjz",
+        "param_name": "invalid same address destination/return?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTwjt"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      }
+    },
+    "min_width_px": 0,
+    "default_width": 200,
+    "min_height_px": 120,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 12,
+  "workflowCount": 0
+}

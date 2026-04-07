@@ -1,0 +1,102 @@
+[
+  {
+    "id": "bTgrL",
+    "type": "ButtonClicked",
+    "name": "bTgqh",
+    "properties": {
+      "element_id": "bTgqh"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTsEv",
+    "type": "ButtonClicked",
+    "name": "bTsEL",
+    "properties": {
+      "element_id": "bTsEL"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTjVo0",
+    "type": "ButtonClicked",
+    "name": "bTgqW",
+    "properties": {
+      "element_id": "bTgqW",
+      "wf_folder": "bTfvG0"
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTjVu0",
+    "type": "CustomEvent",
+    "name": "bTjVu0",
+    "properties": {
+      "event_name": "Trip Details Notfication",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.participation_to_an_event",
+          "optional": false,
+          "param_id": "bTjWL0",
+          "param_name": "carpool"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTjWF0",
+    "type": "CustomEvent",
+    "name": "bTjWF0",
+    "properties": {
+      "event_name": "Invites Notfication",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bTjWR0",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTjWe0",
+    "type": "CustomEvent",
+    "name": "bTjWe0",
+    "properties": {
+      "event_name": "Message Notfication",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.conversation",
+          "optional": false,
+          "param_id": "bTjWL0",
+          "param_name": "conversation"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlzx0",
+    "type": "CustomEvent",
+    "name": "bTlzx0",
+    "properties": {
+      "event_name": "Trip Rate Notification",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bTneX",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 2
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "bTNGH",
+    "type": "ButtonClicked",
+    "name": "bTMLi0",
+    "properties": {
+      "element_id": "bTMLi0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bToPz",
+    "type": "ConditionTrue",
+    "name": "bToPz",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "type": "Message",
+                  "name": "is_visible",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTMLF0"
+                },
+                "type": "ThisElement",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "and_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "is_empty",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTMLF0"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTkQn0",
+    "type": "ButtonClicked",
+    "name": "bTMLc0",
+    "properties": {
+      "element_id": "bTMLc0"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTkRh0",
+    "type": "CustomEvent",
+    "name": "bTkRh0",
+    "properties": {
+      "event_name": "open popup",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.participation_to_an_event",
+          "optional": false,
+          "param_id": "bTkRi0",
+          "param_name": "trip"
+        }
+      }
+    },
+    "actionCount": 3
+  }
+]

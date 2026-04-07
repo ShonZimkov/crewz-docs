@@ -1,0 +1,55 @@
+[
+  {
+    "id": "bUCpV",
+    "type": "ButtonClicked",
+    "name": "bUCoy",
+    "properties": {
+      "element_id": "bUCoy"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUCpd",
+    "type": "CustomEvent",
+    "name": "bUCpd",
+    "properties": {
+      "event_name": "Create/Find Event Brite Connection",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bUCph",
+          "param_name": "user"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUCqj",
+    "type": "ButtonClicked",
+    "name": "bUCqS",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_empty",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUCqY"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bUCqS"
+    },
+    "actionCount": 6
+  }
+]

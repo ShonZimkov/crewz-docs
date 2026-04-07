@@ -1,0 +1,35 @@
+{
+  "id": "os_faq",
+  "name": "OS FAQ",
+  "display": "OS FAQ",
+  "attributes": {
+    "order": {
+      "display": "Order - deleted",
+      "value": "number",
+      "deleted": true,
+      "creation_source": "editor"
+    },
+    "answer": {
+      "display": "Answer",
+      "value": "text",
+      "creation_source": "editor"
+    },
+    "category": {
+      "display": "Category - deleted",
+      "value": "text",
+      "deleted": true,
+      "creation_source": "editor"
+    },
+    "question": {
+      "display": "Question",
+      "value": "text",
+      "creation_source": "editor"
+    },
+    "category0": {
+      "display": "FAQ Category",
+      "value": "option.os_faq_category",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

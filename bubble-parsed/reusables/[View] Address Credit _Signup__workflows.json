@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bUCFP",
+    "type": "ButtonClicked",
+    "name": "bUCEm",
+    "properties": {
+      "element_id": "bUCEm"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUCHO",
+    "type": "ButtonClicked",
+    "name": "bUCEJ",
+    "properties": {
+      "element_id": "bUCEJ"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUCHU",
+    "type": "ConditionTrue",
+    "name": "bUCHU",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUCAX"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUCJX",
+    "type": "ButtonClicked",
+    "name": "bUCJH",
+    "properties": {
+      "element_id": "bUCJH"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUCJx",
+    "type": "CustomEvent",
+    "name": "bUCJx",
+    "properties": {
+      "event_name": "trigger check routes inputs"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bUCKf",
+    "type": "CustomEvent",
+    "name": "bUCKf",
+    "properties": {
+      "event_name": "save routes and go to signup"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUCKx",
+    "type": "1581095540181x938333534159634400-AAI",
+    "name": "bUCKD",
+    "properties": {
+      "element_id": "bUCKD"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUCLP",
+    "type": "1581095540181x938333534159634400-AGg",
+    "name": "bUCKJ",
+    "properties": {
+      "element_id": "bUCKJ"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUCLh",
+    "type": "1488796042609x768734193128308700-AAX",
+    "name": "bUCLi",
+    "properties": {
+      "element_id": "bUCLi"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUCNI",
+    "type": "CustomEvent",
+    "name": "bUCNI",
+    "properties": {
+      "event_name": "check passed IDs list"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUCxt",
+    "type": "CustomEvent",
+    "name": "bUCxt",
+    "properties": {
+      "event_name": "reset routes list",
+      "workflow_disabled": true
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUCyJ",
+    "type": "ConditionTrue",
+    "name": "bUCyJ",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "next": {
+                "args": "yes",
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "resetroute"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "type": "Message",
+            "name": "and_",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUCAX"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "workflow_disabled": true
+    },
+    "actionCount": 1
+  }
+]

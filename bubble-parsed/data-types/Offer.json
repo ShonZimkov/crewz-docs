@@ -1,0 +1,192 @@
+{
+  "id": "offers_for_participation",
+  "name": "Offer",
+  "display": "Offer",
+  "fields": {
+    "driver_user": {
+      "display": "Driver",
+      "value": "user"
+    },
+    "driver1_user": {
+      "display": "Driver - deleted",
+      "value": "user",
+      "deleted": true
+    },
+    "price_number": {
+      "display": "Price",
+      "value": "number"
+    },
+    "charge_id_text": {
+      "display": "Charge ID",
+      "value": "text"
+    },
+    "payment_number": {
+      "display": "payment - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "invited_by_user": {
+      "display": "invited by",
+      "value": "user"
+    },
+    "depart_time_date": {
+      "display": "Driver Depart time (not use) - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "detour_time_text": {
+      "display": "detour_time",
+      "value": "text"
+    },
+    "pickup_time_date": {
+      "display": "Driver pickup time  (not use) - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "sending_user_user": {
+      "display": "Sending User",
+      "value": "user"
+    },
+    "driver_earn_number": {
+      "display": "App Fee",
+      "value": "number"
+    },
+    "drop_off_time_date": {
+      "display": "Driver Drop off time  (not use) - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "rider_of_trip_user": {
+      "display": "Rider",
+      "value": "user"
+    },
+    "recieving_user_user": {
+      "display": "Recieving User",
+      "value": "user"
+    },
+    "destination_time_date": {
+      "display": "Driver Destination time (not use) - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "scheduled_payment_text": {
+      "display": "Scheduled payment",
+      "value": "text"
+    },
+    "linked_event_custom_event": {
+      "display": "Linked Event",
+      "value": "custom.event"
+    },
+    "dropoff_geographic_address": {
+      "display": "Dropoff - deleted",
+      "value": "geographic_address",
+      "deleted": true
+    },
+    "rider_depart_end_time_date": {
+      "display": "Rider Depart End time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "rider_pickup_end_time_date": {
+      "display": "Rider pickup end time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "driver_pickup_time_max_date": {
+      "display": "Driver_pickup_time_max - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "driver_pickup_time_min_date": {
+      "display": "Driver_pickup_time_min - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "rider_dropoff_end_time_date": {
+      "display": "Rider dropoff end time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "rider_depart_start_time_date": {
+      "display": "Depart Time",
+      "value": "date"
+    },
+    "rider_pickup_start_time_date": {
+      "display": "Pickup Time",
+      "value": "date"
+    },
+    "rider_dropoff_start_time_date": {
+      "display": "Dropoff Time",
+      "value": "date"
+    },
+    "status_option_status_of_offer": {
+      "display": "Status",
+      "value": "option.status_of_offer",
+      "default_val": "pending"
+    },
+    "stripe_payment_intent_id_text": {
+      "display": "Stripe Payment Intent ID",
+      "value": "text"
+    },
+    "georgaphical_geographic_address": {
+      "display": "Pickup - deleted",
+      "value": "geographic_address",
+      "deleted": true
+    },
+    "rider_destination_end_time_date": {
+      "display": "Rider Destination end time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "rider_pickup_geographic_address": {
+      "display": "Rider Pickup ADDRESS - deleted",
+      "value": "geographic_address",
+      "deleted": true
+    },
+    "notification_custom_notification": {
+      "display": "Notification",
+      "value": "custom.notification"
+    },
+    "rider_dropoff_geographic_address": {
+      "display": "Rider Dropoff ADDRESS - deleted",
+      "value": "geographic_address",
+      "deleted": true
+    },
+    "rider_destination_start_time_date": {
+      "display": "Destination Time",
+      "value": "date"
+    },
+    "confirmed_as_option_riding_preference": {
+      "display": "Confirmed As",
+      "value": "option.riding_preference"
+    },
+    "driver_pickup_time__range__date_range": {
+      "display": "Driver pickup time (range) - deleted",
+      "value": "date_range",
+      "deleted": true
+    },
+    "rider_custom_participation_to_an_event": {
+      "display": "Rider - deleted",
+      "value": "custom.participation_to_an_event",
+      "deleted": true
+    },
+    "driver_custom_participation_to_an_event": {
+      "display": "Driver_trip - deleted",
+      "value": "custom.participation_to_an_event",
+      "deleted": true
+    },
+    "notification_24h_scheduled_ids_list_text": {
+      "display": "Notification 24H Scheduled IDs",
+      "value": "list.text"
+    },
+    "linked_carpool_custom_participation_to_an_event": {
+      "display": "Rider Trip Details",
+      "value": "custom.participation_to_an_event"
+    },
+    "current_user_trip_custom_participation_to_an_event": {
+      "display": "Driver Trip Details",
+      "value": "custom.participation_to_an_event"
+    }
+  },
+  "privacy_rules": {}
+}

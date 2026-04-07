@@ -1,0 +1,72 @@
+{
+  "id": "bToSg",
+  "name": "[Component] Custom Map (Invites)",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "border_roundness": 10,
+    "element_type": "Group",
+    "background_style": "none",
+    "fit_width": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": false,
+        "param_id": "bToSn",
+        "param_name": "origin",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": false,
+        "param_id": "bToSr",
+        "param_name": "destination",
+        "editor_type": "DynamicValue"
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": false,
+        "param_id": "bToSs",
+        "param_name": "waypoint1",
+        "editor_type": "DynamicValue"
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": false,
+        "param_id": "bToSt",
+        "param_name": "waypoint2",
+        "editor_type": "DynamicValue"
+      },
+      "4": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": false,
+        "param_id": "bToSx",
+        "param_name": "IsConfirmedDriver?",
+        "editor_type": "DynamicValue"
+      },
+      "5": {
+        "is_list": false,
+        "btype_id": "number",
+        "optional": false,
+        "param_id": "bToUN",
+        "param_name": "map id",
+        "editor_type": "DynamicValue"
+      }
+    },
+    "single_width": false,
+    "default_width": 200,
+    "min_height_px": 200,
+    "element_version": 5,
+    "container_layout": "column",
+    "responsive_version": 1,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 3
+}

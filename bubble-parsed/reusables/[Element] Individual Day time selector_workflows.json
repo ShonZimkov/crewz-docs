@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bTpux",
+    "type": "InputChanged",
+    "name": "bTpuj",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "get_not_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTpuj"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "element_id": "bTpuj"
+    },
+    "actionCount": 2
+  }
+]

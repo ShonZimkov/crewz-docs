@@ -1,0 +1,351 @@
+[
+  {
+    "id": "bTnKP",
+    "type": "ButtonClicked",
+    "name": "bTreb",
+    "properties": {
+      "element_id": "bTreb",
+      "wf_folder": "bTiMm2"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTnKs",
+    "type": "ButtonClicked",
+    "name": "bTrez",
+    "properties": {
+      "element_id": "bTrez",
+      "wf_folder": "bTiMm2"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bToQQ",
+    "type": "ButtonClicked",
+    "name": "bTrfb",
+    "properties": {
+      "condition": {
+        "type": "ElementParent",
+        "is_slidable": false
+      },
+      "element_id": "bTrfb",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bToQX",
+    "type": "ButtonClicked",
+    "name": "bTrfp",
+    "properties": {
+      "condition": {
+        "type": "ElementParent",
+        "is_slidable": false
+      },
+      "element_id": "bTrfp",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTrqg",
+    "type": "ButtonClicked",
+    "name": "bTrlt",
+    "properties": {
+      "element_id": "bTrlt",
+      "wf_folder": "bTrsL"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTrqr",
+    "type": "ButtonClicked",
+    "name": "bTrmp",
+    "properties": {
+      "element_id": "bTrmp",
+      "wf_folder": "bTrsL"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTrqz",
+    "type": "ButtonClicked",
+    "name": "bTrmv",
+    "properties": {
+      "element_id": "bTrmv",
+      "wf_folder": "bTrsL"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTrrP",
+    "type": "ButtonClicked",
+    "name": "bTrnC",
+    "properties": {
+      "element_id": "bTrnC",
+      "wf_folder": "bTrsL"
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTrrt",
+    "type": "CustomEvent",
+    "name": "bTrrt",
+    "properties": {
+      "event_name": "Save individual days list (copy)",
+      "wf_folder": "bTrsL"
+    },
+    "actionCount": 8
+  },
+  {
+    "id": "bTsev",
+    "type": "ButtonClicked",
+    "name": "bTseP",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTseE"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTseP"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTsfH",
+    "type": "ButtonClicked",
+    "name": "bTseP",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_false",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTseE"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTseP"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiIS2",
+    "type": "ButtonClicked",
+    "name": "bTrer",
+    "properties": {
+      "element_id": "bTrer",
+      "wf_folder": "bTiMn2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiIZ2",
+    "type": "ButtonClicked",
+    "name": "bTreT",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": "0",
+            "type": "Message",
+            "name": "equals",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "custom.clicked_",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTreT"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTreT",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiIj2",
+    "type": "ButtonClicked",
+    "name": "bTreT",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": "1",
+            "type": "Message",
+            "name": "equals",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "custom.clicked_",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTreT"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTreT",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiIq2",
+    "type": "ButtonClicked",
+    "name": "bTreV",
+    "properties": {
+      "element_id": "bTreV",
+      "wf_folder": "bTiMn2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiJx2",
+    "type": "ButtonClicked",
+    "name": "bTrfb",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_false",
+          "is_slidable": false
+        },
+        "type": "ElementParent",
+        "is_slidable": false
+      },
+      "element_id": "bTrfb",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiKF2",
+    "type": "ButtonClicked",
+    "name": "bTrfp",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_false",
+          "is_slidable": false
+        },
+        "type": "ElementParent",
+        "is_slidable": false
+      },
+      "element_id": "bTrfp",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiKd2",
+    "type": "ButtonClicked",
+    "name": "bTrfv",
+    "properties": {
+      "element_id": "bTrfv"
+    },
+    "actionCount": 5
+  },
+  {
+    "id": "bTpMV0",
+    "type": "CustomEvent",
+    "name": "bTpMV0",
+    "properties": {
+      "event_name": "Show Info Popup",
+      "wf_folder": "bTiMn2",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "option.os_info_bottom_popup",
+          "optional": false,
+          "param_id": "bTpLB0",
+          "param_name": "Info Popup"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTrtD0",
+    "type": "ButtonClicked",
+    "name": "bTrmd",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "type": "ElementParent",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "contains",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "custom.chosen_days__general__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTrmN"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTrmd",
+      "wf_folder": "bTrsL"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTrtP0",
+    "type": "ButtonClicked",
+    "name": "bTrmd",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "type": "ElementParent",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "not_contains",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "custom.chosen_days__general__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTrmN"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTrmd",
+      "wf_folder": "bTrsL"
+    },
+    "actionCount": 1
+  }
+]

@@ -1,0 +1,1703 @@
+[
+  {
+    "id": "bTqjz0",
+    "name": "create referral link",
+    "type": "APIEvent",
+    "folder": "bTqjt0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "destination",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "event",
+        "value": "custom.event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": true
+      }
+    },
+    "actionCount": 5,
+    "actions": {
+      "0": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.event",
+              "event_id": "bTqju0",
+              "optional": true,
+              "param_id": "event",
+              "param_name": "event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "initial_values": {
+            "0": {
+              "key": "destination_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_id",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "custom.event",
+                      "event_id": "bTqju0",
+                      "optional": true,
+                      "param_id": "event",
+                      "param_name": "event"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "os_destination_kind_option____os_referral_link_destination",
+              "value": {
+                "properties": {
+                  "option_set": "option.___os_referral_link_destination",
+                  "option_value": "event"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "destination_url_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "arbitrary_text": {
+                        "entries": {
+                          "0": "",
+                          "1": {
+                            "properties": {
+                              "name": "Website Home"
+                            },
+                            "type": "PageData",
+                            "is_slidable": false
+                          },
+                          "2": "?page=",
+                          "3": {
+                            "next": {
+                              "type": "Message",
+                              "name": "display",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "option_set": "option.os_navigation",
+                              "option_value": "landing"
+                            },
+                            "type": "OptionValue"
+                          },
+                          "4": "&Event=",
+                          "5": {
+                            "next": {
+                              "type": "Message",
+                              "name": "_id",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "custom.event",
+                              "event_id": "bTqju0",
+                              "optional": true,
+                              "param_id": "event",
+                              "param_name": "event"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          },
+                          "6": ""
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "ArbitraryText"
+                  },
+                  "1": ""
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "owner___referrer_user",
+              "value": {
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTqju0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.referral_link"
+        },
+        "type": "NewThing",
+        "id": "bTqkA0"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.event",
+              "event_id": "bTqju0",
+              "optional": true,
+              "param_id": "event",
+              "param_name": "event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "initial_values": {
+            "0": {
+              "key": "os_destination_kind_option____os_referral_link_destination",
+              "value": {
+                "properties": {
+                  "option_set": "option.___os_referral_link_destination",
+                  "option_value": "signup"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "owner___referrer_user",
+              "value": {
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTqju0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.referral_link"
+        },
+        "type": "NewThing",
+        "id": "bTqsJ0"
+      },
+      "2": {
+        "properties": {
+          "to_change": {
+            "next": {
+              "next": {
+                "args": {
+                  "properties": {
+                    "action_id": "bTqsJ0"
+                  },
+                  "type": "PreviousStep",
+                  "is_slidable": false
+                },
+                "next": {
+                  "type": "Message",
+                  "name": "first_element",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "plus_element",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "convert_to_list",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTqkA0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "slug": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "properties": {
+                        "action_id": "bTqsJ0"
+                      },
+                      "type": "PreviousStep",
+                      "is_slidable": false
+                    },
+                    "next": {
+                      "next": {
+                        "next": {
+                          "type": "Message",
+                          "name": "first_name_text",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "owner___referrer_user",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "first_element",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "plus_element",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "convert_to_list",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTqkA0"
+                },
+                "type": "PreviousStep",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SetSlug",
+        "id": "bTqkL0"
+      },
+      "3": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTqsJ0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "destination_url_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "arbitrary_text": {
+                        "entries": {
+                          "0": "",
+                          "1": {
+                            "properties": {
+                              "name": "Website Home"
+                            },
+                            "type": "PageData",
+                            "is_slidable": false
+                          },
+                          "2": "?referral=",
+                          "3": {
+                            "next": {
+                              "type": "Message",
+                              "name": "Slug",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "action_id": "bTqsJ0"
+                            },
+                            "type": "PreviousStep",
+                            "is_slidable": false
+                          },
+                          "4": ""
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "ArbitraryText",
+                    "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                  },
+                  "1": ""
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "action_id": "bTqsJ0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTxbU"
+      },
+      "4": {
+        "properties": {
+          "parameters_actions": {
+            "0": {
+              "key": "link",
+              "value": "custom.referral_link",
+              "content": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "properties": {
+                        "action_id": "bTqsJ0"
+                      },
+                      "type": "PreviousStep",
+                      "is_slidable": false
+                    },
+                    "next": {
+                      "type": "Message",
+                      "name": "first_element",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "plus_element",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "convert_to_list",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTqkA0"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "list": {
+                "type": "Empty"
+              }
+            }
+          }
+        },
+        "type": "APIReturnData",
+        "id": "bTqkF0"
+      }
+    }
+  },
+  {
+    "id": "bTqkS0",
+    "name": "assign attribution",
+    "type": "APIEvent",
+    "folder": "bTqjt0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "referral link",
+        "value": "custom.referral_link",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "guest trip creation?",
+        "value": "boolean",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": true
+      }
+    },
+    "actionCount": 7,
+    "actions": {
+      "0": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "args": {
+                  "properties": {
+                    "btype_id": "user",
+                    "event_id": "bTqkN0",
+                    "param_id": "user",
+                    "param_name": "user"
+                  },
+                  "type": "APIEventParameter",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "owner___referrer_user",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.referral_link",
+              "event_id": "bTqkN0",
+              "param_id": "referral link",
+              "param_name": "referral link"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "TerminateWorkflow",
+        "id": "bTqsR0"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "args": {
+                  "properties": {
+                    "option_set": "option.___os_referral_link_destination",
+                    "option_value": "event_organizer"
+                  },
+                  "type": "OneOptionValue",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "os_destination_kind_option____os_referral_link_destination",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.referral_link",
+              "event_id": "bTqkN0",
+              "param_id": "referral link",
+              "param_name": "referral link"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "referred_by_link_custom_referral_link",
+              "value": {
+                "properties": {
+                  "btype_id": "custom.referral_link",
+                  "event_id": "bTqkN0",
+                  "param_id": "referral link",
+                  "param_name": "referral link"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "referral_attributed_at_date",
+              "value": {
+                "properties": {
+                  "name": "Current Date/Time"
+                },
+                "type": "PageData",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "referral_rewarded_boolean",
+              "value": true,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "___referral_first_transaction_rewarded_boolean",
+              "value": {
+                "properties": {
+                  "btype_id": "boolean",
+                  "event_id": "bTqkN0",
+                  "optional": true,
+                  "param_id": "guest trip creation?",
+                  "param_name": "guest trip creation?"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTqkN0",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTwft"
+      },
+      "2": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "args": {
+                  "next": {
+                    "args": -15,
+                    "type": "Message",
+                    "name": "plus_minutes",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "name": "Current Date/Time"
+                  },
+                  "type": "PageData",
+                  "is_slidable": false
+                },
+                "next": {
+                  "args": {
+                    "next": {
+                      "next": {
+                        "args": {
+                          "properties": {
+                            "option_set": "option.___os_referral_link_destination",
+                            "option_value": "event_organizer"
+                          },
+                          "type": "OneOptionValue",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "equals",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "os_destination_kind_option____os_referral_link_destination",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "custom.referral_link",
+                      "event_id": "bTqkN0",
+                      "param_id": "referral link",
+                      "param_name": "referral link"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  },
+                  "next": {
+                    "args": {
+                      "next": {
+                        "next": {
+                          "args": {
+                            "properties": {
+                              "option_set": "option.___os_referral_link_destination",
+                              "option_value": "ski_resort"
+                            },
+                            "type": "OneOptionValue",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "not_equals",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "os_destination_kind_option____os_referral_link_destination",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "btype_id": "custom.referral_link",
+                        "event_id": "bTqkN0",
+                        "param_id": "referral link",
+                        "param_name": "referral link"
+                      },
+                      "type": "APIEventParameter",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "and_",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "or_",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "less_than",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "Created Date",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTqkN0",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "TerminateWorkflow",
+        "id": "bTwfr"
+      },
+      "3": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "referred_by_link_custom_referral_link",
+              "value": {
+                "properties": {
+                  "btype_id": "custom.referral_link",
+                  "event_id": "bTqkN0",
+                  "param_id": "referral link",
+                  "param_name": "referral link"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "referral_attributed_at_date",
+              "value": {
+                "properties": {
+                  "name": "Current Date/Time"
+                },
+                "type": "PageData",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "referral_rewarded_boolean",
+              "value": true,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "___referral_first_transaction_rewarded_boolean",
+              "value": false,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "___referral_rewards_credit__cents__number",
+              "value": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "next": {
+                        "next": {
+                          "type": "Message",
+                          "name": "___referee__referral_signup_reward__cents__number",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "first_element",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "type_to_find": "custom.app_data"
+                      },
+                      "type": "Search"
+                    },
+                    "type": "Message",
+                    "name": "plus",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "___referral_rewards_credit__cents__number",
+                  "is_slidable": false
+                },
+                "type": "InjectedValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTqkN0",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTqkT0"
+      },
+      "4": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "___referral_rewards_credit__cents__number",
+              "value": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "next": {
+                        "next": {
+                          "type": "Message",
+                          "name": "reffreal_signup_reward__cents__number",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "first_element",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "type_to_find": "custom.app_data"
+                      },
+                      "type": "Search"
+                    },
+                    "type": "Message",
+                    "name": "plus",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "___referral_rewards_credit__cents__number",
+                  "is_slidable": false
+                },
+                "type": "InjectedValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "next": {
+              "type": "Message",
+              "name": "owner___referrer_user",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.referral_link",
+              "event_id": "bTqkN0",
+              "param_id": "referral link",
+              "param_name": "referral link"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTxVh"
+      },
+      "5": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "args": {
+                        "properties": {
+                          "option_set": "option.___os_referral_link_destination",
+                          "option_value": "ski_resort"
+                        },
+                        "type": "OneOptionValue",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "not_equals",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "os_destination_kind_option____os_referral_link_destination",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "btype_id": "custom.referral_link",
+                    "event_id": "bTqkN0",
+                    "param_id": "referral link",
+                    "param_name": "referral link"
+                  },
+                  "type": "APIEventParameter",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "is_true",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "boolean",
+              "event_id": "bTqkN0",
+              "optional": true,
+              "param_id": "guest trip creation?",
+              "param_name": "guest trip creation?"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTqrn0",
+          "_wf_param_referee": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTqkN0",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_referral link": {
+            "next": {
+              "type": "Message",
+              "name": "referred_by_link_custom_referral_link",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTqkN0",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_trigger event": {
+            "properties": {
+              "option_set": "option.os_referral_qualifying_event",
+              "option_value": "first_trip_transaction_completed"
+            },
+            "type": "OneOptionValue",
+            "is_slidable": false
+          },
+          "_wf_param_amount (cents)": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "___referral_first_transaction_reward__cents__number",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "first_element",
+              "is_slidable": false
+            },
+            "properties": {
+              "type_to_find": "custom.app_data"
+            },
+            "type": "Search"
+          },
+          "_wf_param_referee amount (cents)": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "___referee__referral_first_transaction_reward__cents__number",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "first_element",
+              "is_slidable": false
+            },
+            "properties": {
+              "type_to_find": "custom.app_data"
+            },
+            "type": "Search"
+          },
+          "_wf_param_referrer amount (cents)": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "___referral_first_transaction_reward__cents__number",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "first_element",
+              "is_slidable": false
+            },
+            "properties": {
+              "type_to_find": "custom.app_data"
+            },
+            "type": "Search"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTrTc0"
+      },
+      "6": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "args": {
+                        "properties": {
+                          "option_set": "option.___os_referral_link_destination",
+                          "option_value": "ski_resort"
+                        },
+                        "type": "OneOptionValue",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "equals",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "os_destination_kind_option____os_referral_link_destination",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "btype_id": "custom.referral_link",
+                    "event_id": "bTqkN0",
+                    "param_id": "referral link",
+                    "param_name": "referral link"
+                  },
+                  "type": "APIEventParameter",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "is_false",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "boolean",
+              "event_id": "bTqkN0",
+              "optional": true,
+              "param_id": "guest trip creation?",
+              "param_name": "guest trip creation?"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTqrn0",
+          "_wf_param_referee": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTqkN0",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_referral link": {
+            "next": {
+              "type": "Message",
+              "name": "referred_by_link_custom_referral_link",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTqkN0",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_trigger event": {
+            "properties": {
+              "option_set": "option.os_referral_qualifying_event",
+              "option_value": "ski_resort"
+            },
+            "type": "OneOptionValue",
+            "is_slidable": false
+          },
+          "_wf_param_amount (cents)": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "___referral_first_transaction_reward__cents__number",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "first_element",
+              "is_slidable": false
+            },
+            "properties": {
+              "type_to_find": "custom.app_data"
+            },
+            "type": "Search"
+          },
+          "_wf_param_referee amount (cents)": 100,
+          "_wf_param_referrer amount (cents)": 0
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bUBnj"
+      }
+    }
+  },
+  {
+    "id": "bTqrs0",
+    "name": "reward referral ledger",
+    "type": "APIEvent",
+    "folder": "bTqjt0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "referral link",
+        "value": "custom.referral_link",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "referrer amount (cents)",
+        "value": "number",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "referee",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "3": {
+        "key": "trigger event",
+        "value": "option.os_referral_qualifying_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "4": {
+        "key": "referee amount (cents)",
+        "value": "number",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 6,
+    "actions": {
+      "0": {
+        "properties": {
+          "condition": {
+            "next": {
+              "args": {
+                "properties": {
+                  "option_set": "option.os_referral_qualifying_event",
+                  "option_value": "first_trip_transaction_completed"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "args": {
+                        "properties": {
+                          "option_set": "option.___os_referral_link_destination",
+                          "option_value": "event_organizer"
+                        },
+                        "type": "OneOptionValue",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "equals",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "os_destination_kind_option____os_referral_link_destination",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "btype_id": "custom.referral_link",
+                    "event_id": "bTqrn0",
+                    "param_id": "referral link",
+                    "param_name": "referral link"
+                  },
+                  "type": "APIEventParameter",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "equals",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "option.os_referral_qualifying_event",
+              "event_id": "bTqrn0",
+              "param_id": "trigger event",
+              "param_name": "trigger event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "___referral_first_transaction_rewarded_boolean",
+              "value": true,
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTqrn0",
+              "param_id": "referee",
+              "param_name": "referee"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTwgD"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "args": {
+                  "properties": {
+                    "option_set": "option.___os_referral_link_destination",
+                    "option_value": "event_organizer"
+                  },
+                  "type": "OneOptionValue",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "os_destination_kind_option____os_referral_link_destination",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.referral_link",
+              "event_id": "bTqrn0",
+              "param_id": "referral link",
+              "param_name": "referral link"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "TerminateWorkflow",
+        "id": "bTwfy"
+      },
+      "2": {
+        "properties": {
+          "initial_values": {
+            "0": {
+              "key": "amount_cents_number",
+              "value": {
+                "properties": {
+                  "btype_id": "number",
+                  "event_id": "bTqrn0",
+                  "param_id": "referrer amount (cents)",
+                  "param_name": "referrer amount (cents)"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "kind_option_os_referral_kind",
+              "value": {
+                "properties": {
+                  "option_set": "option.os_referral_kind",
+                  "option_value": "credit"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "referee_user",
+              "value": {
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTqrn0",
+                  "param_id": "referee",
+                  "param_name": "referee"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "referrer_user",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "owner___referrer_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.referral_link",
+                  "event_id": "bTqrn0",
+                  "param_id": "referral link",
+                  "param_name": "referral link"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "status_option_os_referral_status",
+              "value": {
+                "properties": {
+                  "option_set": "option.os_referral_status",
+                  "option_value": "approved"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "5": {
+              "key": "qualifying_event_option_os_referral_qualifying_event",
+              "value": {
+                "properties": {
+                  "btype_id": "option.os_referral_qualifying_event",
+                  "event_id": "bTqrn0",
+                  "param_id": "trigger event",
+                  "param_name": "trigger event"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "6": {
+              "key": "amount_cents__referee__number",
+              "value": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTqrn0",
+                  "param_id": "referee amount (cents)",
+                  "param_name": "referee amount (cents)"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.___referral_ledger"
+        },
+        "type": "NewThing",
+        "id": "bTqry0"
+      },
+      "3": {
+        "properties": {
+          "condition": {
+            "next": {
+              "args": {
+                "properties": {
+                  "option_set": "option.os_referral_qualifying_event",
+                  "option_value": "first_trip_transaction_completed"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "equals",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "option.os_referral_qualifying_event",
+              "event_id": "bTqrn0",
+              "param_id": "trigger event",
+              "param_name": "trigger event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "___referral_rewards_credit__cents__number",
+              "value": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "next": {
+                        "type": "Message",
+                        "name": "amount_cents_number",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "action_id": "bTqry0"
+                      },
+                      "type": "PreviousStep",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "plus",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "___referral_rewards_credit__cents__number",
+                  "is_slidable": false
+                },
+                "type": "InjectedValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "next": {
+              "type": "Message",
+              "name": "owner___referrer_user",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.referral_link",
+              "event_id": "bTqrn0",
+              "param_id": "referral link",
+              "param_name": "referral link"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTqsb0",
+        "name": "Make changes to User...(update referrer balance)"
+      },
+      "4": {
+        "properties": {
+          "condition": {
+            "next": {
+              "args": {
+                "properties": {
+                  "option_set": "option.os_referral_qualifying_event",
+                  "option_value": "first_trip_transaction_completed"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "equals",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "option.os_referral_qualifying_event",
+              "event_id": "bTqrn0",
+              "param_id": "trigger event",
+              "param_name": "trigger event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "___referral_first_transaction_rewarded_boolean",
+              "value": true,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "___referral_rewards_credit__cents__number",
+              "value": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "next": {
+                        "type": "Message",
+                        "name": "amount_cents__referee__number",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "action_id": "bTqry0"
+                      },
+                      "type": "PreviousStep",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "plus",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "___referral_rewards_credit__cents__number",
+                  "is_slidable": false
+                },
+                "type": "InjectedValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTqrn0",
+              "param_id": "referee",
+              "param_name": "referee"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTqtL0",
+        "name": "Make changes to User...(update referee - referrer got reward)"
+      },
+      "5": {
+        "properties": {
+          "condition": {
+            "next": {
+              "args": {
+                "properties": {
+                  "option_set": "option.os_referral_qualifying_event",
+                  "option_value": "ski_resort"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "equals",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "option.os_referral_qualifying_event",
+              "event_id": "bTqrn0",
+              "param_id": "trigger event",
+              "param_name": "trigger event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "___referral_rewards_credit__cents__number",
+              "value": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "next": {
+                        "type": "Message",
+                        "name": "amount_cents__referee__number",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "action_id": "bTqry0"
+                      },
+                      "type": "PreviousStep",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "plus",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "___referral_rewards_credit__cents__number",
+                  "is_slidable": false
+                },
+                "type": "InjectedValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "___referral_ski_marketing_rewarded__boolean",
+              "value": true,
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTqrn0",
+              "param_id": "referee",
+              "param_name": "referee"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bUBnp",
+        "name": "Make changes to User...(update referee - referrer got reward)"
+      }
+    }
+  }
+]

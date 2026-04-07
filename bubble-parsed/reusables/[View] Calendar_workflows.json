@@ -1,0 +1,191 @@
+[
+  {
+    "id": "bTqxy",
+    "type": "ButtonClicked",
+    "name": "bTqxh",
+    "properties": {
+      "element_id": "bTqxh"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTxhN",
+    "type": "ButtonClicked",
+    "name": "bTxgA",
+    "properties": {
+      "element_id": "bTxgA",
+      "wf_folder": "bTxhT"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxhZ",
+    "type": "CustomEvent",
+    "name": "bTxhZ",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_false",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "don_t_show_instagram_popup__boolean",
+          "is_slidable": false
+        },
+        "type": "CurrentUser",
+        "is_slidable": false
+      },
+      "event_name": "show instagram banner",
+      "wf_folder": "bTxhT"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxiJ",
+    "type": "ButtonClicked",
+    "name": "bTxhC",
+    "properties": {
+      "element_id": "bTxhC",
+      "wf_folder": "bTxhT"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTxiR",
+    "type": "ButtonClicked",
+    "name": "bTxgl",
+    "properties": {
+      "element_id": "bTxgl",
+      "wf_folder": "bTxhT"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxkx",
+    "type": "CustomEvent",
+    "name": "bTxkx",
+    "properties": {
+      "event_name": "hide instagram banner",
+      "wf_folder": "bTxhT"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTyhu",
+    "type": "CustomEvent",
+    "name": "bTyhu",
+    "properties": {
+      "event_name": "Scroll Top of Calendar",
+      "wf_folder": "bTjeu0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTyiF",
+    "type": "ConditionTrue",
+    "name": "bTyiF",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bThat0"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTjeu0",
+      "workflow_disabled": true
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTyjP",
+    "type": "ConditionTrue",
+    "name": "bTyjP",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": "yes",
+          "type": "Message",
+          "name": "equals",
+          "is_slidable": false
+        },
+        "properties": {
+          "parameter_name": {
+            "entries": {
+              "0": "showinstagrambanner"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTxhT"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bThgv0",
+    "type": "ButtonClicked",
+    "name": "bThbM0",
+    "properties": {
+      "element_id": "bThbM0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTjfA0",
+    "type": "CustomEvent",
+    "name": "bTjfA0",
+    "properties": {
+      "event_name": "Navigate Regular Carpool",
+      "wf_folder": "bTjeu0",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.calendar_view",
+          "optional": false,
+          "param_id": "bTjfG0",
+          "param_name": "calendar view"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTjfM0",
+    "type": "ButtonClicked",
+    "name": "bTsaU",
+    "properties": {
+      "element_id": "bTsaU"
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTjfY0",
+    "type": "CustomEvent",
+    "name": "bTjfY0",
+    "properties": {
+      "event_name": "Navigate Confirm Trip",
+      "wf_folder": "bTjeu0",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.calendar_view",
+          "optional": false,
+          "param_id": "bTjfG0",
+          "param_name": "calendar view"
+        }
+      }
+    },
+    "actionCount": 3
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "block",
+  "name": "Block",
+  "display": "Block",
+  "fields": {
+    "blocked_user": {
+      "display": "Blocked",
+      "value": "user"
+    },
+    "blocker_user": {
+      "display": "Blocker",
+      "value": "user"
+    },
+    "source_report_custom_report": {
+      "display": "Source Report",
+      "value": "custom.report"
+    }
+  },
+  "privacy_rules": {}
+}

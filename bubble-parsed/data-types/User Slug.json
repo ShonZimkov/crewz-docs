@@ -1,0 +1,17 @@
+{
+  "id": "user_slug",
+  "name": "User Slug",
+  "display": "User Slug",
+  "fields": {
+    "slug_text": {
+      "display": "Slug - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "user_user": {
+      "display": "User",
+      "value": "user"
+    }
+  },
+  "privacy_rules": {}
+}

@@ -1,0 +1,409 @@
+[
+  {
+    "id": "bTmIb0",
+    "name": "bTmIb0",
+    "type": "CustomEvent",
+    "folder": "bTmIV0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "is_list": true,
+        "btype_id": "user",
+        "optional": false,
+        "param_id": "bTmIf0",
+        "param_name": "participants"
+      }
+    },
+    "actionCount": 4,
+    "actions": {
+      "0": {
+        "properties": {
+          "to_change": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "first_element",
+                "is_slidable": false
+              },
+              "properties": {
+                "constraints": {
+                  "0": {
+                    "key": "_advanced_search_constraint",
+                    "value": {
+                      "next": {
+                        "next": {
+                          "args": {
+                            "next": {
+                              "type": "Message",
+                              "name": "first_element",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "list.user",
+                              "event_id": "bTmIZ0",
+                              "optional": false,
+                              "param_id": "bTmIf0",
+                              "param_name": "participants"
+                            },
+                            "type": "CurrentWorkflowItem",
+                            "is_slidable": false
+                          },
+                          "next": {
+                            "args": {
+                              "next": {
+                                "next": {
+                                  "args": {
+                                    "next": {
+                                      "args": 2,
+                                      "type": "Message",
+                                      "name": "specific_item",
+                                      "is_slidable": false
+                                    },
+                                    "properties": {
+                                      "btype_id": "list.user",
+                                      "event_id": "bTmIZ0",
+                                      "optional": false,
+                                      "param_id": "bTmIf0",
+                                      "param_name": "participants"
+                                    },
+                                    "type": "CurrentWorkflowItem",
+                                    "is_slidable": false
+                                  },
+                                  "type": "Message",
+                                  "name": "contains",
+                                  "is_slidable": false
+                                },
+                                "type": "Message",
+                                "name": "participants_list_user",
+                                "is_slidable": false
+                              },
+                              "type": "InjectedValue",
+                              "is_slidable": false
+                            },
+                            "type": "Message",
+                            "name": "and_",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "contains",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "participants_list_user",
+                        "is_slidable": false
+                      },
+                      "type": "InjectedValue",
+                      "is_slidable": false
+                    },
+                    "constraint_type": {
+                      "type": "Empty"
+                    }
+                  }
+                }
+              },
+              "type": "Message",
+              "name": "filtered",
+              "is_slidable": true
+            },
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "participants_list_user",
+                  "value": {
+                    "next": {
+                      "type": "Message",
+                      "name": "first_element",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "list.user",
+                      "event_id": "bTmIZ0",
+                      "optional": false,
+                      "param_id": "bTmIf0",
+                      "param_name": "participants"
+                    },
+                    "type": "CurrentWorkflowItem",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "contains"
+                },
+                "1": {
+                  "key": "participants_list_user",
+                  "value": {
+                    "next": {
+                      "args": 2,
+                      "type": "Message",
+                      "name": "specific_item",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "list.user",
+                      "event_id": "bTmIZ0",
+                      "optional": false,
+                      "param_id": "bTmIf0",
+                      "param_name": "participants"
+                    },
+                    "type": "CurrentWorkflowItem",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "contains"
+                }
+              },
+              "type_to_find": "custom.conversation"
+            },
+            "type": "Search"
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTmIg0",
+        "name": "Make changes to Conversation...(find existing convo)"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTmIg0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "initial_values": {
+            "0": {
+              "key": "conversation_title_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "arbitrary_text": {
+                        "entries": {
+                          "0": "",
+                          "1": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "first_name_text",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "first_element",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "list.user",
+                              "event_id": "bTmIZ0",
+                              "optional": false,
+                              "param_id": "bTmIf0",
+                              "param_name": "participants"
+                            },
+                            "type": "CurrentWorkflowItem",
+                            "is_slidable": false
+                          },
+                          "2": " ",
+                          "3": {
+                            "next": {
+                              "next": {
+                                "next": {
+                                  "next": {
+                                    "args": 1,
+                                    "type": "Message",
+                                    "name": "truncated",
+                                    "is_slidable": false
+                                  },
+                                  "type": "Message",
+                                  "name": "to_uppercase",
+                                  "is_slidable": false
+                                },
+                                "type": "Message",
+                                "name": "last_name_text",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "first_element",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "list.user",
+                              "event_id": "bTmIZ0",
+                              "optional": false,
+                              "param_id": "bTmIf0",
+                              "param_name": "participants"
+                            },
+                            "type": "CurrentWorkflowItem",
+                            "is_slidable": false
+                          },
+                          "4": ". & ",
+                          "5": {
+                            "next": {
+                              "args": 2,
+                              "next": {
+                                "type": "Message",
+                                "name": "first_name_text",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "specific_item",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "list.user",
+                              "event_id": "bTmIZ0",
+                              "optional": false,
+                              "param_id": "bTmIf0",
+                              "param_name": "participants"
+                            },
+                            "type": "CurrentWorkflowItem",
+                            "is_slidable": false
+                          },
+                          "6": " ",
+                          "7": {
+                            "next": {
+                              "args": 2,
+                              "next": {
+                                "next": {
+                                  "next": {
+                                    "args": 1,
+                                    "type": "Message",
+                                    "name": "truncated",
+                                    "is_slidable": false
+                                  },
+                                  "type": "Message",
+                                  "name": "to_uppercase",
+                                  "is_slidable": false
+                                },
+                                "type": "Message",
+                                "name": "last_name_text",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "specific_item",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "list.user",
+                              "event_id": "bTmIZ0",
+                              "optional": false,
+                              "param_id": "bTmIf0",
+                              "param_name": "participants"
+                            },
+                            "type": "CurrentWorkflowItem",
+                            "is_slidable": false
+                          },
+                          "8": "."
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "ArbitraryText",
+                    "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "participants_list_user",
+              "value": {
+                "properties": {
+                  "btype_id": "list.user",
+                  "event_id": "bTmIZ0",
+                  "optional": false,
+                  "param_id": "bTmIf0",
+                  "param_name": "participants"
+                },
+                "type": "CurrentWorkflowItem",
+                "is_slidable": false
+              },
+              "action": "add_list"
+            }
+          },
+          "thing_type": "custom.conversation"
+        },
+        "type": "NewThing",
+        "id": "bTmIl0"
+      },
+      "2": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTmIl0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTozt0",
+          "_wf_param_chat": {
+            "properties": {
+              "action_id": "bTmIl0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "ignore_privacy_rules": true
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTpAX0"
+      },
+      "3": {
+        "properties": {
+          "return_values": {
+            "0": {
+              "return_id": "bTmIz0",
+              "return_value": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "properties": {
+                        "action_id": "bTmIl0"
+                      },
+                      "type": "PreviousStep",
+                      "is_slidable": false
+                    },
+                    "next": {
+                      "type": "Message",
+                      "name": "first_element",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "plus_element",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "convert_to_list",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTmIg0"
+                },
+                "type": "PreviousStep",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                "is_slidable": false
+              }
+            }
+          }
+        },
+        "type": "TerminateWorkflow",
+        "id": "bTmJD0"
+      }
+    }
+  }
+]

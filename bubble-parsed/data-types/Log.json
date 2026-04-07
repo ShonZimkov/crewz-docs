@@ -1,0 +1,28 @@
+{
+  "id": "log",
+  "name": "Log",
+  "display": "Log",
+  "fields": {
+    "date_date": {
+      "display": "Date",
+      "value": "date"
+    },
+    "user_user": {
+      "display": "User",
+      "value": "user"
+    },
+    "content_text": {
+      "display": "Content",
+      "value": "text"
+    },
+    "log_type_option_os_log_types": {
+      "display": "Log Type",
+      "value": "option.os_log_types"
+    },
+    "linked_offer_custom_offers_for_participation": {
+      "display": "Linked Offer",
+      "value": "custom.offers_for_participation"
+    }
+  },
+  "privacy_rules": {}
+}

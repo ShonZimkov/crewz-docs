@@ -1,0 +1,29 @@
+{
+  "id": "bTyrF",
+  "name": "[Display] Ski Resort Card",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "group_type": "custom.event",
+    "background_style": "none",
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bUALd",
+        "param_name": "university?",
+        "editor_type": "Checkbox"
+      }
+    },
+    "min_width_px": 0,
+    "default_width": 480,
+    "min_height_px": 600,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 1,
+  "workflowCount": 1
+}

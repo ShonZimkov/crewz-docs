@@ -1,0 +1,192 @@
+[
+  {
+    "id": "k",
+    "name": "k",
+    "fieldCount": 0
+  },
+  {
+    "id": "event",
+    "name": "Event",
+    "fieldCount": 33
+  },
+  {
+    "id": "log",
+    "name": "Log",
+    "fieldCount": 5
+  },
+  {
+    "id": "lead",
+    "name": "Lead",
+    "fieldCount": 4
+  },
+  {
+    "id": "user",
+    "name": "User",
+    "fieldCount": 71
+  },
+  {
+    "id": "block",
+    "name": "Block",
+    "fieldCount": 3
+  },
+  {
+    "id": "match",
+    "name": "Trip Match",
+    "fieldCount": 8
+  },
+  {
+    "id": "report",
+    "name": "Report",
+    "fieldCount": 6
+  },
+  {
+    "id": "contact",
+    "name": "Contact",
+    "fieldCount": 2
+  },
+  {
+    "id": "message",
+    "name": "Message",
+    "fieldCount": 9
+  },
+  {
+    "id": "vehicle",
+    "name": "Vehicle",
+    "fieldCount": 2
+  },
+  {
+    "id": "app_data",
+    "name": "App Data",
+    "fieldCount": 13
+  },
+  {
+    "id": "feedback",
+    "name": "Feedback",
+    "fieldCount": 3
+  },
+  {
+    "id": "location",
+    "name": "Location",
+    "fieldCount": 2
+  },
+  {
+    "id": "user_slug",
+    "name": "User Slug",
+    "fieldCount": 2
+  },
+  {
+    "id": "ski_resort",
+    "name": "Ski Resort",
+    "fieldCount": 6
+  },
+  {
+    "id": "user_route",
+    "name": "User Route",
+    "fieldCount": 3
+  },
+  {
+    "id": "transaction",
+    "name": "Transaction",
+    "fieldCount": 21
+  },
+  {
+    "id": "trip_rating",
+    "name": "Trip Rating",
+    "fieldCount": 5
+  },
+  {
+    "id": "contact_form",
+    "name": "Contact Form",
+    "fieldCount": 6
+  },
+  {
+    "id": "conversation",
+    "name": "Conversation",
+    "fieldCount": 6
+  },
+  {
+    "id": "country_code",
+    "name": "Country Code",
+    "fieldCount": 4
+  },
+  {
+    "id": "notification",
+    "name": "Notification",
+    "fieldCount": 8
+  },
+  {
+    "id": "organization",
+    "name": "Organization",
+    "fieldCount": 4
+  },
+  {
+    "id": "verification",
+    "name": "Verification",
+    "fieldCount": 5
+  },
+  {
+    "id": "calendar_view",
+    "name": "Calendar View",
+    "fieldCount": 13
+  },
+  {
+    "id": "google_access",
+    "name": "Google Access",
+    "fieldCount": 4
+  },
+  {
+    "id": "recurring_day",
+    "name": "Recurring Day",
+    "fieldCount": 3
+  },
+  {
+    "id": "referral_link",
+    "name": "💰 Referral Link",
+    "fieldCount": 7
+  },
+  {
+    "id": "event_category",
+    "name": "Tag",
+    "fieldCount": 2
+  },
+  {
+    "id": "event_instance",
+    "name": "Event Instance",
+    "fieldCount": 6
+  },
+  {
+    "id": "recurring_trip",
+    "name": "Recurring Trip",
+    "fieldCount": 9
+  },
+  {
+    "id": "___event_outreach",
+    "name": "📢 Event Outreach",
+    "fieldCount": 10
+  },
+  {
+    "id": "___referral_ledger",
+    "name": "💰 Referral Ledger",
+    "fieldCount": 8
+  },
+  {
+    "id": "___eventbriteeventlink",
+    "name": "📢 EventbriteEventLink",
+    "fieldCount": 6
+  },
+  {
+    "id": "___eventbriteconnection",
+    "name": "📢 EventbriteConnection",
+    "fieldCount": 6
+  },
+  {
+    "id": "offers_for_participation",
+    "name": "Offer",
+    "fieldCount": 41
+  },
+  {
+    "id": "participation_to_an_event",
+    "name": "Trip",
+    "fieldCount": 67
+  }
+]

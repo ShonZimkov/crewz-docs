@@ -1,0 +1,56 @@
+[
+  {
+    "id": "bTraf",
+    "type": "ButtonClicked",
+    "name": "bTrZv",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_true",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "custom.answervisible__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTrZp"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTrZv",
+      "wf_folder": "bTrYz"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTrap",
+    "type": "ButtonClicked",
+    "name": "bTrZv",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_false",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "custom.answervisible__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTrZp"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTrZv",
+      "wf_folder": "bTrYz"
+    },
+    "actionCount": 1
+  }
+]

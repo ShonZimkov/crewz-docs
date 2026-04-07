@@ -1,0 +1,32 @@
+{
+  "id": "___eventbriteconnection",
+  "name": "📢 EventbriteConnection",
+  "display": "📢 EventbriteConnection",
+  "fields": {
+    "user_user": {
+      "display": "User",
+      "value": "user"
+    },
+    "connected_date_date": {
+      "display": "Connected Date",
+      "value": "date"
+    },
+    "organization_id_text": {
+      "display": "Organization ID",
+      "value": "text"
+    },
+    "eventbrite_email_text": {
+      "display": "Eventbrite Email",
+      "value": "text"
+    },
+    "organization_name_text": {
+      "display": "Organization Name",
+      "value": "text"
+    },
+    "eventbrite_user_id_text": {
+      "display": "Eventbrite User ID",
+      "value": "text"
+    }
+  },
+  "privacy_rules": {}
+}

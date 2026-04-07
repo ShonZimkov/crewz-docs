@@ -1,0 +1,104 @@
+[
+  {
+    "id": "bTzcz",
+    "type": "CustomEvent",
+    "name": "bTzcz",
+    "properties": {
+      "event_name": "show overlay",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "date",
+          "optional": false,
+          "param_id": "bTzdE",
+          "param_name": "date"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTzgn",
+    "type": "ConditionTrue",
+    "name": "bTzgn",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.hide_overlay__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUAje"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBZM",
+    "type": "ConditionTrue",
+    "name": "bUBZM",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.hide_overlay__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUBUB"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBpV",
+    "type": "ConditionTrue",
+    "name": "bUBpV",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.trigger_loading__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUAje"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBpn",
+    "type": "ConditionTrue",
+    "name": "bUBpn",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.un_trigger_loading__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUAje"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  }
+]

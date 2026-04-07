@@ -1,0 +1,341 @@
+{
+  "id": "bToAz",
+  "name": "[Element] Time Input (15 Min Interval)",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "boxshadow_horizontal": 0,
+    "border_roundness": 5,
+    "boxshadow_style": "outset",
+    "boxshadow_vertical": 0,
+    "element_type": "Group",
+    "background_style": "none",
+    "boxshadow_blur": 4,
+    "boxshadow_color": "var(--color_bTHBF_default)",
+    "boxshadow_spread": 2,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTnCi1",
+        "param_name": "default value",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTnCv1",
+        "param_name": "chosen value",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "args": 1,
+            "next": {
+              "args": 1,
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "args": {
+                        "next": {
+                          "type": "Message",
+                          "name": "convert_to_number",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "arbitrary_text": {
+                            "entries": {
+                              "0": "",
+                              "1": {
+                                "next": {
+                                  "next": {
+                                    "next": {
+                                      "args": 4,
+                                      "next": {
+                                        "properties": {
+                                          "formatting_for_true": {
+                                            "entries": {
+                                              "0": "-12"
+                                            },
+                                            "type": "TextExpression"
+                                          },
+                                          "formatting_for_false": {
+                                            "entries": {
+                                              "0": {
+                                                "next": {
+                                                  "next": {
+                                                    "next": {
+                                                      "args": 52,
+                                                      "next": {
+                                                        "properties": {
+                                                          "formatting_for_true": 12
+                                                        },
+                                                        "type": "Message",
+                                                        "name": "format_boolean_number",
+                                                        "is_slidable": true
+                                                      },
+                                                      "type": "Message",
+                                                      "name": "greater_than",
+                                                      "is_slidable": false
+                                                    },
+                                                    "type": "Message",
+                                                    "name": "order",
+                                                    "is_slidable": false
+                                                  },
+                                                  "type": "Message",
+                                                  "name": "get_data",
+                                                  "is_slidable": false
+                                                },
+                                                "properties": {
+                                                  "element_id": "bToAy"
+                                                },
+                                                "type": "GetElement",
+                                                "is_slidable": false
+                                              }
+                                            },
+                                            "type": "TextExpression"
+                                          }
+                                        },
+                                        "type": "Message",
+                                        "name": "format_boolean",
+                                        "is_slidable": true
+                                      },
+                                      "type": "Message",
+                                      "name": "less_or_equal_than",
+                                      "is_slidable": false
+                                    },
+                                    "type": "Message",
+                                    "name": "order",
+                                    "is_slidable": false
+                                  },
+                                  "type": "Message",
+                                  "name": "get_data",
+                                  "is_slidable": false
+                                },
+                                "properties": {
+                                  "element_id": "bToAy"
+                                },
+                                "type": "GetElement",
+                                "is_slidable": false
+                              },
+                              "2": ""
+                            },
+                            "type": "TextExpression"
+                          }
+                        },
+                        "type": "ArbitraryText"
+                      },
+                      "type": "Message",
+                      "name": "plus",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "convert_to_number",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "arbitrary_text": {
+                      "entries": {
+                        "0": "",
+                        "1": {
+                          "next": {
+                            "next": {
+                              "next": {
+                                "next": {
+                                  "next": {
+                                    "properties": {
+                                      "find": {
+                                        "entries": {
+                                          "0": ":(.*)$"
+                                        },
+                                        "type": "TextExpression"
+                                      },
+                                      "use_regex": true
+                                    },
+                                    "type": "Message",
+                                    "name": "find_replace",
+                                    "is_slidable": true
+                                  },
+                                  "properties": {
+                                    "find": {
+                                      "entries": {
+                                        "0": " PM"
+                                      },
+                                      "type": "TextExpression"
+                                    }
+                                  },
+                                  "type": "Message",
+                                  "name": "find_replace",
+                                  "is_slidable": true
+                                },
+                                "properties": {
+                                  "find": {
+                                    "entries": {
+                                      "1": " AM"
+                                    },
+                                    "type": "TextExpression"
+                                  }
+                                },
+                                "type": "Message",
+                                "name": "find_replace",
+                                "is_slidable": true
+                              },
+                              "type": "Message",
+                              "name": "display",
+                              "is_slidable": false
+                            },
+                            "type": "Message",
+                            "name": "get_data",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "element_id": "bToAy"
+                          },
+                          "type": "GetElement",
+                          "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                          "is_slidable": false
+                        },
+                        "2": ""
+                      },
+                      "type": "TextExpression"
+                    }
+                  },
+                  "type": "ArbitraryText"
+                },
+                "next": {
+                  "args": {
+                    "next": {
+                      "type": "Message",
+                      "name": "convert_to_number",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "arbitrary_text": {
+                        "entries": {
+                          "0": "",
+                          "1": {
+                            "next": {
+                              "next": {
+                                "next": {
+                                  "next": {
+                                    "next": {
+                                      "properties": {
+                                        "find": {
+                                          "entries": {
+                                            "0": "^(.*):"
+                                          },
+                                          "type": "TextExpression"
+                                        },
+                                        "use_regex": true
+                                      },
+                                      "type": "Message",
+                                      "name": "find_replace",
+                                      "is_slidable": true
+                                    },
+                                    "properties": {
+                                      "find": {
+                                        "entries": {
+                                          "0": " PM"
+                                        },
+                                        "type": "TextExpression"
+                                      }
+                                    },
+                                    "type": "Message",
+                                    "name": "find_replace",
+                                    "is_slidable": true
+                                  },
+                                  "properties": {
+                                    "find": {
+                                      "entries": {
+                                        "1": " AM"
+                                      },
+                                      "type": "TextExpression"
+                                    }
+                                  },
+                                  "type": "Message",
+                                  "name": "find_replace",
+                                  "is_slidable": true
+                                },
+                                "type": "Message",
+                                "name": "display",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "get_data",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "element_id": "bToAy"
+                            },
+                            "type": "GetElement",
+                            "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                            "is_slidable": false
+                          },
+                          "2": ""
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "ArbitraryText"
+                  },
+                  "type": "Message",
+                  "name": "change_minutes",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "change_hours",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "change_date",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "change_month",
+            "is_slidable": false
+          },
+          "properties": {
+            "name": "Current Date/Time"
+          },
+          "type": "PageData",
+          "is_slidable": false
+        }
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "number",
+        "optional": true,
+        "param_id": "bToIp0",
+        "param_name": "from time order",
+        "editor_type": "DynamicValue"
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "number",
+        "optional": true,
+        "param_id": "bToIq0",
+        "param_name": "until time order",
+        "editor_type": "DynamicValue"
+      },
+      "4": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bToJB0",
+        "param_name": "disabled?",
+        "editor_type": "DynamicValue",
+        "default_value": false
+      }
+    },
+    "min_width_px": 0,
+    "default_width": 200,
+    "element_version": 5,
+    "container_layout": "relative",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 1
+}

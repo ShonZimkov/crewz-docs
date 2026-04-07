@@ -1,0 +1,28 @@
+{
+  "id": "trip_rating",
+  "name": "Trip Rating",
+  "display": "Trip Rating",
+  "fields": {
+    "extra_tip_number": {
+      "display": "Extra Tip",
+      "value": "number"
+    },
+    "optional_message_text": {
+      "display": "Optional Message",
+      "value": "text"
+    },
+    "grade_option_os_trip_rating": {
+      "display": "Rating OS",
+      "value": "option.os_trip_rating"
+    },
+    "belogns_to_offer_custom_offers_for_participation": {
+      "display": "Belogns to Offer",
+      "value": "custom.offers_for_participation"
+    },
+    "belongs_to_trip_custom_participation_to_an_event": {
+      "display": "Belongs to Trip",
+      "value": "custom.participation_to_an_event"
+    }
+  },
+  "privacy_rules": {}
+}

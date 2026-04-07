@@ -1,0 +1,193 @@
+[
+  {
+    "id": "bUEXg0",
+    "type": "ConditionTrue",
+    "name": "bUEXg0",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "next": {
+                "next": {
+                  "type": "Message",
+                  "name": "is_not_empty",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "param_bUEXZ0",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bUDPl"
+              },
+              "type": "ThisElement",
+              "is_slidable": false
+            },
+            "next": {
+              "args": {
+                "next": {
+                  "next": {
+                    "next": {
+                      "type": "Message",
+                      "name": "is_empty",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "tz_short_text",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "param_bUEXZ0",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bUDPl"
+                },
+                "type": "ThisElement",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "properties": {
+                    "name": "AppIsTest"
+                  },
+                  "type": "PageData",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "and_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "and_",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUDPl"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUEXs0",
+    "type": "ConditionTrue",
+    "name": "bUEXs0",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "next": {
+                "next": {
+                  "type": "Message",
+                  "name": "is_not_empty",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "param_bUEXa0",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bUDPl"
+              },
+              "type": "ThisElement",
+              "is_slidable": false
+            },
+            "next": {
+              "args": {
+                "next": {
+                  "next": {
+                    "next": {
+                      "next": {
+                        "args": {
+                          "next": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "is_empty",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "tz_destination_short_text",
+                              "is_slidable": false
+                            },
+                            "type": "Message",
+                            "name": "param_bUEXa0",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "element_id": "bUDPl"
+                          },
+                          "type": "ThisElement",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "or_",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "is_empty",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "tz_short_text",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "param_bUEXa0",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bUDPl"
+                },
+                "type": "ThisElement",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "properties": {
+                    "name": "AppIsTest"
+                  },
+                  "type": "PageData",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "and_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "and_",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUDPl"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 1
+  }
+]

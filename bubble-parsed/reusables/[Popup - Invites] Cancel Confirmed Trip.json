@@ -1,0 +1,25 @@
+{
+  "id": "bThsd2",
+  "name": "[Popup - Invites] Cancel Confirmed Trip",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "border_roundness": 0,
+    "element_type": "Group",
+    "group_type": "custom.offers_for_participation",
+    "background_style": "none",
+    "bgcolor": "var(--color_primary_contrast_default)",
+    "fit_width": true,
+    "single_width": false,
+    "default_width": 480,
+    "min_height_px": 300,
+    "element_version": 5,
+    "container_layout": "column",
+    "responsive_version": 1,
+    "custom_element_platform": "web",
+    "container_vert_alignment": "center"
+  },
+  "elementCount": 2,
+  "workflowCount": 6
+}

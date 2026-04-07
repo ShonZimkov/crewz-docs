@@ -1,0 +1,13 @@
+{
+  "id": "os_days_of_the_week",
+  "name": "OS Days of the week",
+  "display": "OS Days of the week",
+  "attributes": {
+    "order": {
+      "display": "Order",
+      "value": "number",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

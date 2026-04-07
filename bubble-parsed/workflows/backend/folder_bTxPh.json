@@ -1,0 +1,272 @@
+[
+  {
+    "id": "bTxPn",
+    "name": "send-code-student-email",
+    "type": "APIEvent",
+    "folder": "bTxPh",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "verification",
+        "value": "custom.verification",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "code_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "length": 6,
+                      "letters": true,
+                      "numbers": true,
+                      "formula_type": "RandomString"
+                    },
+                    "type": "Formulas"
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "sent_date_date",
+              "value": {
+                "properties": {
+                  "name": "Current Date/Time"
+                },
+                "type": "PageData",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.verification",
+              "event_id": "bTxPl",
+              "param_id": "verification",
+              "param_name": "verification"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTxPt"
+      },
+      "1": {
+        "properties": {
+          "to": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "email_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.verification",
+                  "event_id": "bTxPl",
+                  "param_id": "verification",
+                  "param_name": "verification"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body": {
+            "entries": {
+              "0": "Your verification code it: ",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "code_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.verification",
+                  "event_id": "bTxPl",
+                  "param_id": "verification",
+                  "param_name": "verification"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": ""
+            },
+            "type": "TextExpression"
+          },
+          "subject": {
+            "entries": {
+              "0": "Crewz Verification"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SendEmail",
+        "id": "bTxPr"
+      }
+    }
+  },
+  {
+    "id": "bTxRr",
+    "name": "verify code",
+    "type": "APIEvent",
+    "folder": "bTxPh",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "email",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "code",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "wrong__boolean",
+              "value": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "properties": {
+                        "btype_id": "text",
+                        "event_id": "bTxRp",
+                        "param_id": "code",
+                        "param_name": "code"
+                      },
+                      "type": "APIEventParameter",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "not_equals",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "code_text",
+                  "is_slidable": false
+                },
+                "type": "InjectedValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "right__boolean",
+              "value": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "properties": {
+                        "btype_id": "text",
+                        "event_id": "bTxRp",
+                        "param_id": "code",
+                        "param_name": "code"
+                      },
+                      "type": "APIEventParameter",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "equals",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "code_text",
+                  "is_slidable": false
+                },
+                "type": "InjectedValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "next": {
+              "type": "Message",
+              "name": "first_element",
+              "is_slidable": false
+            },
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "email_text",
+                  "value": {
+                    "entries": {
+                      "0": {
+                        "properties": {
+                          "btype_id": "text",
+                          "event_id": "bTxRp",
+                          "param_id": "email",
+                          "param_name": "email"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      }
+                    },
+                    "type": "TextExpression"
+                  },
+                  "constraint_type": "equals"
+                }
+              },
+              "descending": true,
+              "sort_field": "sent_date_date",
+              "type_to_find": "custom.verification"
+            },
+            "type": "Search"
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTxRv"
+      }
+    }
+  }
+]

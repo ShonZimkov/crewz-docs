@@ -1,0 +1,474 @@
+[
+  {
+    "id": "bTrpX",
+    "name": "delete & kickoff series",
+    "type": "APIEvent",
+    "folder": "bTrpR",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "recurring trip",
+        "value": "custom.recurring_trip",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "list of days",
+        "value": "option.os_days_of_the_week",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": true,
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "sunday time range",
+        "value": "date_range",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "3": {
+        "key": "monday time range",
+        "value": "date_range",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "4": {
+        "key": "tuesday time range",
+        "value": "date_range",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "5": {
+        "key": "wednesday time range",
+        "value": "date_range",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "6": {
+        "key": "thursday time range",
+        "value": "date_range",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "7": {
+        "key": "friday time range",
+        "value": "date_range",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "8": {
+        "key": "saturday time range",
+        "value": "date_range",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "9": {
+        "key": "individual days?",
+        "value": "boolean",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 5,
+    "actions": {
+      "0": {
+        "properties": {
+          "to_delete": {
+            "next": {
+              "properties": {
+                "constraints": {
+                  "0": {
+                    "key": "_advanced_search_constraint",
+                    "value": {
+                      "next": {
+                        "next": {
+                          "next": {
+                            "args": {
+                              "properties": {
+                                "btype_id": "custom.recurring_trip",
+                                "event_id": "bTrDN",
+                                "param_id": "recurring trip",
+                                "param_name": "recurring trip"
+                              },
+                              "type": "APIEventParameter",
+                              "is_slidable": false
+                            },
+                            "type": "Message",
+                            "name": "equals",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "parent_recurring_series_custom_recurring_trip",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "attached_carpool_custom_participation_to_an_event",
+                        "is_slidable": false
+                      },
+                      "type": "InjectedValue",
+                      "is_slidable": false
+                    },
+                    "constraint_type": {
+                      "type": "Empty"
+                    }
+                  }
+                }
+              },
+              "type": "Message",
+              "name": "filtered",
+              "is_slidable": true
+            },
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "users_that_can_view_this_entry_list_user",
+                  "value": {
+                    "next": {
+                      "type": "Message",
+                      "name": "owner_user",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "custom.recurring_trip",
+                      "event_id": "bTrDN",
+                      "param_id": "recurring trip",
+                      "param_name": "recurring trip"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "contains"
+                },
+                "1": {
+                  "key": "date_for_ordering_date",
+                  "value": {
+                    "properties": {
+                      "name": "Current Date/Time"
+                    },
+                    "type": "PageData",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "gte"
+                }
+              },
+              "type_to_find": "custom.calendar_view"
+            },
+            "type": "Search"
+          },
+          "type_to_delete": "custom.calendar_view"
+        },
+        "type": "DeleteListOfThings",
+        "id": "bTrpY",
+        "name": "Delete a list of Calendar Views...(Delete future calendars)"
+      },
+      "1": {
+        "properties": {
+          "to_delete": {
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "parent_recurring_series_custom_recurring_trip",
+                  "value": {
+                    "properties": {
+                      "btype_id": "custom.recurring_trip",
+                      "event_id": "bTrDN",
+                      "param_id": "recurring trip",
+                      "param_name": "recurring trip"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "equals"
+                },
+                "1": {
+                  "key": "from_time_api_date",
+                  "value": {
+                    "properties": {
+                      "name": "Current Date/Time"
+                    },
+                    "type": "PageData",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "greater than"
+                }
+              },
+              "type_to_find": "custom.participation_to_an_event"
+            },
+            "type": "Search"
+          },
+          "type_to_delete": "custom.participation_to_an_event"
+        },
+        "type": "DeleteListOfThings",
+        "id": "bTrpf",
+        "name": "Delete a list of Trips...(Delete future trips)"
+      },
+      "2": {
+        "properties": {
+          "arguments": {
+            "0": {
+              "param_id": "bTqAd",
+              "arg_value": {
+                "properties": {
+                  "btype_id": "list.custom.recurring_day",
+                  "event_id": "bTrpS",
+                  "param_id": "list of days",
+                  "param_name": "list of days"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "1": {
+              "param_id": "bTqAe",
+              "arg_value": {
+                "properties": {
+                  "btype_id": "date_range",
+                  "event_id": "bTrpS",
+                  "param_id": "sunday time range",
+                  "param_name": "sunday time range"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "2": {
+              "param_id": "bTqAf",
+              "arg_value": {
+                "properties": {
+                  "btype_id": "date_range",
+                  "event_id": "bTrpS",
+                  "param_id": "monday time range",
+                  "param_name": "monday time range"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "3": {
+              "param_id": "bTqAj",
+              "arg_value": {
+                "properties": {
+                  "btype_id": "date_range",
+                  "event_id": "bTrpS",
+                  "param_id": "tuesday time range",
+                  "param_name": "tuesday time range"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "4": {
+              "param_id": "bTqAk",
+              "arg_value": {
+                "properties": {
+                  "btype_id": "date_range",
+                  "event_id": "bTrpS",
+                  "param_id": "wednesday time range",
+                  "param_name": "wednesday time range"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "5": {
+              "param_id": "bTqAl",
+              "arg_value": {
+                "properties": {
+                  "btype_id": "date_range",
+                  "event_id": "bTrpS",
+                  "param_id": "thursday time range",
+                  "param_name": "thursday time range"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "6": {
+              "param_id": "bTqAp",
+              "arg_value": {
+                "properties": {
+                  "btype_id": "date_range",
+                  "event_id": "bTrpS",
+                  "param_id": "friday time range",
+                  "param_name": "friday time range"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "7": {
+              "param_id": "bTqAq",
+              "arg_value": {
+                "properties": {
+                  "btype_id": "date_range",
+                  "event_id": "bTrpS",
+                  "param_id": "saturday time range",
+                  "param_name": "saturday time range"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            }
+          },
+          "custom_event": "bTqAN"
+        },
+        "type": "TriggerCustomEvent",
+        "id": "bTrpr"
+      },
+      "3": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "recurring_days_list_custom_recurring_day",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "bTqBP",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTrpr"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "action": "set_list"
+            },
+            "1": {
+              "key": "individual_days__boolean",
+              "value": {
+                "properties": {
+                  "btype_id": "boolean",
+                  "event_id": "bTrpS",
+                  "param_id": "individual days?",
+                  "param_name": "individual days?"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.recurring_trip",
+              "event_id": "bTrpS",
+              "param_id": "recurring trip",
+              "param_name": "recurring trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTrpp"
+      },
+      "4": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTqBh0",
+          "_wf_param_index": 1,
+          "_wf_param_recurring trip": {
+            "properties": {
+              "action_id": "bTrpp"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "_wf_param_weeks_to_create": 4,
+          "_wf_param_week_anchor_sunday": {
+            "next": {
+              "properties": {
+                "component_to_extract": "week"
+              },
+              "type": "Message",
+              "name": "rounded_down",
+              "is_slidable": true
+            },
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTrpw"
+      }
+    }
+  }
+]

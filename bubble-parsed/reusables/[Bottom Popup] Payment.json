@@ -1,0 +1,34 @@
+{
+  "id": "bTVJX",
+  "name": "[Bottom Popup] Payment",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "floating_reference": "top",
+    "element_type": "FloatingGroup",
+    "group_type": "custom.participation_to_an_event",
+    "bgcolor": "var(--color_bTglR_default)",
+    "row_gap": 30,
+    "use_gap": false,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "custom.offers_for_participation",
+        "optional": true,
+        "param_id": "bTVMA1",
+        "param_name": "Offer",
+        "editor_type": "DynamicValue"
+      }
+    },
+    "default_width": 480,
+    "min_height_px": 800,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web",
+    "container_vert_alignment": "flex-end",
+    "floating_reference_horizontal_resp": "center"
+  },
+  "elementCount": 2,
+  "workflowCount": 5
+}

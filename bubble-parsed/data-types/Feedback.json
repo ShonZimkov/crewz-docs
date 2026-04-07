@@ -1,0 +1,20 @@
+{
+  "id": "feedback",
+  "name": "Feedback",
+  "display": "Feedback",
+  "fields": {
+    "body_text": {
+      "display": "Body",
+      "value": "text"
+    },
+    "user_user": {
+      "display": "User",
+      "value": "user"
+    },
+    "subject_text": {
+      "display": "Subject",
+      "value": "text"
+    }
+  },
+  "privacy_rules": {}
+}

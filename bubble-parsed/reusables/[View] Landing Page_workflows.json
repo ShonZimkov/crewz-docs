@@ -1,0 +1,332 @@
+[
+  {
+    "id": "bTrcn",
+    "type": "ButtonClicked",
+    "name": "bTlED0",
+    "properties": {
+      "element_id": "bTlED0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxcK",
+    "type": "ButtonClicked",
+    "name": "bTxbz",
+    "properties": {
+      "element_id": "bTxbz"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTyfk",
+    "type": "CustomEvent",
+    "name": "bTyfk",
+    "properties": {
+      "event_name": "Navigate to page",
+      "wf_folder": "bTyfe",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "option.os_navigation",
+          "optional": false,
+          "param_id": "bTyfl",
+          "param_name": "page"
+        },
+        "1": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": true,
+          "param_id": "bUASy1",
+          "param_name": "from"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTyfw",
+    "type": "ButtonClicked",
+    "name": "bTyck",
+    "properties": {
+      "element_id": "bTyck",
+      "wf_folder": "bTyfe"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTygO",
+    "type": "ButtonClicked",
+    "name": "bTyFB",
+    "properties": {
+      "element_id": "bTyFB",
+      "wf_folder": "bTyfe"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTygU",
+    "type": "ButtonClicked",
+    "name": "bTyBd",
+    "properties": {
+      "element_id": "bTyBd",
+      "wf_folder": "bTyfe"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTygf",
+    "type": "ButtonClicked",
+    "name": "bTyCh",
+    "properties": {
+      "element_id": "bTyCh",
+      "wf_folder": "bTyfe"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTygn",
+    "type": "ButtonClicked",
+    "name": "bTyCU",
+    "properties": {
+      "element_id": "bTyCU",
+      "wf_folder": "bTyfe"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTygy",
+    "type": "ButtonClicked",
+    "name": "bTyAh",
+    "properties": {
+      "element_id": "bTyAh",
+      "wf_folder": "bTyfe"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTynJ",
+    "type": "ButtonClicked",
+    "name": "bTyfA",
+    "properties": {
+      "element_id": "bTyfA",
+      "wf_folder": "bTynK"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTynV",
+    "type": "ButtonClicked",
+    "name": "bTyeu",
+    "properties": {
+      "element_id": "bTyeu",
+      "wf_folder": "bTynK"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTynd",
+    "type": "ButtonClicked",
+    "name": "bTydy",
+    "properties": {
+      "element_id": "bTydy",
+      "wf_folder": "bTynK"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTyno",
+    "type": "ButtonClicked",
+    "name": "bTyeb",
+    "properties": {
+      "element_id": "bTyeb",
+      "wf_folder": "bTynK"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTynz",
+    "type": "ButtonClicked",
+    "name": "bTyfS",
+    "properties": {
+      "element_id": "bTyfS"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTznB",
+    "type": "ButtonClicked",
+    "name": "bTyfM",
+    "properties": {
+      "element_id": "bTyfM",
+      "wf_folder": "bTynK"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUAHt",
+    "type": "CustomEvent",
+    "name": "bUAHt",
+    "properties": {
+      "event_name": "Navigate to cateogries",
+      "wf_folder": "bTyfe"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUAHz",
+    "type": "ButtonClicked",
+    "name": "bTzur",
+    "properties": {
+      "element_id": "bTzur",
+      "wf_folder": "bUAIA"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUAIL",
+    "type": "ButtonClicked",
+    "name": "bTzvE",
+    "properties": {
+      "element_id": "bTzvE",
+      "wf_folder": "bUAIA"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUAIT",
+    "type": "ButtonClicked",
+    "name": "bTzvV",
+    "properties": {
+      "element_id": "bTzvV",
+      "wf_folder": "bUAIA"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUAIe",
+    "type": "ButtonClicked",
+    "name": "bTzvi",
+    "properties": {
+      "element_id": "bTzvi"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUAIp",
+    "type": "ButtonClicked",
+    "name": "bTkzS0",
+    "properties": {
+      "element_id": "bTkzS0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlEn0",
+    "type": "ButtonClicked",
+    "name": "bTkzX0",
+    "properties": {
+      "element_id": "bTkzX0",
+      "wf_folder": "bTfzf0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlEz0",
+    "type": "ButtonClicked",
+    "name": "bTkzY0",
+    "properties": {
+      "element_id": "bTkzY0",
+      "wf_folder": "bTfzf0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlFG0",
+    "type": "ButtonClicked",
+    "name": "bTlAZ0",
+    "properties": {
+      "element_id": "bTlAZ0",
+      "wf_folder": "bTizy"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlFN0",
+    "type": "ButtonClicked",
+    "name": "bTlAb0",
+    "properties": {
+      "element_id": "bTlAb0",
+      "wf_folder": "bTizy"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlFX0",
+    "type": "ButtonClicked",
+    "name": "bTlAJ0",
+    "properties": {
+      "element_id": "bTlAJ0",
+      "wf_folder": "bTizy"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlFe0",
+    "type": "ButtonClicked",
+    "name": "bTlAO0",
+    "properties": {
+      "element_id": "bTlAO0",
+      "wf_folder": "bTizy"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlFl0",
+    "type": "ButtonClicked",
+    "name": "bTlDD0",
+    "properties": {
+      "element_id": "bTlDD0",
+      "wf_folder": "bTizy"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlFv0",
+    "type": "ButtonClicked",
+    "name": "bTlDP0",
+    "properties": {
+      "element_id": "bTlDP0",
+      "wf_folder": "bTizy"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlGC0",
+    "type": "ButtonClicked",
+    "name": "bTlDx0",
+    "properties": {
+      "element_id": "bTlDx0",
+      "wf_folder": "bTUhh"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlGJ0",
+    "type": "ButtonClicked",
+    "name": "bTlDy0",
+    "properties": {
+      "element_id": "bTlDy0",
+      "wf_folder": "bTizy"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTlIG0",
+    "type": "ButtonClicked",
+    "name": "bTlGz0",
+    "properties": {
+      "element_id": "bTlGz0"
+    },
+    "actionCount": 3
+  }
+]

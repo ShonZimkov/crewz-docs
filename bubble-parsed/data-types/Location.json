@@ -1,0 +1,16 @@
+{
+  "id": "location",
+  "name": "Location",
+  "display": "Location",
+  "fields": {
+    "label_text": {
+      "display": "Label",
+      "value": "text"
+    },
+    "address_geographic_address": {
+      "display": "Address",
+      "value": "geographic_address"
+    }
+  },
+  "privacy_rules": {}
+}

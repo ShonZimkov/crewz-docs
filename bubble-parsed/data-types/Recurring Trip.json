@@ -1,0 +1,49 @@
+{
+  "id": "recurring_trip",
+  "name": "Recurring Trip",
+  "display": "Recurring Trip",
+  "fields": {
+    "owner_user": {
+      "display": "Owner",
+      "value": "user"
+    },
+    "active__boolean": {
+      "display": "Active?",
+      "value": "boolean",
+      "default_val": true
+    },
+    "individual_days__boolean": {
+      "display": "Individual Days?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "departure_time_default_date": {
+      "display": "Departure Time Default - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "last_materialized_until_date": {
+      "display": "last_materialized_until",
+      "value": "date"
+    },
+    "materialization_horizon_days_number": {
+      "display": "materialization_horizon_days - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "trip_custom_participation_to_an_event": {
+      "display": "OG Trip",
+      "value": "custom.participation_to_an_event"
+    },
+    "recurring_days_list_custom_recurring_day": {
+      "display": "Recurring Days",
+      "value": "list.custom.recurring_day"
+    },
+    "days_of_the_week_list_option_os_days_of_the_week": {
+      "display": "Days of the week - deleted",
+      "value": "list.option.os_days_of_the_week",
+      "deleted": true
+    }
+  },
+  "privacy_rules": {}
+}

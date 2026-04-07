@@ -1,0 +1,51 @@
+{
+  "id": "bTmLg",
+  "name": "[Component] Chat Body",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 0,
+    "width": 0,
+    "zindex": 7,
+    "element_type": "Group",
+    "group_type": "custom.conversation",
+    "order": 2,
+    "fit_width": false,
+    "fit_height": false,
+    "parameters": {
+      "0": {
+        "is_list": true,
+        "btype_id": "custom.message",
+        "optional": true,
+        "param_id": "bTmNR0",
+        "param_name": "RG messages",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_list_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTmLh"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      }
+    },
+    "min_width_px": 40,
+    "default_width": 480,
+    "min_height_px": 600,
+    "wf_folder_list": {
+      "bTxBP": "Public user nav"
+    },
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 9
+}

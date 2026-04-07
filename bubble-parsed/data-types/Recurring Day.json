@@ -1,0 +1,20 @@
+{
+  "id": "recurring_day",
+  "name": "Recurring Day",
+  "display": "Recurring Day",
+  "fields": {
+    "custom_time_date": {
+      "display": "Custom Time",
+      "value": "date"
+    },
+    "custom_time_range_date_range": {
+      "display": "Custom Time Range",
+      "value": "date_range"
+    },
+    "day_of_the_week_option_os_days_of_the_week": {
+      "display": "Day of the week",
+      "value": "option.os_days_of_the_week"
+    }
+  },
+  "privacy_rules": {}
+}

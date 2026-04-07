@@ -1,0 +1,512 @@
+[
+  {
+    "id": "bTqEV1",
+    "name": "set-event-shorten-link",
+    "type": "APIEvent",
+    "folder": "bTqEP1",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "event",
+        "value": "custom.event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 5,
+    "actions": {
+      "0": {
+        "properties": {
+          "initial_values": {
+            "0": {
+              "key": "destination_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_id",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "custom.event",
+                      "event_id": "bTqET1",
+                      "param_id": "event",
+                      "param_name": "event"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "destination_url_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "arbitrary_text": {
+                        "entries": {
+                          "0": "",
+                          "1": {
+                            "properties": {
+                              "name": "Website Home"
+                            },
+                            "type": "PageData",
+                            "is_slidable": false
+                          },
+                          "2": "?Event=",
+                          "3": {
+                            "next": {
+                              "next": {
+                                "properties": {
+                                  "formatting_type": "url_encode"
+                                },
+                                "type": "Message",
+                                "name": "format_text",
+                                "is_slidable": true
+                              },
+                              "type": "Message",
+                              "name": "Slug",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "custom.event",
+                              "event_id": "bTqET1",
+                              "param_id": "event",
+                              "param_name": "event"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          },
+                          "4": "&page=landing"
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "ArbitraryText",
+                    "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                  },
+                  "1": ""
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "os_destination_kind_option____os_referral_link_destination",
+              "value": {
+                "properties": {
+                  "option_set": "option.___os_referral_link_destination",
+                  "option_value": "event_organizer"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "owner___referrer_user",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "owner_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.event",
+                  "event_id": "bTqET1",
+                  "param_id": "event",
+                  "param_name": "event"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.referral_link"
+        },
+        "type": "NewThing",
+        "id": "bTwer"
+      },
+      "1": {
+        "properties": {
+          "to_change": {
+            "properties": {
+              "action_id": "bTwer"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "slug": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "length": 6,
+                  "letters": true,
+                  "non_cap": false,
+                  "numbers": true,
+                  "formula_type": "RandomString"
+                },
+                "type": "Formulas"
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SetSlug",
+        "id": "bTwfD"
+      },
+      "2": {
+        "properties": {
+          "body_params_long_url": {
+            "entries": {
+              "0": "",
+              "1": {
+                "properties": {
+                  "arbitrary_text": {
+                    "entries": {
+                      "0": "",
+                      "1": {
+                        "properties": {
+                          "name": "Website Home"
+                        },
+                        "type": "PageData",
+                        "is_slidable": false
+                      },
+                      "2": "app?Event=",
+                      "3": {
+                        "next": {
+                          "next": {
+                            "properties": {
+                              "formatting_type": "url_encode"
+                            },
+                            "type": "Message",
+                            "name": "format_text",
+                            "is_slidable": true
+                          },
+                          "type": "Message",
+                          "name": "Slug",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "btype_id": "custom.event",
+                          "event_id": "bTqET1",
+                          "param_id": "event",
+                          "param_name": "event"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      },
+                      "4": "&page=landing"
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "ArbitraryText"
+              },
+              "2": ""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTqEH1.bTqEI1",
+        "id": "bTqEZ1"
+      },
+      "3": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "_api_c2_returned_an_error",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTqEZ1"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "initial_values": {
+            "0": {
+              "key": "content_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "arbitrary_text": {
+                        "entries": {
+                          "0": "[bitly shorten failed] url try: ",
+                          "1": {
+                            "properties": {
+                              "arbitrary_text": {
+                                "entries": {
+                                  "0": "",
+                                  "1": {
+                                    "properties": {
+                                      "name": "Website Home"
+                                    },
+                                    "type": "PageData",
+                                    "is_slidable": false
+                                  },
+                                  "2": "app?Event=",
+                                  "3": {
+                                    "next": {
+                                      "next": {
+                                        "properties": {
+                                          "formatting_type": "url_encode"
+                                        },
+                                        "type": "Message",
+                                        "name": "format_text",
+                                        "is_slidable": true
+                                      },
+                                      "type": "Message",
+                                      "name": "Slug",
+                                      "is_slidable": false
+                                    },
+                                    "properties": {
+                                      "btype_id": "custom.event",
+                                      "event_id": "bTqET1",
+                                      "param_id": "event",
+                                      "param_name": "event"
+                                    },
+                                    "type": "APIEventParameter",
+                                    "is_slidable": false
+                                  },
+                                  "4": "&page=landing"
+                                },
+                                "type": "TextExpression"
+                              }
+                            },
+                            "type": "ArbitraryText",
+                            "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                          },
+                          "2": ", event: ",
+                          "3": {
+                            "next": {
+                              "type": "Message",
+                              "name": "_id",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "custom.event",
+                              "event_id": "bTqET1",
+                              "param_id": "event",
+                              "param_name": "event"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          },
+                          "4": ""
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "ArbitraryText"
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "date_date",
+              "value": {
+                "properties": {
+                  "name": "Current Date/Time"
+                },
+                "type": "PageData",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "user_user",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "owner_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.event",
+                  "event_id": "bTqET1",
+                  "param_id": "event",
+                  "param_name": "event"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.log"
+        },
+        "type": "NewThing",
+        "id": "bUBux"
+      },
+      "4": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "event_short_sharing_link_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "next": {
+                          "properties": {
+                            "formatting_for_true": {
+                              "entries": {
+                                "0": "",
+                                "1": {
+                                  "next": {
+                                    "type": "Message",
+                                    "name": "_api_c2_body.link",
+                                    "is_slidable": false
+                                  },
+                                  "properties": {
+                                    "action_id": "bTqEZ1"
+                                  },
+                                  "type": "PreviousStep",
+                                  "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                                  "is_slidable": false
+                                },
+                                "2": ""
+                              },
+                              "type": "TextExpression"
+                            },
+                            "formatting_for_false": {
+                              "entries": {
+                                "0": "",
+                                "1": {
+                                  "properties": {
+                                    "arbitrary_text": {
+                                      "entries": {
+                                        "0": "",
+                                        "1": {
+                                          "properties": {
+                                            "name": "Website Home"
+                                          },
+                                          "type": "PageData",
+                                          "is_slidable": false
+                                        },
+                                        "2": "app?Event=",
+                                        "3": {
+                                          "next": {
+                                            "next": {
+                                              "properties": {
+                                                "formatting_type": "url_encode"
+                                              },
+                                              "type": "Message",
+                                              "name": "format_text",
+                                              "is_slidable": true
+                                            },
+                                            "type": "Message",
+                                            "name": "Slug",
+                                            "is_slidable": false
+                                          },
+                                          "properties": {
+                                            "btype_id": "custom.event",
+                                            "event_id": "bTqET1",
+                                            "param_id": "event",
+                                            "param_name": "event"
+                                          },
+                                          "type": "APIEventParameter",
+                                          "is_slidable": false
+                                        },
+                                        "4": "&page=landing"
+                                      },
+                                      "type": "TextExpression"
+                                    }
+                                  },
+                                  "type": "ArbitraryText",
+                                  "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                                },
+                                "2": ""
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "Message",
+                          "name": "format_boolean",
+                          "is_slidable": true
+                        },
+                        "type": "Message",
+                        "name": "is_not_empty",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "_api_c2_body.link",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTqEZ1"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "event_organizer_referral_link_custom_referral_link",
+              "value": {
+                "properties": {
+                  "action_id": "bTwer"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.event",
+              "event_id": "bTqET1",
+              "param_id": "event",
+              "param_name": "event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTqEb1"
+      }
+    }
+  }
+]

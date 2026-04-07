@@ -1,0 +1,202 @@
+{
+  "id": "bTtln0",
+  "name": "[Element] Date/Time Picker (Custom)",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 0,
+    "width": 0,
+    "zindex": 18,
+    "border_color": "var(--color_bTHBV_default)",
+    "border_roundness": 10,
+    "element_type": "Group",
+    "group_type": "date",
+    "order": 2,
+    "fit_width": false,
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTtmD0",
+        "param_name": "output date",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "next": {
+                    "properties": {
+                      "component_to_extract": "hour"
+                    },
+                    "type": "Message",
+                    "name": "extract_from_date",
+                    "is_slidable": true
+                  },
+                  "type": "Message",
+                  "name": "param_bTnCv1",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTtmE0"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "properties": {
+                        "component_to_extract": "minute"
+                      },
+                      "type": "Message",
+                      "name": "extract_from_date",
+                      "is_slidable": true
+                    },
+                    "type": "Message",
+                    "name": "param_bTnCv1",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTtmE0"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "change_minutes",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "change_hours",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "get_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTtlr0"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTtmh0",
+        "param_name": "empty?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "next": {
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "next": {
+                        "args": {
+                          "next": {
+                            "next": {
+                              "type": "Message",
+                              "name": "is_false",
+                              "is_slidable": false
+                            },
+                            "type": "Message",
+                            "name": "param_bTtmp0",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "element_id": "bTtlm0"
+                          },
+                          "type": "GetElement",
+                          "is_slidable": false,
+                          "moved_to_top": true
+                        },
+                        "type": "Message",
+                        "name": "and_",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "is_true",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "param_bTprv",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTtmE0"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "or_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "is_empty",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "get_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTtlr0"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTtmo0",
+        "param_name": "start date",
+        "editor_type": "DynamicValue"
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTtmp0",
+        "param_name": "hide time input",
+        "editor_type": "DynamicValue"
+      },
+      "4": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTvvx",
+        "param_name": "disable date picker?",
+        "editor_type": "DynamicValue"
+      },
+      "5": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bTwmD",
+        "param_name": "redborder?",
+        "editor_type": "Checkbox"
+      }
+    },
+    "min_width_px": 40,
+    "default_width": 480,
+    "min_height_px": 40,
+    "lock_in_editor": false,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "row",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 2
+}

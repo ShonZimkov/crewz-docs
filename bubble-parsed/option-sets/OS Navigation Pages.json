@@ -1,0 +1,18 @@
+{
+  "id": "os_navigation",
+  "name": "OS Navigation Pages",
+  "display": "OS Navigation Pages",
+  "attributes": {
+    "header": {
+      "display": "Header",
+      "value": "option.os_header",
+      "creation_source": "editor"
+    },
+    "analytics_text": {
+      "display": "Analytics Text",
+      "value": "text",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

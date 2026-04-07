@@ -1,0 +1,13 @@
+{
+  "id": "app_data",
+  "name": "OS App Data",
+  "display": "OS App Data",
+  "attributes": {
+    "text": {
+      "display": "text",
+      "value": "text",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

@@ -1,0 +1,99 @@
+[
+  {
+    "id": "bTgpl",
+    "type": "ButtonClicked",
+    "name": "bTgnh",
+    "properties": {
+      "element_id": "bTgnh"
+    },
+    "actionCount": 8
+  },
+  {
+    "id": "bTgpt",
+    "type": "ButtonClicked",
+    "name": "bTgno",
+    "properties": {
+      "element_id": "bTgno"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTvEv",
+    "type": "ButtonClicked",
+    "name": "bTvDc",
+    "properties": {
+      "element_id": "bTvDc",
+      "wf_folder": "bTvDK"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTvGv",
+    "type": "CustomEvent",
+    "name": "bTvGv",
+    "properties": {
+      "event_name": "trigger update instances",
+      "wf_folder": "bTvDK"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTvHG",
+    "type": "1581095540181x938333534159634400-AGg",
+    "name": "bTvDu",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTvDu"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "element_id": "bTvDu",
+      "wf_folder": "bTvDK"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTvHq",
+    "type": "1581095540181x938333534159634400-AAI",
+    "name": "bTvCn",
+    "properties": {
+      "element_id": "bTvCn",
+      "wf_folder": "bTvDK"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bToZX0",
+    "type": "ButtonClicked",
+    "name": "bTuzs",
+    "properties": {
+      "element_id": "bTuzs"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bToZi0",
+    "type": "ButtonClicked",
+    "name": "bTuzt",
+    "properties": {
+      "element_id": "bTuzt"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bToZt0",
+    "type": "ButtonClicked",
+    "name": "bTuzr",
+    "properties": {
+      "element_id": "bTuzr"
+    },
+    "actionCount": 1
+  }
+]

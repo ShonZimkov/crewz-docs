@@ -1,0 +1,136 @@
+[
+  {
+    "id": "bUCjv",
+    "name": "send paul and theo emails",
+    "type": "APIEvent",
+    "folder": "bTzsz",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "content",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "subject",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "to": {
+            "entries": {
+              "0": "theo@crewz.co"
+            },
+            "type": "TextExpression"
+          },
+          "body": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bUCjt",
+                  "param_id": "content",
+                  "param_name": "content"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "subject": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bUCjt",
+                  "param_id": "subject",
+                  "param_name": "subject"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "sender_name": {
+            "entries": {
+              "0": "Crewz Admin"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SendEmail",
+        "id": "bUCjz"
+      },
+      "1": {
+        "properties": {
+          "to": {
+            "entries": {
+              "0": "paul@crewz.co"
+            },
+            "type": "TextExpression"
+          },
+          "body": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bUCjt",
+                  "param_id": "content",
+                  "param_name": "content"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "subject": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bUCjt",
+                  "param_id": "subject",
+                  "param_name": "subject"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "sender_name": {
+            "entries": {
+              "0": "Crewz Admin"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SendEmail",
+        "id": "bUCkB"
+      }
+    }
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "id": "bTpuS",
+  "name": "[Element] Individual Day time selector",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 2,
+    "border_color": "var(--color_bTHBV_default)",
+    "border_roundness": 10,
+    "element_type": "Group",
+    "background_style": "bgcolor",
+    "bgcolor": "rgba(249,249,249,1)",
+    "border_style": "solid",
+    "order": 2,
+    "row_gap": 10,
+    "use_gap": true,
+    "fit_width": false,
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "option.os_days_of_the_week",
+        "optional": false,
+        "param_id": "bTpur",
+        "param_name": "Day of the week",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTpvI",
+        "param_name": "chosen from time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "param_bTnCv1",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTpue"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTpvJ",
+        "param_name": "chosen to time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "param_bTnCv1",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTpuf"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTpvx",
+        "param_name": "Active day?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "is_false",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "param_bTprv",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTpue"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "type": "Message",
+                      "name": "is_false",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "param_bTprv",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTpuf"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "and_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "and_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "get_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTpuj"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "4": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTrPf1",
+        "param_name": "default start time",
+        "editor_type": "DynamicValue"
+      },
+      "5": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTrPg1",
+        "param_name": "default end time",
+        "editor_type": "DynamicValue"
+      },
+      "6": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTrPh1",
+        "param_name": "Active day default",
+        "editor_type": "DynamicValue"
+      },
+      "7": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTrPn1",
+        "param_name": "roundtrip?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "args": "roundtrip-recurring",
+            "type": "Message",
+            "name": "equals",
+            "is_slidable": false
+          },
+          "properties": {
+            "parameter_name": {
+              "entries": {
+                "0": "tab"
+              },
+              "type": "TextExpression"
+            }
+          },
+          "type": "GetParamFromUrl"
+        }
+      }
+    },
+    "padding_top": 10,
+    "min_width_px": 40,
+    "padding_left": 10,
+    "default_width": 480,
+    "min_height_px": 40,
+    "padding_right": 10,
+    "padding_bottom": 10,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 1
+}

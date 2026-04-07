@@ -1,0 +1,27 @@
+{
+  "id": "bTtlf0",
+  "name": "[View] Multi-Day Event Trip Creation",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "group_type": "custom.event",
+    "background_style": "none",
+    "min_width_px": 0,
+    "default_width": 992,
+    "min_height_px": 120,
+    "wf_folder_list": {
+      "bTtrg0": "Instance RG",
+      "bTtvE0": "Trip Instance RG",
+      "bTunV0": "Trip Creation",
+      "bTurV0": "1st Form Updates",
+      "bTuvv0": "Trigger UX"
+    },
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 16
+}

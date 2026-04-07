@@ -1,0 +1,13 @@
+{
+  "id": "os_time_input",
+  "name": "OS Time (15 Min)",
+  "display": "OS Time (15 Min)",
+  "attributes": {
+    "order": {
+      "display": "Order",
+      "value": "number",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

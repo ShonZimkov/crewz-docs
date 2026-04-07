@@ -1,0 +1,73 @@
+[
+  {
+    "id": "bTtZm0",
+    "name": "assign event to instances",
+    "type": "APIEvent",
+    "folder": "bTtZg0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "instances",
+        "value": "custom.event_instance",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": true,
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "event",
+        "value": "custom.event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "og_event_custom_event",
+              "value": {
+                "properties": {
+                  "btype_id": "custom.event",
+                  "event_id": "bTtZh0",
+                  "param_id": "event",
+                  "param_name": "event"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "list.custom.event_instance",
+              "event_id": "bTtZh0",
+              "param_id": "instances",
+              "param_name": "instances"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "type_to_change": "custom.event_instance"
+        },
+        "type": "ChangeListOfThings",
+        "id": "bTtZn0"
+      }
+    }
+  }
+]

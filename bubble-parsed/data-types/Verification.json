@@ -1,0 +1,28 @@
+{
+  "id": "verification",
+  "name": "Verification",
+  "display": "Verification",
+  "fields": {
+    "code_text": {
+      "display": "Code",
+      "value": "text"
+    },
+    "email_text": {
+      "display": "Email",
+      "value": "text"
+    },
+    "right__boolean": {
+      "display": "Right?",
+      "value": "boolean"
+    },
+    "sent_date_date": {
+      "display": "Sent Date",
+      "value": "date"
+    },
+    "wrong__boolean": {
+      "display": "Wrong?",
+      "value": "boolean"
+    }
+  },
+  "privacy_rules": {}
+}

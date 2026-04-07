@@ -1,0 +1,21 @@
+{
+  "id": "bTvlY",
+  "name": "[Overlay] First Time Visit Popup",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "FloatingGroup",
+    "background_style": "bgcolor",
+    "bgcolor": "var(--color_bTglR_default)",
+    "min_width_px": 0,
+    "default_width": 480,
+    "min_height_px": 600,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web",
+    "container_vert_alignment": "center"
+  },
+  "elementCount": 2,
+  "workflowCount": 1
+}

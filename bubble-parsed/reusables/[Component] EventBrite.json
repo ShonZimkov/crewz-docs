@@ -1,0 +1,18 @@
+{
+  "id": "bUCox",
+  "name": "[Component] EventBrite",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "min_width_px": 0,
+    "default_width": 800,
+    "min_height_px": 120,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 3
+}

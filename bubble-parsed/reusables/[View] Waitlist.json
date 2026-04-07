@@ -1,0 +1,30 @@
+{
+  "id": "bTgrx",
+  "name": "[View] Waitlist",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 29,
+    "element_type": "Group",
+    "background_style": "bgcolor",
+    "order": 60,
+    "row_gap": 20,
+    "use_gap": true,
+    "fit_width": false,
+    "fit_height": true,
+    "min_width_px": 40,
+    "padding_left": 0,
+    "default_width": 480,
+    "padding_right": 0,
+    "padding_bottom": 50,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 1
+}

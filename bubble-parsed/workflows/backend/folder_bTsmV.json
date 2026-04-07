@@ -1,0 +1,1116 @@
+[
+  {
+    "id": "bTsmb",
+    "name": "message funnel event",
+    "type": "APIEvent",
+    "folder": "bTsmV",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "message",
+        "value": "custom.message",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "receiving id",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "event name",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTvQH",
+          "_wf_param_event name": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTsmZ",
+                  "param_id": "event name",
+                  "param_name": "event name"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_distinct id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "sender_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.message",
+                  "event_id": "bTsmZ",
+                  "param_id": "message",
+                  "param_name": "message"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_properties JSON": {
+            "entries": {
+              "0": "\"message_id\": \"",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.message",
+                  "event_id": "bTsmZ",
+                  "param_id": "message",
+                  "param_name": "message"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\",\"receiving\": \"",
+              "3": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTsmZ",
+                  "param_id": "receiving id",
+                  "param_name": "receiving id"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": "\""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTvRD"
+      }
+    }
+  },
+  {
+    "id": "bTsoF",
+    "name": "payment funnel event",
+    "type": "APIEvent",
+    "folder": "bTsmV",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "event name",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "distinct ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "offer ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "3": {
+        "key": "payout amount",
+        "value": "number",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "4": {
+        "key": "payout currency",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTvQH",
+          "_wf_param_event name": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTsoA",
+                  "param_id": "event name",
+                  "param_name": "event name"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_distinct id": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTsoA",
+                  "param_id": "distinct ID",
+                  "param_name": "distinct ID"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_properties JSON": {
+            "entries": {
+              "0": "\"offer_id\": \"",
+              "1": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTsoA",
+                  "param_id": "offer ID",
+                  "param_name": "offer ID"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\",\"payout_amount\": ",
+              "3": {
+                "properties": {
+                  "btype_id": "number",
+                  "event_id": "bTsoA",
+                  "param_id": "payout amount",
+                  "param_name": "payout amount"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": ",\"payout_currency\": \"",
+              "5": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTsoA",
+                  "param_id": "payout currency",
+                  "param_name": "payout currency"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "6": "\""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTvRI"
+      }
+    }
+  },
+  {
+    "id": "bTvMX",
+    "name": "05 trip funnel Trip_Invite_Accepted",
+    "type": "APIEvent",
+    "folder": "bTsmV",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "offer",
+        "value": "custom.offers_for_participation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "participation",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTvQH",
+          "_wf_param_event name": {
+            "entries": {
+              "0": "Trip_Invite_Accepted"
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_distinct id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "sending_user_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTvMV",
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_properties JSON": {
+            "entries": {
+              "0": "\"offer_id\": \"",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTvMV",
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\",\"trip_id\": \"",
+              "3": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvMV",
+                  "param_id": "participation",
+                  "param_name": "participation"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": "\",\"accepted_by\": \"",
+              "5": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "recieving_user_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTvMV",
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "6": "\""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTvQN"
+      },
+      "1": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTvQH",
+          "_wf_param_event name": {
+            "entries": {
+              "0": "Trip_Invite_Accepted"
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_distinct id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "recieving_user_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTvMV",
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_properties JSON": {
+            "entries": {
+              "0": "\"offer_id\": \"",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTvMV",
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\",\"trip_id\": \"",
+              "3": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvMV",
+                  "param_id": "participation",
+                  "param_name": "participation"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": "\",\"invitee_user_id\": \"",
+              "5": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "recieving_user_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTvMV",
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "6": "\""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTvQZ"
+      }
+    }
+  },
+  {
+    "id": "bTvQM",
+    "name": "posthog capture event general",
+    "type": "APIEvent",
+    "folder": "bTsmV",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "event name",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "distinct id",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "properties JSON",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "body_params_event_name": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTvQH",
+                  "param_id": "event name",
+                  "param_name": "event name"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body_params_distinct_id": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTvQH",
+                  "param_id": "distinct id",
+                  "param_name": "distinct id"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body_params_json_properties": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTvQH",
+                  "param_id": "properties JSON",
+                  "param_name": "properties JSON"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTsle.bTvQB",
+        "id": "bTvQS"
+      }
+    }
+  },
+  {
+    "id": "bTvQq",
+    "name": "04 trip funnel Trip_Invite_Sent",
+    "type": "APIEvent",
+    "folder": "bTsmV",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "offer",
+        "value": "custom.offers_for_participation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "participation",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTvQH",
+          "_wf_param_event name": {
+            "entries": {
+              "0": "Trip_Invite_Sent"
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_distinct id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "owner_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvQj",
+                  "param_id": "participation",
+                  "param_name": "participation"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_properties JSON": {
+            "entries": {
+              "0": "\"offer_id\": \"",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTvQj",
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\",\"trip_id\": \"",
+              "3": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvQj",
+                  "param_id": "participation",
+                  "param_name": "participation"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": "\",\"invitee_id\": \"",
+              "5": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "recieving_user_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTvQj",
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "6": "\""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTvQl"
+      }
+    }
+  },
+  {
+    "id": "bTvRT",
+    "name": "03 trip funnel Trip_Match_ClickedOn",
+    "type": "APIEvent",
+    "folder": "bTsmV",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "participation",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "selected trip",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTvQH",
+          "_wf_param_event name": {
+            "entries": {
+              "0": "Trip_Match_ClickedOn"
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_distinct id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "owner_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvRN",
+                  "param_id": "participation",
+                  "param_name": "participation"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_properties JSON": {
+            "entries": {
+              "0": "\"trip_id\": \"",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvRN",
+                  "param_id": "participation",
+                  "param_name": "participation"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\",\"matched_trip_id\": \"",
+              "3": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvRN",
+                  "param_id": "selected trip",
+                  "param_name": "selected trip"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": "\",\"matched_user_id\": \"",
+              "5": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "owner_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvRN",
+                  "param_id": "selected trip",
+                  "param_name": "selected trip"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "6": "\""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTvRP"
+      }
+    }
+  },
+  {
+    "id": "bTvRh",
+    "name": "02 trip funnel Trip_Details_Viewed",
+    "type": "APIEvent",
+    "folder": "bTsmV",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "participation",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTvQH",
+          "_wf_param_event name": {
+            "entries": {
+              "0": "Trip_Details_Viewed"
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_distinct id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "owner_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvRb",
+                  "param_id": "participation",
+                  "param_name": "participation"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_properties JSON": {
+            "entries": {
+              "0": "\"trip_id\": \"",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvRb",
+                  "param_id": "participation",
+                  "param_name": "participation"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTvRg"
+      }
+    }
+  },
+  {
+    "id": "bTvRt",
+    "name": "01 trip funnel Trip_Creation_Finished",
+    "type": "APIEvent",
+    "folder": "bTsmV",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "trip",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTvQH",
+          "_wf_param_event name": {
+            "entries": {
+              "0": "Trip_Creation_Finished"
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_distinct id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "owner_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvRn",
+                  "param_id": "trip",
+                  "param_name": "trip"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_properties JSON": {
+            "entries": {
+              "0": "\"trip_id\": \"",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTvRn",
+                  "param_id": "trip",
+                  "param_name": "trip"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTvRs"
+      }
+    }
+  }
+]

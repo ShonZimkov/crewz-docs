@@ -1,0 +1,197 @@
+[
+  {
+    "id": "bTzIW",
+    "type": "CustomEvent",
+    "name": "bTzIW",
+    "properties": {
+      "event_name": "set date",
+      "wf_folder": "bTzfC",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.event",
+          "optional": true,
+          "param_id": "bTzIc",
+          "param_name": "event"
+        },
+        "1": {
+          "is_list": false,
+          "btype_id": "date",
+          "optional": false,
+          "param_id": "bTzcD",
+          "param_name": "date"
+        }
+      }
+    },
+    "actionCount": 5
+  },
+  {
+    "id": "bTzhN",
+    "type": "ButtonClicked",
+    "name": "bUAdS",
+    "properties": {
+      "element_id": "bUAdS"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUAjw",
+    "type": "CustomEvent",
+    "name": "bUAjw",
+    "properties": {
+      "event_name": "trip created navigation (copy)",
+      "wf_folder": "bTunV0",
+      "parameters": {
+        "0": {
+          "is_list": true,
+          "btype_id": "custom.calendar_view",
+          "optional": true,
+          "param_id": "bUDJa",
+          "param_name": "calendars"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBrR",
+    "type": "ConditionTrue",
+    "name": "bUBrR",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": "yes",
+          "type": "Message",
+          "name": "equals",
+          "is_slidable": false
+        },
+        "properties": {
+          "parameter_name": {
+            "entries": {
+              "0": "triggercreation"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTunV0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBrk",
+    "type": "ConditionTrue",
+    "name": "bUBrk",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": 0,
+              "next": {
+                "args": {
+                  "next": {
+                    "args": "yes",
+                    "type": "Message",
+                    "name": "equals",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "parameter_name": {
+                      "entries": {
+                        "0": "reset_instances"
+                      },
+                      "type": "TextExpression"
+                    }
+                  },
+                  "type": "GetParamFromUrl"
+                },
+                "next": {
+                  "args": {
+                    "next": {
+                      "type": "Message",
+                      "name": "is_visible",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "element_id": "bUAbh"
+                    },
+                    "type": "ThisElement",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "and_",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "or_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "equals",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "count",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_list_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUAdp"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTzfC",
+      "workflow_disabled": true
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUCgz",
+    "type": "CustomEvent",
+    "name": "bUCgz",
+    "properties": {
+      "event_name": "reset event instance list",
+      "wf_folder": "bTzfC",
+      "workflow_disabled": true
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTunb0",
+    "type": "CustomEvent",
+    "name": "bTunb0",
+    "properties": {
+      "event_name": "trigger trip creation",
+      "wf_folder": "bTunV0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTuoL0",
+    "type": "ButtonClicked",
+    "name": "bUAcb",
+    "properties": {
+      "element_id": "bUAcb",
+      "wf_folder": "bTtrg0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTuqT0",
+    "type": "CustomEvent",
+    "name": "bTuqT0",
+    "properties": {
+      "event_name": "trigger trip check",
+      "wf_folder": "bTunV0"
+    },
+    "actionCount": 3
+  }
+]

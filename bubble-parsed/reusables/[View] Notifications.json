@@ -1,0 +1,30 @@
+{
+  "id": "bTgqK",
+  "name": "[View] Notifications",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 18,
+    "element_type": "Group",
+    "group_type": "custom.notification",
+    "background_style": "none",
+    "order": 25,
+    "row_gap": 20,
+    "use_gap": false,
+    "fit_width": false,
+    "fit_height": true,
+    "min_width_px": 40,
+    "default_width": 480,
+    "min_height_px": 400,
+    "lock_in_editor": true,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 1,
+  "workflowCount": 7
+}

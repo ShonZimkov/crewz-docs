@@ -1,0 +1,364 @@
+[
+  {
+    "id": "bTozy0",
+    "name": "set-slug",
+    "type": "APIEvent",
+    "folder": "bTozs0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "offer",
+        "value": "custom.offers_for_participation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": true
+      },
+      "1": {
+        "key": "trip",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": true
+      },
+      "2": {
+        "key": "chat",
+        "value": "custom.conversation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": true
+      },
+      "3": {
+        "key": "event",
+        "value": "custom.event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": true
+      }
+    },
+    "actionCount": 4,
+    "actions": {
+      "0": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.offers_for_participation",
+              "event_id": "bTozt0",
+              "optional": true,
+              "param_id": "offer",
+              "param_name": "offer"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.offers_for_participation",
+              "event_id": "bTozt0",
+              "optional": true,
+              "param_id": "offer",
+              "param_name": "offer"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "slug": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "first_name_text",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "driver_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTozt0",
+                  "optional": true,
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "1": "",
+              "2": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "first_name_text",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "rider_of_trip_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTozt0",
+                  "optional": true,
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "3": "",
+              "4": {
+                "next": {
+                  "next": {
+                    "properties": {
+                      "component_to_extract": "date"
+                    },
+                    "type": "Message",
+                    "name": "extract_from_date",
+                    "is_slidable": true
+                  },
+                  "type": "Message",
+                  "name": "rider_depart_start_time_date",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTozt0",
+                  "optional": true,
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "5": ""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SetSlug",
+        "id": "bTozz0"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bTozt0",
+              "optional": true,
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.participation_to_an_event",
+              "event_id": "bTozt0",
+              "optional": true,
+              "param_id": "trip",
+              "param_name": "trip"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "slug": {
+            "entries": {
+              "0": "",
+              "1": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "first_name_text",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "owner_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTozt0",
+                  "optional": true,
+                  "param_id": "trip",
+                  "param_name": "trip"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "",
+              "3": {
+                "next": {
+                  "next": {
+                    "properties": {
+                      "component_to_extract": "date"
+                    },
+                    "type": "Message",
+                    "name": "extract_from_date",
+                    "is_slidable": true
+                  },
+                  "type": "Message",
+                  "name": "from_time_api_date",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.participation_to_an_event",
+                  "event_id": "bTozt0",
+                  "optional": true,
+                  "param_id": "trip",
+                  "param_name": "trip"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": ""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SetSlug",
+        "id": "bTpAE0"
+      },
+      "2": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.conversation",
+              "event_id": "bTozt0",
+              "optional": true,
+              "param_id": "chat",
+              "param_name": "chat"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.conversation",
+              "event_id": "bTozt0",
+              "optional": true,
+              "param_id": "chat",
+              "param_name": "chat"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "slug": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "first_name_text",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "participants_list_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.conversation",
+                  "event_id": "bTozt0",
+                  "optional": true,
+                  "param_id": "chat",
+                  "param_name": "chat"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SetSlug",
+        "id": "bTpAJ0"
+      },
+      "3": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.event",
+              "event_id": "bTozt0",
+              "optional": true,
+              "param_id": "event",
+              "param_name": "event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.event",
+              "event_id": "bTozt0",
+              "optional": true,
+              "param_id": "event",
+              "param_name": "event"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "slug": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "name_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.event",
+                  "event_id": "bTozt0",
+                  "optional": true,
+                  "param_id": "event",
+                  "param_name": "event"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SetSlug",
+        "id": "bTpAL0"
+      }
+    }
+  }
+]

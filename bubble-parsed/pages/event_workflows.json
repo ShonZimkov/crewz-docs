@@ -1,0 +1,110 @@
+[
+  {
+    "id": "bUBhX",
+    "type": "ConditionTrue",
+    "name": "bUBhX",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": "skicreation",
+          "type": "Message",
+          "name": "equals",
+          "is_slidable": false
+        },
+        "properties": {
+          "parameter_name": {
+            "entries": {
+              "0": "overlay"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBhj",
+    "type": "ConditionTrue",
+    "name": "bUBhj",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.hide_overlay__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUBki"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "workflow_disabled": false
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bUBip",
+    "type": "ButtonClicked",
+    "name": "bUBkQ",
+    "properties": {
+      "element_id": "bUBkQ"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBiw",
+    "type": "ButtonClicked",
+    "name": "bUBkb",
+    "properties": {
+      "element_id": "bUBkb"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUBjD",
+    "type": "ButtonClicked",
+    "name": "bUBkd",
+    "properties": {
+      "element_id": "bUBkd"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUBjN",
+    "type": "ButtonClicked",
+    "name": "bUBkh",
+    "properties": {
+      "element_id": "bUBkh"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUBjs",
+    "type": "ButtonClicked",
+    "name": "bUBkn",
+    "properties": {
+      "element_id": "bUBkn"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBkD",
+    "type": "ButtonClicked",
+    "name": "bUBkp",
+    "properties": {
+      "element_id": "bUBkp"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUDTo",
+    "type": "PageLoaded",
+    "name": "bUDTo",
+    "actionCount": 1
+  }
+]

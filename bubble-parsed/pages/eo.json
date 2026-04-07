@@ -1,0 +1,47 @@
+{
+  "id": "bTszQ1",
+  "name": "eo",
+  "properties": {
+    "height": 767,
+    "width": 1080,
+    "title": {
+      "entries": {
+        "0": "",
+        "1": {
+          "next": {
+            "type": "Message",
+            "name": "text",
+            "is_slidable": false
+          },
+          "properties": {
+            "option_set": "option.app_data",
+            "option_value": "app_name"
+          },
+          "type": "OptionValue",
+          "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+        },
+        "2": ""
+      },
+      "type": "TextExpression"
+    },
+    "page_item_type": "custom.user_slug",
+    "fixed_width": true,
+    "html_header": {
+      "entries": {
+        "0": "<style>\n/* Hide scrollbar for all elements (global) */\n*::-webkit-scrollbar {\n  display: none !important;\n}\n\n* {\n  -ms-overflow-style: none !important;  /* IE/Edge */\n  scrollbar-width: none !important;     /* Firefox */\n}\n</style>"
+      },
+      "type": "TextExpression"
+    },
+    "min_width_px": 0,
+    "default_width": 1080,
+    "min_height_px": 767,
+    "new_responsive": true,
+    "element_version": 5,
+    "backdrop_bgcolor": "var(--color_bTHBQ_default)",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "container_vert_alignment": "flex-start"
+  },
+  "elementCount": 3,
+  "workflowCount": 7
+}

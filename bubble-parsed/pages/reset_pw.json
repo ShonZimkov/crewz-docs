@@ -1,0 +1,42 @@
+{
+  "id": "AAW",
+  "name": "reset_pw",
+  "properties": {
+    "height": 900,
+    "left": 0,
+    "top": 0,
+    "width": 1080,
+    "title": {
+      "entries": {
+        "0": "",
+        "1": {
+          "next": {
+            "type": "Message",
+            "name": "text",
+            "is_slidable": false
+          },
+          "properties": {
+            "option_set": "option.app_data",
+            "option_value": "app_name"
+          },
+          "type": "OptionValue",
+          "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+        },
+        "2": ""
+      },
+      "type": "TextExpression"
+    },
+    "repeat_background_horizontal": true,
+    "repeat_background_vertical": true,
+    "min_width_px": 0,
+    "preset_width": "custom",
+    "default_width": 1080,
+    "min_height_px": 0,
+    "new_responsive": true,
+    "element_version": 5,
+    "backdrop_bgcolor": "var(--color_background_default)",
+    "container_layout": "column"
+  },
+  "elementCount": 2,
+  "workflowCount": 1
+}

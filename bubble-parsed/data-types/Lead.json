@@ -1,0 +1,26 @@
+{
+  "id": "lead",
+  "name": "Lead",
+  "display": "Lead",
+  "fields": {
+    "email_text": {
+      "display": "email",
+      "value": "text",
+      "deleted": false
+    },
+    "to_geographic_address": {
+      "display": "to",
+      "value": "geographic_address"
+    },
+    "from_geographic_address": {
+      "display": "from",
+      "value": "geographic_address"
+    },
+    "country_code_custom_country_code": {
+      "display": "country code",
+      "value": "custom.country_code",
+      "deleted": true
+    }
+  },
+  "privacy_rules": {}
+}

@@ -1,0 +1,85 @@
+{
+  "id": "bTUQT3",
+  "name": "[Display] Event Card",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 2,
+    "border_color": "var(--color_primary_default)",
+    "border_roundness": 10,
+    "element_type": "Group",
+    "group_type": "custom.event",
+    "background_style": "bgcolor",
+    "bgcolor": "var(--color_primary_contrast_default)",
+    "border_style": "none",
+    "order": 1,
+    "row_gap": 10,
+    "use_gap": false,
+    "fit_width": false,
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTodL0",
+        "param_name": "My Event?",
+        "editor_type": "DynamicValue",
+        "default_value": false
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bToeU0",
+        "param_name": "Clickable?",
+        "editor_type": "DynamicValue",
+        "default_value": true
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTrwl1",
+        "param_name": "Collapsable?",
+        "editor_type": "DynamicValue",
+        "default_value": false
+      },
+      "3": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bTwwZ",
+        "param_name": "All Events?",
+        "editor_type": "Checkbox"
+      },
+      "4": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bUBgm",
+        "param_name": "Gray border?",
+        "editor_type": "Checkbox"
+      },
+      "5": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bUEUy0",
+        "param_name": "element unique id",
+        "editor_type": "DynamicValue"
+      }
+    },
+    "min_width_px": 120,
+    "default_width": 1080,
+    "lock_in_editor": true,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web",
+    "container_vert_alignment": "flex-start"
+  },
+  "elementCount": 3,
+  "workflowCount": 5
+}

@@ -1,0 +1,724 @@
+[
+  {
+    "id": "bTxri",
+    "name": "new email to work org",
+    "type": "APIEvent",
+    "folder": "bTxrc",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "email",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "is_empty",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "first_element"
+            },
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "domain_text",
+                  "value": {
+                    "entries": {
+                      "0": {
+                        "next": {
+                          "next": {
+                            "args": 2,
+                            "type": "Message",
+                            "name": "specific_item",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "separator": {
+                              "entries": {
+                                "0": "@"
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "Message",
+                          "name": "split_by",
+                          "is_slidable": true
+                        },
+                        "properties": {
+                          "btype_id": "text",
+                          "event_id": "bTxrd",
+                          "param_id": "email",
+                          "param_name": "email"
+                        },
+                        "type": "APIEventParameter",
+                        "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                        "is_slidable": false
+                      }
+                    },
+                    "type": "TextExpression"
+                  },
+                  "constraint_type": "equals"
+                }
+              },
+              "type_to_find": "custom.organization"
+            },
+            "type": "Search"
+          },
+          "initial_values": {
+            "0": {
+              "key": "domain_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "args": 2,
+                        "type": "Message",
+                        "name": "specific_item",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "separator": {
+                          "entries": {
+                            "0": "@"
+                          },
+                          "type": "TextExpression"
+                        }
+                      },
+                      "type": "Message",
+                      "name": "split_by",
+                      "is_slidable": true
+                    },
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTxrd",
+                      "param_id": "email",
+                      "param_name": "email"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "privatenetwork__boolean",
+              "value": false,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "name_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "args": 2,
+                        "next": {
+                          "next": {
+                            "args": {
+                              "properties": {
+                                "arbitrary_text": {
+                                  "entries": {
+                                    "0": "",
+                                    "1": {
+                                      "next": {
+                                        "next": {
+                                          "args": 2,
+                                          "next": {
+                                            "next": {
+                                              "type": "Message",
+                                              "name": "last_element",
+                                              "is_slidable": false
+                                            },
+                                            "properties": {
+                                              "separator": {
+                                                "entries": {
+                                                  "0": "."
+                                                },
+                                                "type": "TextExpression"
+                                              }
+                                            },
+                                            "type": "Message",
+                                            "name": "split_by",
+                                            "is_slidable": true
+                                          },
+                                          "type": "Message",
+                                          "name": "specific_item",
+                                          "is_slidable": false
+                                        },
+                                        "properties": {
+                                          "separator": {
+                                            "entries": {
+                                              "0": "@"
+                                            },
+                                            "type": "TextExpression"
+                                          }
+                                        },
+                                        "type": "Message",
+                                        "name": "split_by",
+                                        "is_slidable": true
+                                      },
+                                      "properties": {
+                                        "btype_id": "text",
+                                        "event_id": "bTxrd",
+                                        "param_id": "email",
+                                        "param_name": "email"
+                                      },
+                                      "type": "APIEventParameter",
+                                      "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                                      "is_slidable": false
+                                    },
+                                    "2": ""
+                                  },
+                                  "type": "TextExpression"
+                                }
+                              },
+                              "type": "ArbitraryText"
+                            },
+                            "next": {
+                              "properties": {
+                                "content": {
+                                  "entries": {
+                                    "0": {
+                                      "next": {
+                                        "args": 1,
+                                        "next": {
+                                          "type": "Message",
+                                          "name": "to_uppercase",
+                                          "is_slidable": false
+                                        },
+                                        "type": "Message",
+                                        "name": "truncated",
+                                        "is_slidable": false
+                                      },
+                                      "type": "InjectedValue",
+                                      "is_slidable": false
+                                    },
+                                    "1": "",
+                                    "2": {
+                                      "next": {
+                                        "args": {
+                                          "next": {
+                                            "next": {
+                                              "args": 1,
+                                              "type": "Message",
+                                              "name": "minus",
+                                              "is_slidable": false
+                                            },
+                                            "type": "Message",
+                                            "name": "length",
+                                            "is_slidable": false
+                                          },
+                                          "type": "InjectedValue",
+                                          "is_slidable": false
+                                        },
+                                        "type": "Message",
+                                        "name": "truncated_right",
+                                        "is_slidable": false
+                                      },
+                                      "type": "InjectedValue",
+                                      "is_slidable": false
+                                    },
+                                    "3": ""
+                                  },
+                                  "type": "TextExpression"
+                                },
+                                "delimiter": {
+                                  "entries": {
+                                    "0": " "
+                                  },
+                                  "type": "TextExpression"
+                                }
+                              },
+                              "type": "Message",
+                              "name": "format_as_text",
+                              "is_slidable": true
+                            },
+                            "type": "Message",
+                            "name": "minus_element",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "separator": {
+                              "entries": {
+                                "0": "."
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "Message",
+                          "name": "split_by",
+                          "is_slidable": true
+                        },
+                        "type": "Message",
+                        "name": "specific_item",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "separator": {
+                          "entries": {
+                            "0": "@"
+                          },
+                          "type": "TextExpression"
+                        }
+                      },
+                      "type": "Message",
+                      "name": "split_by",
+                      "is_slidable": true
+                    },
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTxrd",
+                      "param_id": "email",
+                      "param_name": "email"
+                    },
+                    "type": "APIEventParameter",
+                    "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "organization_type_option_organization_type",
+              "value": {
+                "properties": {
+                  "option_set": "option.organization_type",
+                  "option_value": "workplace"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.organization"
+        },
+        "type": "NewThing",
+        "id": "bTxrj"
+      },
+      "1": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "verified_organizations_list_custom_organization",
+              "value": {
+                "next": {
+                  "next": {
+                    "next": {
+                      "args": {
+                        "properties": {
+                          "action_id": "bTxrj"
+                        },
+                        "type": "PreviousStep",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "plus_element",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "convert_to_list",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "first_element"
+                },
+                "properties": {
+                  "constraints": {
+                    "0": {
+                      "key": "domain_text",
+                      "value": {
+                        "entries": {
+                          "0": {
+                            "next": {
+                              "next": {
+                                "args": 2,
+                                "type": "Message",
+                                "name": "specific_item",
+                                "is_slidable": false
+                              },
+                              "properties": {
+                                "separator": {
+                                  "entries": {
+                                    "0": "@"
+                                  },
+                                  "type": "TextExpression"
+                                }
+                              },
+                              "type": "Message",
+                              "name": "split_by",
+                              "is_slidable": true
+                            },
+                            "properties": {
+                              "btype_id": "text",
+                              "event_id": "bTxrd",
+                              "param_id": "email",
+                              "param_name": "email"
+                            },
+                            "type": "APIEventParameter",
+                            "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                            "is_slidable": false
+                          }
+                        },
+                        "type": "TextExpression"
+                      },
+                      "constraint_type": "equals"
+                    }
+                  },
+                  "type_to_find": "custom.organization"
+                },
+                "type": "Search",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+              },
+              "action": "add_list"
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTxrd",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTxro"
+      }
+    }
+  },
+  {
+    "id": "bTxuh",
+    "name": "new email to student org",
+    "type": "APIEvent",
+    "folder": "bTxrc",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "email",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "name",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "is_empty",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "first_element"
+            },
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "domain_text",
+                  "value": {
+                    "entries": {
+                      "0": {
+                        "next": {
+                          "next": {
+                            "args": 2,
+                            "type": "Message",
+                            "name": "specific_item",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "separator": {
+                              "entries": {
+                                "0": "@"
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "Message",
+                          "name": "split_by",
+                          "is_slidable": true
+                        },
+                        "properties": {
+                          "btype_id": "text",
+                          "event_id": "bTxuX",
+                          "param_id": "email",
+                          "param_name": "email"
+                        },
+                        "type": "APIEventParameter",
+                        "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                        "is_slidable": false
+                      }
+                    },
+                    "type": "TextExpression"
+                  },
+                  "constraint_type": "equals"
+                }
+              },
+              "type_to_find": "custom.organization"
+            },
+            "type": "Search"
+          },
+          "initial_values": {
+            "0": {
+              "key": "domain_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "args": 2,
+                        "type": "Message",
+                        "name": "specific_item",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "separator": {
+                          "entries": {
+                            "0": "@"
+                          },
+                          "type": "TextExpression"
+                        }
+                      },
+                      "type": "Message",
+                      "name": "split_by",
+                      "is_slidable": true
+                    },
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTxuX",
+                      "param_id": "email",
+                      "param_name": "email"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "privatenetwork__boolean",
+              "value": false,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "name_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTxuX",
+                      "param_id": "name",
+                      "param_name": "name"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "organization_type_option_organization_type",
+              "value": {
+                "properties": {
+                  "option_set": "option.organization_type",
+                  "option_value": "university"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.organization"
+        },
+        "type": "NewThing",
+        "id": "bTxuc"
+      },
+      "1": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "verified_organizations_list_custom_organization",
+              "value": {
+                "next": {
+                  "next": {
+                    "next": {
+                      "args": {
+                        "properties": {
+                          "action_id": "bTxuc"
+                        },
+                        "type": "PreviousStep",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "plus_element",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "convert_to_list",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "first_element"
+                },
+                "properties": {
+                  "constraints": {
+                    "0": {
+                      "key": "domain_text",
+                      "value": {
+                        "entries": {
+                          "0": {
+                            "next": {
+                              "next": {
+                                "args": 2,
+                                "type": "Message",
+                                "name": "specific_item",
+                                "is_slidable": false
+                              },
+                              "properties": {
+                                "separator": {
+                                  "entries": {
+                                    "0": "@"
+                                  },
+                                  "type": "TextExpression"
+                                }
+                              },
+                              "type": "Message",
+                              "name": "split_by",
+                              "is_slidable": true
+                            },
+                            "properties": {
+                              "btype_id": "text",
+                              "event_id": "bTxuX",
+                              "param_id": "email",
+                              "param_name": "email"
+                            },
+                            "type": "APIEventParameter",
+                            "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                            "is_slidable": false
+                          }
+                        },
+                        "type": "TextExpression"
+                      },
+                      "constraint_type": "equals"
+                    }
+                  },
+                  "type_to_find": "custom.organization"
+                },
+                "type": "Search",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+              },
+              "action": "add_list"
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTxuX",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTxud"
+      }
+    }
+  }
+]

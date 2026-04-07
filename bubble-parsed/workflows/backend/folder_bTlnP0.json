@@ -1,0 +1,856 @@
+[
+  {
+    "id": "bTcNX2",
+    "name": "Sent notifications to everyone in the chat",
+    "type": "APIEvent",
+    "folder": "bTlnP0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "User",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": false,
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "Content",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "Notificaiton title",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "3": {
+        "key": "Conversation",
+        "value": "custom.conversation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "4": {
+        "key": "sender",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTjSV0",
+          "_wf_param_user": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTcNV2",
+              "param_id": "User",
+              "param_name": "User"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_content": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "arbitrary_text": {
+                    "entries": {
+                      "0": "",
+                      "1": {
+                        "next": {
+                          "type": "Message",
+                          "name": "first_name_text",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "btype_id": "user",
+                          "event_id": "bTcNV2",
+                          "param_id": "sender",
+                          "param_name": "sender"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      },
+                      "2": " ",
+                      "3": {
+                        "next": {
+                          "next": {
+                            "next": {
+                              "args": 1,
+                              "type": "Message",
+                              "name": "truncated",
+                              "is_slidable": false
+                            },
+                            "type": "Message",
+                            "name": "to_uppercase",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "last_name_text",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "btype_id": "user",
+                          "event_id": "bTcNV2",
+                          "param_id": "sender",
+                          "param_name": "sender"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      },
+                      "4": ". sent you the following message in Crewz: ",
+                      "5": {
+                        "properties": {
+                          "btype_id": "text",
+                          "event_id": "bTcNV2",
+                          "param_id": "Content",
+                          "param_name": "Content"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      },
+                      "6": "\nClick here to respond it: ",
+                      "7": {
+                        "properties": {
+                          "arbitrary_text": {
+                            "entries": {
+                              "0": "",
+                              "1": {
+                                "properties": {
+                                  "name": "Website Home"
+                                },
+                                "type": "PageData",
+                                "is_slidable": false
+                              },
+                              "2": "app?page=Chat&chat=",
+                              "3": {
+                                "next": {
+                                  "next": {
+                                    "next": {
+                                      "properties": {
+                                        "formatting_for_true": {
+                                          "entries": {
+                                            "0": "",
+                                            "1": {
+                                              "next": {
+                                                "type": "Message",
+                                                "name": "Slug",
+                                                "is_slidable": false
+                                              },
+                                              "properties": {
+                                                "btype_id": "custom.conversation",
+                                                "event_id": "bTcNV2",
+                                                "param_id": "Conversation",
+                                                "param_name": "Conversation"
+                                              },
+                                              "type": "APIEventParameter",
+                                              "is_slidable": false
+                                            },
+                                            "2": ""
+                                          },
+                                          "type": "TextExpression"
+                                        },
+                                        "formatting_for_false": {
+                                          "entries": {
+                                            "0": "",
+                                            "1": {
+                                              "next": {
+                                                "type": "Message",
+                                                "name": "_id",
+                                                "is_slidable": false
+                                              },
+                                              "properties": {
+                                                "btype_id": "custom.conversation",
+                                                "event_id": "bTcNV2",
+                                                "param_id": "Conversation",
+                                                "param_name": "Conversation"
+                                              },
+                                              "type": "APIEventParameter",
+                                              "is_slidable": false
+                                            },
+                                            "2": ""
+                                          },
+                                          "type": "TextExpression"
+                                        }
+                                      },
+                                      "type": "Message",
+                                      "name": "format_boolean",
+                                      "is_slidable": true
+                                    },
+                                    "type": "Message",
+                                    "name": "is_not_empty",
+                                    "is_slidable": false
+                                  },
+                                  "type": "Message",
+                                  "name": "Slug",
+                                  "is_slidable": false
+                                },
+                                "properties": {
+                                  "btype_id": "custom.conversation",
+                                  "event_id": "bTcNV2",
+                                  "param_id": "Conversation",
+                                  "param_name": "Conversation"
+                                },
+                                "type": "APIEventParameter",
+                                "is_slidable": false
+                              },
+                              "4": ""
+                            },
+                            "type": "TextExpression"
+                          }
+                        },
+                        "type": "ArbitraryText"
+                      },
+                      "8": ""
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "ArbitraryText"
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTlop1"
+      }
+    }
+  },
+  {
+    "id": "bTlnV0",
+    "name": "read-list-of-messages",
+    "type": "APIEvent",
+    "folder": "bTlnP0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "convo",
+        "value": "custom.conversation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "read_by_list_user",
+              "value": {
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTlnT0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": "add"
+            }
+          },
+          "to_change": {
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "convo_custom_conversation",
+                  "value": {
+                    "properties": {
+                      "btype_id": "custom.conversation",
+                      "event_id": "bTlnT0",
+                      "param_id": "convo",
+                      "param_name": "convo"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "equals"
+                },
+                "1": {
+                  "key": "read_by_list_user",
+                  "value": {
+                    "properties": {
+                      "btype_id": "user",
+                      "event_id": "bTlnT0",
+                      "param_id": "user",
+                      "param_name": "user"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  },
+                  "constraint_type": "not contains"
+                }
+              },
+              "type_to_find": "custom.message"
+            },
+            "type": "Search"
+          },
+          "type_to_change": "custom.message"
+        },
+        "type": "ChangeListOfThings",
+        "id": "bTlnZ0"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_false",
+              "is_slidable": false
+            },
+            "properties": {
+              "name": "AppIsTest"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "data_source": {
+            "properties": {
+              "action_id": "bTlnZ0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTsmZ",
+          "type_of_list": "custom.message",
+          "_wf_param_message": {
+            "type": "InjectedValue",
+            "is_slidable": false
+          },
+          "_wf_param_event name": {
+            "entries": {
+              "0": "Message_Viewed"
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_receiving id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTlnT0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEventOnList",
+        "id": "bTsnK"
+      }
+    }
+  },
+  {
+    "id": "bTmhv0",
+    "name": "send message from trip chat",
+    "type": "APIEvent",
+    "folder": "bTlnP0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "convo",
+        "value": "custom.conversation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "content",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "recepient",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "3": {
+        "key": "sender",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "4": {
+        "key": "linked carpools",
+        "value": "custom.participation_to_an_event",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": true,
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 4,
+    "actions": {
+      "0": {
+        "properties": {
+          "initial_values": {
+            "0": {
+              "key": "content_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "arbitrary_text": {
+                        "entries": {
+                          "0": "",
+                          "1": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "format_date",
+                                "is_slidable": true
+                              },
+                              "type": "Message",
+                              "name": "from_time_api_date",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "list.custom.participation_to_an_event",
+                              "event_id": "bTmht0",
+                              "param_id": "linked carpools",
+                              "param_name": "linked carpools"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          },
+                          "2": " ",
+                          "3": {
+                            "next": {
+                              "next": {
+                                "properties": {
+                                  "formatting_type": "h:MM tt"
+                                },
+                                "type": "Message",
+                                "name": "format_date",
+                                "is_slidable": true
+                              },
+                              "type": "Message",
+                              "name": "from_time_api_date",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "list.custom.participation_to_an_event",
+                              "event_id": "bTmht0",
+                              "param_id": "linked carpools",
+                              "param_name": "linked carpools"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          },
+                          "4": " - ",
+                          "5": {
+                            "next": {
+                              "next": {
+                                "properties": {
+                                  "formatting_type": "h:MM tt"
+                                },
+                                "type": "Message",
+                                "name": "format_date",
+                                "is_slidable": true
+                              },
+                              "type": "Message",
+                              "name": "to_time_api_date",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "list.custom.participation_to_an_event",
+                              "event_id": "bTmht0",
+                              "param_id": "linked carpools",
+                              "param_name": "linked carpools"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          },
+                          "6": ""
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "ArbitraryText"
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "convo_custom_conversation",
+              "value": {
+                "properties": {
+                  "btype_id": "custom.conversation",
+                  "event_id": "bTmht0",
+                  "param_id": "convo",
+                  "param_name": "convo"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "recipient_user",
+              "value": {
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTmht0",
+                  "param_id": "recepient",
+                  "param_name": "recepient"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "sender_user",
+              "value": {
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTmht0",
+                  "param_id": "sender",
+                  "param_name": "sender"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "linked_carpools_list_custom_participation_to_an_event",
+              "value": {
+                "properties": {
+                  "btype_id": "list.custom.participation_to_an_event",
+                  "event_id": "bTmht0",
+                  "param_id": "linked carpools",
+                  "param_name": "linked carpools"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": "add_list"
+            }
+          },
+          "thing_type": "custom.message"
+        },
+        "type": "NewThing",
+        "id": "bTmhz0"
+      },
+      "1": {
+        "properties": {
+          "initial_values": {
+            "0": {
+              "key": "content_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTmht0",
+                      "param_id": "content",
+                      "param_name": "content"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "convo_custom_conversation",
+              "value": {
+                "properties": {
+                  "btype_id": "custom.conversation",
+                  "event_id": "bTmht0",
+                  "param_id": "convo",
+                  "param_name": "convo"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "recipient_user",
+              "value": {
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTmht0",
+                  "param_id": "recepient",
+                  "param_name": "recepient"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "sender_user",
+              "value": {
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTmht0",
+                  "param_id": "sender",
+                  "param_name": "sender"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "related_trip_card_message_custom_message",
+              "value": {
+                "properties": {
+                  "action_id": "bTmhz0"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "5": {
+              "key": "read_by_list_user",
+              "value": {
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTmht0",
+                  "param_id": "sender",
+                  "param_name": "sender"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": "add"
+            }
+          },
+          "thing_type": "custom.message"
+        },
+        "type": "NewThing",
+        "id": "bTmiB0"
+      },
+      "2": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "latest_message_custom_message",
+              "value": {
+                "properties": {
+                  "action_id": "bTmiB0"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.conversation",
+              "event_id": "bTmht0",
+              "param_id": "convo",
+              "param_name": "convo"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTmiG0"
+      },
+      "3": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_false",
+              "is_slidable": false
+            },
+            "properties": {
+              "name": "AppIsTest"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTsmZ",
+          "_wf_param_message": {
+            "properties": {
+              "action_id": "bTmiB0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "_wf_param_event name": {
+            "entries": {
+              "0": "Message_Sent"
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_receiving id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTmht0",
+                  "param_id": "recepient",
+                  "param_name": "recepient"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTsmy"
+      }
+    }
+  }
+]

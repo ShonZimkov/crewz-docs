@@ -1,0 +1,97 @@
+{
+  "id": "transaction",
+  "name": "Transaction",
+  "display": "Transaction",
+  "fields": {
+    "amount_number": {
+      "display": "Amount",
+      "value": "number"
+    },
+    "currency_text": {
+      "display": "Currency",
+      "value": "text"
+    },
+    "app_fee_number": {
+      "display": "App fee",
+      "value": "number"
+    },
+    "payout_id_text": {
+      "display": "Payout ID",
+      "value": "text"
+    },
+    "captured_at_date": {
+      "display": "Captured At",
+      "value": "date"
+    },
+    "customer_id_text": {
+      "display": "Customer ID",
+      "value": "text"
+    },
+    "arrival_date_date": {
+      "display": "Arrival date",
+      "value": "date"
+    },
+    "transaction_id_text": {
+      "display": "Connect Transaction ID",
+      "value": "text"
+    },
+    "transfered__boolean": {
+      "display": "Transfered?",
+      "value": "boolean"
+    },
+    "transferred_at_date": {
+      "display": "Transferred At - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "payment_intent_id_text": {
+      "display": "Payment Intent ID",
+      "value": "text"
+    },
+    "payment_method_id_text": {
+      "display": "Payment Method ID",
+      "value": "text"
+    },
+    "seller_account_id_text": {
+      "display": "Driver Account ID",
+      "value": "text"
+    },
+    "checkout_session_id_text": {
+      "display": "Checkout Session ID - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "destination_bank_id_text": {
+      "display": "Destination Bank ID",
+      "value": "text"
+    },
+    "balance_transcription_text": {
+      "display": "Balance transcription",
+      "value": "text"
+    },
+    "payment_intent_status_text": {
+      "display": "Payment Intent Status - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "onboarding_transfer__boolean": {
+      "display": "Onboarding Transfer? - deleted",
+      "value": "boolean",
+      "deleted": true,
+      "default_val": false
+    },
+    "offer_custom_offers_for_participation": {
+      "display": "Offer",
+      "value": "custom.offers_for_participation"
+    },
+    "transaction_type_option_os_transaction_type": {
+      "display": "Transaction Type",
+      "value": "option.os_transaction_type"
+    },
+    "payment_intent_status_option_os_transaction_status": {
+      "display": "Payment Intent Status",
+      "value": "option.os_transaction_status"
+    }
+  },
+  "privacy_rules": {}
+}

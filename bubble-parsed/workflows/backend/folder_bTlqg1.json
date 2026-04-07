@@ -1,0 +1,749 @@
+[
+  {
+    "id": "bThvd2",
+    "name": "change email",
+    "type": "APIEvent",
+    "folder": "bTlqg1",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "email",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 3,
+    "actions": {
+      "0": {
+        "properties": {
+          "user": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bThvb2",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "SetTemporaryPassword",
+        "id": "bThvj2"
+      },
+      "1": {
+        "properties": {
+          "email": {
+            "next": {
+              "type": "Message",
+              "name": "email",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bThvb2",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "password": {
+            "properties": {
+              "action_id": "bThvj2"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          }
+        },
+        "type": "LogIn",
+        "id": "bTlrL1"
+      },
+      "2": {
+        "properties": {
+          "email": {
+            "properties": {
+              "btype_id": "text",
+              "event_id": "bThvb2",
+              "param_id": "email",
+              "param_name": "email"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "change_email": true,
+          "old_password": {
+            "properties": {
+              "action_id": "bThvj2"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          }
+        },
+        "type": "UpdateCredentials",
+        "id": "bThvh2"
+      }
+    }
+  },
+  {
+    "id": "bTlqy1",
+    "name": "send-verification-code",
+    "type": "APIEvent",
+    "folder": "bTlqg1",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "email",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 3,
+    "actions": {
+      "0": {
+        "properties": {
+          "AAo": {
+            "entries": {
+              "0": "const passcode = Math.floor(Math.random() * 9000 + 1000);\n\npasscode.toString();"
+            },
+            "type": "TextExpression"
+          },
+          "AAp": "text"
+        },
+        "type": "1488796042609x768734193128308700-AAn",
+        "id": "bTlqr1",
+        "name": "Server script - Generate passcode"
+      },
+      "1": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "verification_code__text__text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "result",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTlqr1"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTlqh1",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTlrQ1"
+      },
+      "2": {
+        "properties": {
+          "to": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlqh1",
+                  "param_id": "email",
+                  "param_name": "email"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "arbitrary_text": {
+                    "entries": {
+                      "0": "Hi ",
+                      "1": {
+                        "next": {
+                          "type": "Message",
+                          "name": "first_name_text",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "btype_id": "user",
+                          "event_id": "bTlqh1",
+                          "param_id": "user",
+                          "param_name": "user"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      },
+                      "2": ",\n\nYour verification code is:\n",
+                      "3": {
+                        "next": {
+                          "type": "Message",
+                          "name": "result",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "action_id": "bTlqr1"
+                        },
+                        "type": "PreviousStep",
+                        "is_slidable": false
+                      },
+                      "4": "\nPlease enter this code to continue.\nThis code will expire in 10 minutes.\n\nIf you didn’t request this code, you can safely ignore this message.\n\nThanks,\nThe ",
+                      "5": {
+                        "next": {
+                          "type": "Message",
+                          "name": "text",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "option_set": "option.app_data",
+                          "option_value": "app_name"
+                        },
+                        "type": "OptionValue"
+                      },
+                      "6": " Team"
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "ArbitraryText",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+              }
+            },
+            "type": "TextExpression"
+          },
+          "subject": {
+            "entries": {
+              "0": "Your Verification Code"
+            },
+            "type": "TextExpression"
+          },
+          "sender_name": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "option_set": "option.app_data",
+                  "option_value": "app_name"
+                },
+                "type": "OptionValue"
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SendEmail",
+        "id": "bTltN1"
+      }
+    }
+  },
+  {
+    "id": "bTnMp",
+    "name": "create stripe account",
+    "type": "APIEvent",
+    "folder": "bTlqg1",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "email",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 3,
+    "actions": {
+      "0": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "next": {
+                  "args": "US",
+                  "type": "Message",
+                  "name": "equals",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "country_iso_code_text",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "country_code_custom_country_code",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTnMk",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "body_params_email": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTnMk",
+                  "param_id": "email",
+                  "param_name": "email"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body_params_country": {
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTjaV.bTmwi1",
+        "id": "bTnMv"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "next": {
+                  "args": "US",
+                  "type": "Message",
+                  "name": "not_equals",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "country_iso_code_text",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "country_code_custom_country_code",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTnMk",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "body_params_email": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTnMk",
+                  "param_id": "email",
+                  "param_name": "email"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body_params_country": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "country_iso_code_text",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "country_code_custom_country_code",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnMk",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTjaV.bTnVZ0",
+        "id": "bTnVf0"
+      },
+      "2": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "stripe_connect_email_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "next": {
+                          "properties": {
+                            "formatting_for_true": {
+                              "entries": {
+                                "0": {
+                                  "next": {
+                                    "type": "Message",
+                                    "name": "_api_c2_email",
+                                    "is_slidable": false
+                                  },
+                                  "properties": {
+                                    "action_id": "bTnVf0"
+                                  },
+                                  "type": "PreviousStep",
+                                  "is_slidable": false
+                                }
+                              },
+                              "type": "TextExpression"
+                            },
+                            "formatting_for_false": {
+                              "entries": {
+                                "0": {
+                                  "next": {
+                                    "type": "Message",
+                                    "name": "_api_c2_email",
+                                    "is_slidable": false
+                                  },
+                                  "properties": {
+                                    "action_id": "bTnMv"
+                                  },
+                                  "type": "PreviousStep",
+                                  "is_slidable": false
+                                }
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "Message",
+                          "name": "format_boolean",
+                          "is_slidable": true
+                        },
+                        "type": "Message",
+                        "name": "is_empty",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "_api_c2_email",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnMv"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "stripe_connect_account_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "next": {
+                          "properties": {
+                            "formatting_for_true": {
+                              "entries": {
+                                "0": {
+                                  "next": {
+                                    "type": "Message",
+                                    "name": "_api_c2_id",
+                                    "is_slidable": false
+                                  },
+                                  "properties": {
+                                    "action_id": "bTnVf0"
+                                  },
+                                  "type": "PreviousStep",
+                                  "is_slidable": false
+                                }
+                              },
+                              "type": "TextExpression"
+                            },
+                            "formatting_for_false": {
+                              "entries": {
+                                "0": {
+                                  "next": {
+                                    "type": "Message",
+                                    "name": "_api_c2_id",
+                                    "is_slidable": false
+                                  },
+                                  "properties": {
+                                    "action_id": "bTnMv"
+                                  },
+                                  "type": "PreviousStep",
+                                  "is_slidable": false
+                                }
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "Message",
+                          "name": "format_boolean",
+                          "is_slidable": true
+                        },
+                        "type": "Message",
+                        "name": "is_empty",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "_api_c2_id",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnMv"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "stripe_connect_onboarded__boolean",
+              "value": false,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "stripe_connect_driver_pending_balance__number",
+              "value": 0,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "verified_email_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "next": {
+                          "properties": {
+                            "formatting_for_true": {
+                              "entries": {
+                                "0": "",
+                                "1": {
+                                  "next": {
+                                    "next": {
+                                      "next": {
+                                        "properties": {
+                                          "formatting_for_true": {
+                                            "entries": {
+                                              "0": {
+                                                "next": {
+                                                  "type": "Message",
+                                                  "name": "_api_c2_email",
+                                                  "is_slidable": false
+                                                },
+                                                "properties": {
+                                                  "action_id": "bTnVf0"
+                                                },
+                                                "type": "PreviousStep",
+                                                "is_slidable": false
+                                              }
+                                            },
+                                            "type": "TextExpression"
+                                          },
+                                          "formatting_for_false": {
+                                            "entries": {
+                                              "0": {
+                                                "next": {
+                                                  "type": "Message",
+                                                  "name": "_api_c2_email",
+                                                  "is_slidable": false
+                                                },
+                                                "properties": {
+                                                  "action_id": "bTnMv"
+                                                },
+                                                "type": "PreviousStep",
+                                                "is_slidable": false
+                                              }
+                                            },
+                                            "type": "TextExpression"
+                                          }
+                                        },
+                                        "type": "Message",
+                                        "name": "format_boolean",
+                                        "is_slidable": true
+                                      },
+                                      "type": "Message",
+                                      "name": "is_empty",
+                                      "is_slidable": false
+                                    },
+                                    "type": "Message",
+                                    "name": "_api_c2_email",
+                                    "is_slidable": false
+                                  },
+                                  "properties": {
+                                    "action_id": "bTnMv"
+                                  },
+                                  "type": "PreviousStep",
+                                  "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                                  "is_slidable": false
+                                },
+                                "2": ""
+                              },
+                              "type": "TextExpression"
+                            },
+                            "formatting_for_false": {
+                              "entries": {
+                                "0": "",
+                                "1": {
+                                  "next": {
+                                    "type": "Message",
+                                    "name": "verified_email_text",
+                                    "is_slidable": false
+                                  },
+                                  "type": "InjectedValue",
+                                  "is_slidable": false
+                                },
+                                "2": ""
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "Message",
+                          "name": "format_boolean",
+                          "is_slidable": true
+                        },
+                        "type": "Message",
+                        "name": "is_empty",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "verified_email_text",
+                      "is_slidable": false
+                    },
+                    "type": "InjectedValue",
+                    "is_slidable": false
+                  },
+                  "1": ""
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTnMk",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTnMx"
+      }
+    }
+  }
+]

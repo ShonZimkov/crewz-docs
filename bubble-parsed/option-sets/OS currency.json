@@ -1,0 +1,18 @@
+{
+  "id": "os_currency",
+  "name": "OS currency",
+  "display": "OS currency",
+  "attributes": {
+    "code": {
+      "display": "code",
+      "value": "text",
+      "creation_source": "editor"
+    },
+    "symbol": {
+      "display": "Symbol",
+      "value": "text",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

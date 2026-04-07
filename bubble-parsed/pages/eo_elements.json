@@ -1,0 +1,2722 @@
+{
+  "bUCiC": {
+    "properties": {
+      "height": 250,
+      "left": 386,
+      "top": 180,
+      "width": 320,
+      "zindex": 23,
+      "vertical_centering": true,
+      "background_style": "none",
+      "opacity": 0,
+      "fit_height": true,
+      "single_width": true,
+      "min_width_css": "1px",
+      "single_height": true,
+      "min_height_css": "1px",
+      "horiz_alignment": "flex-start",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "FloatingGroup",
+    "id": "bUChx",
+    "default_name": "FloatingGroup A",
+    "elements": {
+      "bUCiI": {
+        "properties": {
+          "height": 280,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 2,
+          "data_source": {
+            "next": {
+              "type": "Message",
+              "name": "user_user",
+              "is_slidable": false
+            },
+            "type": "CurrentPageItem",
+            "is_slidable": false
+          },
+          "group_type": "user",
+          "vertical_centering": true,
+          "order": 1,
+          "fit_width": false,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "40px",
+          "single_height": false,
+          "min_height_css": "40px",
+          "horiz_alignment": "flex-start",
+          "container_layout": "column",
+          "collapse_when_hidden": true
+        },
+        "type": "Group",
+        "id": "bUCiD",
+        "default_name": "Group T",
+        "name": "var - organizer",
+        "style": "Group_transparent_"
+      }
+    },
+    "name": "vars",
+    "style": "FloatingGroup_shadow_"
+  },
+  "bTszW1": {
+    "properties": {
+      "height": 280,
+      "left": 252,
+      "top": 217,
+      "width": 280,
+      "zindex": 2,
+      "vertical_centering": true,
+      "background_style": "bgcolor",
+      "bgcolor": "var(--color_bTGzq_default)",
+      "order": 1,
+      "fit_width": false,
+      "fit_height": false,
+      "single_width": false,
+      "max_width_css": "992px",
+      "min_width_css": "280px",
+      "single_height": false,
+      "min_height_css": "280px",
+      "horiz_alignment": "center",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "Group",
+    "id": "bTszR1",
+    "default_name": "Group A",
+    "elements": {
+      "bUChl": {
+        "properties": {
+          "height": 0,
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "zindex": 7,
+          "data_source": {
+            "next": {
+              "type": "Message",
+              "name": "get_group_data",
+              "is_slidable": false
+            },
+            "properties": {
+              "element_id": "bUCiD"
+            },
+            "type": "GetElement",
+            "is_slidable": false
+          },
+          "group_type": "user",
+          "is_visible": false,
+          "background_style": "none",
+          "border_style": "none",
+          "order": 3,
+          "row_gap": 20,
+          "use_gap": true,
+          "fit_width": false,
+          "fit_height": false,
+          "padding_top": 16,
+          "padding_left": 16,
+          "single_width": false,
+          "min_width_css": "40px",
+          "padding_right": 16,
+          "single_height": false,
+          "lock_in_editor": false,
+          "padding_bottom": 16,
+          "horiz_alignment": "center",
+          "overflow_scroll": true,
+          "container_layout": "column",
+          "collapse_when_hidden": true
+        },
+        "states": {
+          "1": {
+            "condition": {
+              "next": {
+                "next": {
+                  "type": "Message",
+                  "name": "is_not_empty",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bUCiD"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "Group",
+        "id": "bUChY",
+        "current_parent": "bTszR1",
+        "default_name": "Group S",
+        "elements": {
+          "bTHXS": {
+            "properties": {
+              "height": 0,
+              "left": 0,
+              "top": 278.359375,
+              "width": 0,
+              "zindex": 10,
+              "data_source": {
+                "type": "ElementParent"
+              },
+              "group_type": "user",
+              "is_visible": false,
+              "vertical_centering": true,
+              "order": 27,
+              "row_gap": 15,
+              "use_gap": true,
+              "fit_width": false,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "40px",
+              "single_height": false,
+              "lock_in_editor": false,
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "collapse_when_hidden": true
+            },
+            "states": {
+              "0": {
+                "condition": {
+                  "next": {
+                    "next": {
+                      "next": {
+                        "args": 0,
+                        "type": "Message",
+                        "name": "greater_than",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "count",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "get_list_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bUChe"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "is_visible": true
+                },
+                "type": "State"
+              }
+            },
+            "type": "Group",
+            "id": "bUChd",
+            "default_name": "Group S",
+            "elements": {
+              "bTHXX": {
+                "properties": {
+                  "height": 350,
+                  "left": 0,
+                  "top": -278.359375,
+                  "width": 280,
+                  "zindex": 8,
+                  "data_source": {
+                    "properties": {
+                      "constraints": {
+                        "0": {
+                          "key": "verified_boolean",
+                          "value": true,
+                          "constraint_type": "equals"
+                        },
+                        "1": {
+                          "key": "cancelled_boolean",
+                          "value": false,
+                          "constraint_type": "equals"
+                        },
+                        "2": {
+                          "key": "owner_user",
+                          "value": {
+                            "type": "ElementParent",
+                            "is_slidable": false
+                          },
+                          "constraint_type": "equals"
+                        },
+                        "3": {
+                          "key": "to_time_api_date",
+                          "value": {
+                            "next": {
+                              "args": -1,
+                              "type": "Message",
+                              "name": "plus_hours",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "name": "Current Date/Time"
+                            },
+                            "type": "PageData",
+                            "is_slidable": false
+                          },
+                          "constraint_type": "gte"
+                        },
+                        "4": {
+                          "key": "event_type_option_os_event_type",
+                          "value": {
+                            "properties": {
+                              "option_set": "option.os_event_type",
+                              "option_value": "private_event"
+                            },
+                            "type": "OneOptionValue",
+                            "is_slidable": false
+                          },
+                          "constraint_type": "not equal"
+                        },
+                        "5": {
+                          "key": "ski_resort__boolean",
+                          "value": true,
+                          "constraint_type": "not equal"
+                        },
+                        "6": {
+                          "key": "university__boolean",
+                          "value": true,
+                          "constraint_type": "not equal"
+                        }
+                      },
+                      "descending": false,
+                      "sort_field": "date_date",
+                      "type_to_find": "custom.event",
+                      "ignore_empty_constraints": true
+                    },
+                    "type": "Search"
+                  },
+                  "group_type": "custom.event",
+                  "separator_color": "rgba(150,150,150,0)",
+                  "separator_style": "solid",
+                  "separator_width": 15,
+                  "order": 3,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "fixed_rows": false,
+                  "single_width": false,
+                  "min_width_css": "140px",
+                  "single_height": false,
+                  "lock_in_editor": false,
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "cell_min_height_css": "32px",
+                  "collapse_when_hidden": true
+                },
+                "type": "RepeatingGroup",
+                "id": "bUChe",
+                "default_name": "RepeatingGroup A",
+                "elements": {
+                  "bToea0": {
+                    "properties": {
+                      "height": 280,
+                      "left": 0,
+                      "top": 0,
+                      "width": 280,
+                      "zindex": 2,
+                      "floating_reference": "top",
+                      "custom_id": "bTUQS3",
+                      "data_source": {
+                        "type": "ElementParent",
+                        "is_slidable": false
+                      },
+                      "order": 1,
+                      "max_width": 100,
+                      "min_width": 0,
+                      "fit_height": true,
+                      "param_bTwwZ": true,
+                      "param_bTodL0": false,
+                      "param_bUEUy0": {
+                        "entries": {
+                          "0": "eo-page"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "single_width": false,
+                      "margin_bottom": 0,
+                      "min_width_css": "120px",
+                      "single_height": false,
+                      "lock_in_editor": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "floating_reference_horizontal": "none",
+                      "floating_reference_horizontal_resp": "left"
+                    },
+                    "type": "CustomElement",
+                    "id": "bUChf",
+                    "default_name": "[Display] Event Card A",
+                    "custom_definition_name": "[Display] Event Card"
+                  }
+                },
+                "name": "RG - My Events",
+                "style": "RepeatingGroup_transparent_"
+              },
+              "bUCjp": {
+                "properties": {
+                  "height": 280,
+                  "left": 0,
+                  "top": 0,
+                  "width": 280,
+                  "zindex": 11,
+                  "floating_reference": "top",
+                  "custom_id": "bUCjD",
+                  "is_visible": false,
+                  "order": 4,
+                  "max_width": 100,
+                  "min_width": 0,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "40px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "horiz_alignment": "flex-start",
+                  "collapse_when_hidden": true,
+                  "floating_reference_horizontal": "none",
+                  "floating_reference_horizontal_resp": "left"
+                },
+                "states": {
+                  "0": {
+                    "condition": {
+                      "next": {
+                        "next": {
+                          "next": {
+                            "args": 0,
+                            "type": "Message",
+                            "name": "equals",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "count",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "get_list_data",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "element_id": "bUChe"
+                      },
+                      "type": "GetElement",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "is_visible": true
+                    },
+                    "type": "State"
+                  }
+                },
+                "type": "CustomElement",
+                "id": "bUCjn",
+                "current_parent": "bUChd",
+                "default_name": "[Display] Empty State A",
+                "custom_definition_name": "[Display] Empty State"
+              },
+              "bTKCR1": {
+                "properties": {
+                  "height": 280,
+                  "left": 201.88671875,
+                  "top": 34.89453125,
+                  "width": 280,
+                  "zindex": 9,
+                  "border_color": "var(--color_bTHBV_default)",
+                  "border_roundness": 5,
+                  "data_source": {
+                    "type": "ElementParent",
+                    "is_slidable": false
+                  },
+                  "group_type": "user",
+                  "bgcolor": "var(--color_bTGzr_default)",
+                  "order": 2,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "padding_top": 5,
+                  "single_width": false,
+                  "min_width_css": "40px",
+                  "single_height": false,
+                  "lock_in_editor": false,
+                  "min_height_css": "40px",
+                  "padding_bottom": 5,
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true,
+                  "container_vert_alignment": "center"
+                },
+                "type": "Group",
+                "id": "bUChj",
+                "default_name": "Group S",
+                "elements": {
+                  "bTKCX1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "",
+                          "1": {
+                            "next": {
+                              "type": "Message",
+                              "name": "first_name_text",
+                              "is_slidable": false
+                            },
+                            "type": "ElementParent",
+                            "is_slidable": false
+                          },
+                          "2": "'s Events"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": true,
+                      "height": 36,
+                      "left": 0,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 4,
+                      "font_size": 16,
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "font_weight": "600",
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "lock_in_editor": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "center",
+                      "collapse_when_hidden": true
+                    },
+                    "states": {
+                      "0": {
+                        "condition": {
+                          "next": {
+                            "args": 390,
+                            "type": "Message",
+                            "name": "greater_or_equal_than",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "element_id": "bTGYf",
+                            "name": "Current Page Width"
+                          },
+                          "type": "PageData",
+                          "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "horiz_alignment": "center"
+                        },
+                        "type": "State"
+                      }
+                    },
+                    "type": "Text",
+                    "id": "bUChk",
+                    "current_parent": "bTKCM1",
+                    "default_name": "Text Q",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_categopry_buttons_"
+              }
+            },
+            "style": "Group_transparent_"
+          },
+          "bUCiZ": {
+            "properties": {
+              "height": 0,
+              "left": 0,
+              "top": 0,
+              "width": 0,
+              "zindex": 12,
+              "floating_reference": "top",
+              "custom_id": "bTwAY",
+              "data_source": {
+                "type": "ElementParent",
+                "is_slidable": false
+              },
+              "order": 25,
+              "max_width": 100,
+              "min_width": 0,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "40px",
+              "single_height": false,
+              "min_height_css": "40px",
+              "horiz_alignment": "flex-start",
+              "floating_reference_horizontal": "none",
+              "floating_reference_horizontal_resp": "left"
+            },
+            "type": "CustomElement",
+            "id": "bUCiU",
+            "default_name": "[Display] Profile Card A"
+          }
+        },
+        "name": "My Events wrapper (Organizer)",
+        "style": "Group_groups_"
+      },
+      "bTtAM1": {
+        "properties": {
+          "height": 0,
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "zindex": 2,
+          "vertical_centering": true,
+          "background_style": "bgcolor",
+          "order": 1,
+          "fit_width": false,
+          "fit_height": true,
+          "padding_top": 6,
+          "padding_left": 9,
+          "single_width": false,
+          "min_width_css": "40px",
+          "padding_right": 9,
+          "single_height": false,
+          "min_height_css": "40px",
+          "padding_bottom": 6,
+          "vert_alignment": "center",
+          "horiz_alignment": "flex-start",
+          "container_layout": "row",
+          "four_border_style": true,
+          "border_color_bottom": "rgba(0,0,0,0.15)",
+          "border_style_bottom": "solid",
+          "collapse_when_hidden": true,
+          "container_horiz_alignment": "space-between"
+        },
+        "type": "Group",
+        "id": "bTszX1",
+        "current_parent": "bTszR1",
+        "default_name": "Group B",
+        "elements": {
+          "bTlyG0": {
+            "properties": {
+              "height": 40,
+              "left": -9,
+              "top": -6,
+              "width": 67.5078,
+              "zindex": 18,
+              "vertical_centering": true,
+              "order": 2,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "67px",
+              "single_height": false,
+              "min_height_css": "50px",
+              "vert_alignment": "center",
+              "horiz_alignment": "flex-start",
+              "container_layout": "relative",
+              "collapse_when_hidden": true
+            },
+            "states": {
+              "0": {
+                "condition": {
+                  "next": {
+                    "type": "Message",
+                    "name": "is_visible",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTtAG1"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "min_width_css": "157px"
+                },
+                "type": "State"
+              }
+            },
+            "type": "Group",
+            "id": "bTszc1",
+            "default_name": "Group B",
+            "elements": {
+              "bTtBB1": {
+                "properties": {
+                  "height": 240,
+                  "left": 0,
+                  "top": 0,
+                  "width": 245,
+                  "zindex": 1,
+                  "is_visible": true,
+                  "src": {
+                    "entries": {
+                      "0": "//ee34cf7f879e87a84818f59fe119123d.cdn.bubble.io/f1742242043127x191770426351177700/Frame%202.svg"
+                    },
+                    "type": "TextExpression"
+                  },
+                  "order": 1,
+                  "fit_height": true,
+                  "single_width": true,
+                  "min_width_css": "52px",
+                  "single_height": false,
+                  "min_height_css": "60px",
+                  "horiz_alignment": "flex-start",
+                  "use_aspect_ratio": true,
+                  "aspect_ratio_width": 195,
+                  "aspect_ratio_height": 191,
+                  "collapse_when_hidden": true
+                },
+                "type": "Image",
+                "id": "bTszn1",
+                "current_parent": "bTlJC0",
+                "default_name": "Image A",
+                "name": "Image Logo",
+                "style": "Image_standard_image_"
+              }
+            },
+            "name": "Left Part",
+            "style": "Group_transparent_"
+          },
+          "bTlyH0": {
+            "properties": {
+              "height": 0,
+              "left": -9,
+              "top": -6,
+              "width": 0,
+              "zindex": 14,
+              "vertical_centering": true,
+              "order": 3,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "40px",
+              "single_height": false,
+              "min_height_css": "40px",
+              "vert_alignment": "center",
+              "horiz_alignment": "flex-start",
+              "container_layout": "row",
+              "collapse_when_hidden": true,
+              "container_horiz_alignment": "center"
+            },
+            "type": "Group",
+            "id": "bTszo1",
+            "default_name": "Group B",
+            "elements": {
+              "bTHkI": {
+                "properties": {
+                  "text": {
+                    "entries": {
+                      "0": "Event Organizers"
+                    },
+                    "type": "TextExpression"
+                  },
+                  "bold": true,
+                  "height": 36,
+                  "left": -15,
+                  "top": -20,
+                  "width": 100,
+                  "zindex": 13,
+                  "font_alignment": "center",
+                  "font_size": 17,
+                  "order": 2,
+                  "fit_width": true,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "0px",
+                  "vert_alignment": "center",
+                  "horiz_alignment": "flex-start",
+                  "editor_preview_text": "Invites",
+                  "collapse_when_hidden": true
+                },
+                "type": "Text",
+                "id": "bTszp1",
+                "default_name": "Text A",
+                "style": "Text_body_16_"
+              }
+            },
+            "name": "Middle Part",
+            "style": "Group_transparent_"
+          },
+          "bTlyL0": {
+            "properties": {
+              "height": 30,
+              "left": -9,
+              "top": -6,
+              "width": 30,
+              "zindex": 17,
+              "vertical_centering": true,
+              "order": 4,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "67px",
+              "single_height": false,
+              "min_height_css": "40px",
+              "vert_alignment": "center",
+              "horiz_alignment": "flex-start",
+              "container_layout": "relative",
+              "collapse_when_hidden": true
+            },
+            "type": "Group",
+            "id": "bTszt1",
+            "default_name": "Group B",
+            "elements": {
+              "bTsJL0": {
+                "properties": {
+                  "height": 0,
+                  "left": 0,
+                  "top": 0,
+                  "width": 0,
+                  "zindex": 14,
+                  "is_visible": false,
+                  "vertical_centering": true,
+                  "order": 2,
+                  "use_gap": true,
+                  "fit_width": true,
+                  "column_gap": 20,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "40px",
+                  "single_height": false,
+                  "lock_in_editor": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "center",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "row",
+                  "nonant_alignment": "bb",
+                  "collapse_when_hidden": true,
+                  "container_horiz_alignment": "center"
+                },
+                "states": {
+                  "0": {
+                    "condition": {
+                      "next": {
+                        "type": "Message",
+                        "name": "not_logged_in",
+                        "is_slidable": false
+                      },
+                      "type": "CurrentUser",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "is_visible": true
+                    },
+                    "type": "State"
+                  }
+                },
+                "type": "Group",
+                "id": "bTtAB1",
+                "current_parent": "bTizO",
+                "default_name": "Group B",
+                "elements": {
+                  "bTsJW0": {
+                    "properties": {
+                      "height": 30,
+                      "left": -30,
+                      "top": -30,
+                      "width": 30,
+                      "zindex": 2,
+                      "icon": "ionic outline menu",
+                      "icon_color": "var(--color_text_default)",
+                      "is_visible": false,
+                      "vertical_centering": true,
+                      "order": 1,
+                      "fit_height": false,
+                      "padding_top": 0,
+                      "padding_left": 0,
+                      "single_width": true,
+                      "min_width_css": "30px",
+                      "padding_right": 0,
+                      "single_height": true,
+                      "min_height_css": "30px",
+                      "padding_bottom": 0,
+                      "vert_alignment": "center",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "states": {
+                      "0": {
+                        "condition": {
+                          "next": {
+                            "args": {
+                              "properties": {
+                                "breakpoint_id": "built-in-tablet"
+                              },
+                              "type": "Breakpoint",
+                              "is_slidable": false
+                            },
+                            "type": "Message",
+                            "name": "less_or_equal_than",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "element_id": "bTOXB",
+                            "name": "Current Page Width"
+                          },
+                          "type": "PageData",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "is_visible": true
+                        },
+                        "type": "State"
+                      }
+                    },
+                    "type": "Icon",
+                    "id": "bTtAF1",
+                    "default_name": "Icon A",
+                    "style": "Icon_standard_icon_"
+                  },
+                  "bTsQB0": {
+                    "properties": {
+                      "height": 0,
+                      "left": 0,
+                      "top": 0,
+                      "width": 0,
+                      "zindex": 14,
+                      "is_visible": false,
+                      "vertical_centering": true,
+                      "order": 2,
+                      "use_gap": true,
+                      "fit_width": true,
+                      "column_gap": 20,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "40px",
+                      "single_height": false,
+                      "lock_in_editor": false,
+                      "min_height_css": "40px",
+                      "vert_alignment": "center",
+                      "horiz_alignment": "flex-start",
+                      "container_layout": "row",
+                      "collapse_when_hidden": true
+                    },
+                    "states": {
+                      "0": {
+                        "condition": {
+                          "next": {
+                            "args": {
+                              "properties": {
+                                "breakpoint_id": "built-in-tablet"
+                              },
+                              "type": "Breakpoint",
+                              "is_slidable": false
+                            },
+                            "type": "Message",
+                            "name": "greater_than",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "element_id": "bTOXB",
+                            "name": "Current Page Width"
+                          },
+                          "type": "PageData",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "is_visible": true
+                        },
+                        "type": "State"
+                      }
+                    },
+                    "type": "Group",
+                    "id": "bTtAG1",
+                    "current_parent": "bTsJE0",
+                    "default_name": "Group B",
+                    "elements": {
+                      "bTVZC3": {
+                        "properties": {
+                          "text": {
+                            "entries": {
+                              "0": "Login"
+                            },
+                            "type": "TextExpression"
+                          },
+                          "height": 36,
+                          "left": -189,
+                          "top": -10,
+                          "width": 100,
+                          "zindex": 13,
+                          "font_size": 12,
+                          "order": 1,
+                          "fit_width": true,
+                          "fit_height": true,
+                          "font_weight": "700",
+                          "single_width": false,
+                          "min_width_css": "0px",
+                          "single_height": false,
+                          "lock_in_editor": false,
+                          "min_height_css": "0px",
+                          "vert_alignment": "center",
+                          "horiz_alignment": "flex-start",
+                          "collapse_when_hidden": true
+                        },
+                        "type": "Text",
+                        "id": "bTtAH1",
+                        "default_name": "Text A",
+                        "name": "Button Login (welcome)",
+                        "style": "Text_body_16_"
+                      },
+                      "bTVZD3": {
+                        "properties": {
+                          "text": {
+                            "entries": {
+                              "0": "Sign Up"
+                            },
+                            "type": "TextExpression"
+                          },
+                          "height": 36,
+                          "left": -189,
+                          "top": -10,
+                          "width": 100,
+                          "zindex": 13,
+                          "border_roundness": 5,
+                          "font_color": "rgba(255,255,255,1)",
+                          "font_size": 12,
+                          "background_style": "bgcolor",
+                          "bgcolor": "var(--color_bTHAB_default)",
+                          "order": 2,
+                          "fit_width": true,
+                          "unique_id": {
+                            "entries": {
+                              "0": "signup-btn"
+                            },
+                            "type": "TextExpression"
+                          },
+                          "fit_height": true,
+                          "font_weight": "700",
+                          "padding_top": 10,
+                          "padding_left": 30,
+                          "single_width": false,
+                          "min_width_css": "0px",
+                          "padding_right": 30,
+                          "single_height": false,
+                          "lock_in_editor": false,
+                          "min_height_css": "0px",
+                          "padding_bottom": 10,
+                          "vert_alignment": "center",
+                          "horiz_alignment": "flex-start",
+                          "collapse_when_hidden": true
+                        },
+                        "type": "Text",
+                        "id": "bTtAL1",
+                        "current_parent": "bTHTj",
+                        "default_name": "Text A",
+                        "name": "Button Sign up (welcome)",
+                        "style": "Text_body_16_"
+                      }
+                    },
+                    "name": "Header Buttons",
+                    "style": "Group_transparent_"
+                  }
+                },
+                "name": "Sign up Login Menu",
+                "style": "Group_transparent_"
+              }
+            },
+            "name": "Right Part",
+            "style": "Group_transparent_"
+          }
+        },
+        "name": "Header",
+        "style": "Group_transparent_"
+      },
+      "bTtBU1": {
+        "properties": {
+          "height": 280,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 3,
+          "border_roundness": 10,
+          "is_visible": false,
+          "vertical_centering": true,
+          "order": 2,
+          "row_gap": 10,
+          "use_gap": true,
+          "fit_width": false,
+          "fit_height": false,
+          "padding_top": 10,
+          "padding_left": 10,
+          "single_width": false,
+          "min_width_css": "40px",
+          "padding_right": 10,
+          "single_height": false,
+          "min_height_css": "40px",
+          "padding_bottom": 10,
+          "horiz_alignment": "flex-start",
+          "overflow_scroll": true,
+          "container_layout": "column",
+          "collapse_when_hidden": true
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "next": {
+                  "type": "Message",
+                  "name": "is_empty",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bUCiD"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            },
+            "properties": {
+              "is_visible": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "Group",
+        "id": "bTtBP1",
+        "default_name": "Group C",
+        "elements": {
+          "bTtBa1": {
+            "properties": {
+              "height": 280,
+              "left": 115,
+              "top": 176.0703125,
+              "width": 280,
+              "zindex": 2,
+              "vertical_centering": true,
+              "order": 1,
+              "fit_width": false,
+              "fit_height": true,
+              "padding_top": 10,
+              "padding_left": 10,
+              "single_width": false,
+              "margin_bottom": 0,
+              "min_width_css": "40px",
+              "padding_right": 10,
+              "single_height": false,
+              "min_height_css": "40px",
+              "padding_bottom": 10,
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "collapse_when_hidden": true
+            },
+            "type": "Group",
+            "id": "bTtBV1",
+            "default_name": "Group D",
+            "elements": {
+              "bTtBg1": {
+                "properties": {
+                  "text": {
+                    "entries": {
+                      "0": "Partner Instructions: How to Add Crewz Carpool Links to Your Event"
+                    },
+                    "type": "TextExpression"
+                  },
+                  "bold": true,
+                  "height": 36,
+                  "left": 70,
+                  "top": 30.0703125,
+                  "width": 100,
+                  "zindex": 2,
+                  "font_color": "var(--color_primary_contrast_default)",
+                  "order": 1,
+                  "fit_width": true,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "0px",
+                  "horiz_alignment": "flex-start",
+                  "collapse_when_hidden": true
+                },
+                "type": "Text",
+                "id": "bTtBb1",
+                "default_name": "Text B",
+                "style": "Text_body_16_"
+              },
+              "bTtBm1": {
+                "properties": {
+                  "text": {
+                    "entries": {
+                      "0": "It’s easy and free to add a carpool option to your event using Crewz - just share a simple link that anyone can create in seconds. Here’s the suggested process to help your attendees connect and share rides."
+                    },
+                    "type": "TextExpression"
+                  },
+                  "height": 36,
+                  "left": 80,
+                  "top": 23.0703125,
+                  "width": 100,
+                  "zindex": 3,
+                  "font_color": "var(--color_primary_contrast_default)",
+                  "order": 2,
+                  "fit_width": true,
+                  "fit_height": true,
+                  "font_weight": "500",
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "0px",
+                  "horiz_alignment": "flex-start",
+                  "collapse_when_hidden": true
+                },
+                "type": "Text",
+                "id": "bTtBh1",
+                "default_name": "Text C",
+                "style": "Text_body_16_"
+              }
+            },
+            "name": "Tittle",
+            "style": "Group_transparent_"
+          },
+          "bTtBs1": {
+            "properties": {
+              "height": 280,
+              "left": 238,
+              "top": 242.0703125,
+              "width": 280,
+              "zindex": 3,
+              "border_roundness": 10,
+              "vertical_centering": true,
+              "background_style": "bgcolor",
+              "order": 2,
+              "row_gap": 10,
+              "use_gap": true,
+              "fit_width": false,
+              "column_gap": 10,
+              "fit_height": true,
+              "padding_top": 20,
+              "padding_left": 20,
+              "single_width": false,
+              "min_width_css": "40px",
+              "padding_right": 20,
+              "single_height": false,
+              "min_height_css": "40px",
+              "padding_bottom": 20,
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "collapse_when_hidden": true
+            },
+            "type": "Group",
+            "id": "bTtBn1",
+            "default_name": "Group E",
+            "elements": {
+              "bTtGY1": {
+                "properties": {
+                  "height": 0,
+                  "left": 10,
+                  "top": 10,
+                  "width": 0,
+                  "zindex": 6,
+                  "vertical_centering": true,
+                  "order": 1,
+                  "row_gap": 10,
+                  "use_gap": true,
+                  "fit_width": false,
+                  "column_gap": 10,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "40px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "flex-start",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtGT1",
+                "default_name": "Group Q",
+                "elements": {
+                  "bTtGZ1": {
+                    "properties": {
+                      "height": 0,
+                      "left": -10,
+                      "top": -10,
+                      "width": 0,
+                      "zindex": 4,
+                      "vertical_centering": true,
+                      "order": 1,
+                      "row_gap": 5,
+                      "use_gap": true,
+                      "fit_width": false,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "300px",
+                      "single_height": false,
+                      "min_height_css": "40px",
+                      "vert_alignment": "flex-start",
+                      "horiz_alignment": "flex-start",
+                      "container_layout": "column",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Group",
+                    "id": "bTtCL1",
+                    "default_name": "Group F",
+                    "elements": {
+                      "bTtCR1": {
+                        "properties": {
+                          "text": {
+                            "entries": {
+                              "0": "1. Create Your Crewz Link"
+                            },
+                            "type": "TextExpression"
+                          },
+                          "bold": true,
+                          "height": 36,
+                          "left": -185.890625,
+                          "top": 0,
+                          "width": 100,
+                          "zindex": 2,
+                          "font_color": "var(--color_text_default)",
+                          "order": 1,
+                          "fit_width": true,
+                          "fit_height": true,
+                          "single_width": false,
+                          "min_width_css": "0px",
+                          "single_height": false,
+                          "min_height_css": "0px",
+                          "horiz_alignment": "flex-start",
+                          "collapse_when_hidden": true
+                        },
+                        "type": "Text",
+                        "id": "bTtBt1",
+                        "current_parent": "bTtBn1",
+                        "default_name": "Text D",
+                        "style": "Text_body_16_"
+                      },
+                      "bTtCV1": {
+                        "properties": {
+                          "text": {
+                            "entries": {
+                              "0": "You (or anyone) can create a Crewz carpool link for your event in seconds at crewz.co."
+                            },
+                            "type": "TextExpression"
+                          },
+                          "height": 36,
+                          "left": -185.890625,
+                          "top": 0,
+                          "width": 100,
+                          "zindex": 3,
+                          "font_color": "var(--color_text_default)",
+                          "order": 2,
+                          "fit_width": true,
+                          "fit_height": true,
+                          "font_weight": "500",
+                          "single_width": false,
+                          "min_width_css": "0px",
+                          "single_height": false,
+                          "min_height_css": "0px",
+                          "horiz_alignment": "flex-start",
+                          "collapse_when_hidden": true
+                        },
+                        "type": "Text",
+                        "id": "bTtBz1",
+                        "current_parent": "bTtBn1",
+                        "default_name": "Text E",
+                        "style": "Text_body_16_"
+                      }
+                    },
+                    "style": "Group_transparent_"
+                  },
+                  "bTtGd1": {
+                    "properties": {
+                      "height": 0,
+                      "left": -10,
+                      "top": -10,
+                      "width": 0,
+                      "zindex": 5,
+                      "vertical_centering": true,
+                      "order": 2,
+                      "row_gap": 5,
+                      "use_gap": true,
+                      "fit_width": false,
+                      "fit_height": true,
+                      "single_width": false,
+                      "single_height": false,
+                      "min_height_css": "40px",
+                      "vert_alignment": "flex-start",
+                      "horiz_alignment": "flex-start",
+                      "container_layout": "column",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Group",
+                    "id": "bTtDk1",
+                    "default_name": "Group J",
+                    "elements": {
+                      "bTtDq1": {
+                        "properties": {
+                          "text": {
+                            "entries": {
+                              "0": "For Example:"
+                            },
+                            "type": "TextExpression"
+                          },
+                          "bold": true,
+                          "height": 36,
+                          "left": -466,
+                          "top": 0,
+                          "width": 100,
+                          "zindex": 3,
+                          "font_color": "var(--color_text_default)",
+                          "order": 2,
+                          "fit_width": true,
+                          "fit_height": true,
+                          "single_width": false,
+                          "single_height": false,
+                          "min_height_css": "0px",
+                          "vert_alignment": "flex-start",
+                          "horiz_alignment": "flex-start",
+                          "collapse_when_hidden": true
+                        },
+                        "type": "Text",
+                        "id": "bTtCF1",
+                        "current_parent": "bTtBn1",
+                        "default_name": "Text F",
+                        "style": "Text_body_16_"
+                      },
+                      "bTtDw1": {
+                        "properties": {
+                          "text": {
+                            "entries": {
+                              "0": "go.crewz.co/46Qzvon"
+                            },
+                            "type": "TextExpression"
+                          },
+                          "height": 36,
+                          "left": 0,
+                          "top": 0,
+                          "width": 100,
+                          "zindex": 3,
+                          "font_color": "var(--color_text_default)",
+                          "order": 3,
+                          "fit_width": true,
+                          "fit_height": true,
+                          "font_weight": "500",
+                          "single_width": false,
+                          "min_width_css": "0px",
+                          "single_height": false,
+                          "min_height_css": "0px",
+                          "horiz_alignment": "flex-start",
+                          "collapse_when_hidden": true
+                        },
+                        "type": "Text",
+                        "id": "bTtDr1",
+                        "current_parent": "bTtDk1",
+                        "default_name": "Text J",
+                        "style": "Text_body_16_"
+                      }
+                    },
+                    "style": "Group_transparent_"
+                  }
+                },
+                "style": "Group_transparent_"
+              },
+              "bTtGe1": {
+                "properties": {
+                  "height": 0,
+                  "left": 0,
+                  "top": 54.796875,
+                  "width": 0,
+                  "zindex": 5,
+                  "vertical_centering": true,
+                  "order": 2,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "single_height": false,
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "row",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtGB1",
+                "default_name": "Group P",
+                "elements": {
+                  "bTtGH1": {
+                    "properties": {
+                      "height": 240,
+                      "left": 0,
+                      "top": 0,
+                      "width": 318,
+                      "zindex": 4,
+                      "src": {
+                        "entries": {
+                          "0": "//ee34cf7f879e87a84818f59fe119123d.cdn.bubble.io/f1758270680043x861746276038009000/Tip%201%20%231.png"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "order": 1,
+                      "fit_height": false,
+                      "single_width": false,
+                      "single_height": false,
+                      "vert_alignment": "stretch",
+                      "horiz_alignment": "flex-start",
+                      "use_aspect_ratio": true,
+                      "aspect_ratio_width": 2,
+                      "aspect_ratio_height": 1,
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Image",
+                    "id": "bTtFv1",
+                    "default_name": "Image B",
+                    "style": "Image_standard_image_"
+                  },
+                  "bTtGN1": {
+                    "properties": {
+                      "height": 240,
+                      "left": 10,
+                      "top": 10,
+                      "width": 479,
+                      "zindex": 4,
+                      "src": {
+                        "entries": {
+                          "0": "//ee34cf7f879e87a84818f59fe119123d.cdn.bubble.io/f1758270684700x335769976350716500/Tip%201%20%232.png"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "order": 2,
+                      "fit_height": false,
+                      "single_width": false,
+                      "single_height": false,
+                      "vert_alignment": "stretch",
+                      "horiz_alignment": "flex-start",
+                      "use_aspect_ratio": true,
+                      "aspect_ratio_width": 2,
+                      "aspect_ratio_height": 1,
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Image",
+                    "id": "bTtGL1",
+                    "current_parent": "bTtGB1",
+                    "default_name": "Image C",
+                    "style": "Image_standard_image_"
+                  }
+                },
+                "style": "Group_transparent_"
+              }
+            },
+            "name": "Tip 1",
+            "style": "Group_transparent_"
+          },
+          "bTtCi1": {
+            "properties": {
+              "height": 280,
+              "left": 248,
+              "top": 252.0703125,
+              "width": 280,
+              "zindex": 3,
+              "border_roundness": 10,
+              "vertical_centering": true,
+              "background_style": "bgcolor",
+              "order": 5,
+              "row_gap": 10,
+              "use_gap": true,
+              "fit_width": false,
+              "column_gap": 10,
+              "fit_height": true,
+              "padding_top": 20,
+              "padding_left": 20,
+              "single_width": false,
+              "min_width_css": "40px",
+              "padding_right": 20,
+              "single_height": false,
+              "min_height_css": "40px",
+              "padding_bottom": 20,
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "collapse_when_hidden": true
+            },
+            "type": "Group",
+            "id": "bTtCW1",
+            "current_parent": "bTtBP1",
+            "default_name": "Group G",
+            "elements": {
+              "bTtCQ1": {
+                "properties": {
+                  "height": 0,
+                  "left": 0,
+                  "top": 0,
+                  "width": 0,
+                  "zindex": 4,
+                  "vertical_centering": true,
+                  "order": 1,
+                  "row_gap": 5,
+                  "use_gap": true,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "300px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "flex-start",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtCc1",
+                "default_name": "Group G",
+                "elements": {
+                  "bTtCR1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "2. Add the Link to the Event Title"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": true,
+                      "height": 36,
+                      "left": -185.890625,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 2,
+                      "font_color": "var(--color_text_default)",
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtCd1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text G",
+                    "style": "Text_body_16_"
+                  },
+                  "bTtCV1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Add the Crewz link at the end of your event title. This helps get it in front of attendees in every message platform (Luma, Eventbrite, etc)."
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 36,
+                      "left": -185.890625,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 2,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "font_weight": "500",
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtCh1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text G",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              },
+              "bTtEC1": {
+                "properties": {
+                  "height": 0,
+                  "left": 672,
+                  "top": 0,
+                  "width": 0,
+                  "zindex": 5,
+                  "vertical_centering": true,
+                  "order": 2,
+                  "row_gap": 5,
+                  "use_gap": true,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "flex-start",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtDx1",
+                "default_name": "Group K",
+                "elements": {
+                  "bTtED1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "For Example:"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": true,
+                      "height": 36,
+                      "left": -466,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "vert_alignment": "flex-start",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtCb1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text G",
+                    "style": "Text_body_16_"
+                  },
+                  "bTtEa1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "22nd Peninsula Climate, AI Happy Hour (Join rideshare: [u][b]YOUR CREWZ LINK[/b][/u])"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 36,
+                      "left": 0,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 2,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "font_weight": "500",
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtEV1",
+                    "current_parent": "bTtDx1",
+                    "default_name": "Text K",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              }
+            },
+            "name": "Tip 2",
+            "style": "Group_transparent_"
+          },
+          "bTtDF1": {
+            "properties": {
+              "height": 280,
+              "left": 258,
+              "top": 262.0703125,
+              "width": 280,
+              "zindex": 3,
+              "border_roundness": 10,
+              "vertical_centering": true,
+              "background_style": "bgcolor",
+              "order": 6,
+              "row_gap": 10,
+              "use_gap": true,
+              "fit_width": false,
+              "column_gap": 10,
+              "fit_height": true,
+              "padding_top": 20,
+              "padding_left": 20,
+              "single_width": false,
+              "min_width_css": "40px",
+              "padding_right": 20,
+              "single_height": false,
+              "min_height_css": "40px",
+              "padding_bottom": 20,
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "collapse_when_hidden": true
+            },
+            "type": "Group",
+            "id": "bTtCt1",
+            "current_parent": "bTtBP1",
+            "default_name": "Group H",
+            "elements": {
+              "bTtCQ1": {
+                "properties": {
+                  "height": 0,
+                  "left": 0,
+                  "top": 0,
+                  "width": 0,
+                  "zindex": 4,
+                  "vertical_centering": true,
+                  "order": 1,
+                  "row_gap": 5,
+                  "use_gap": true,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "300px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "flex-start",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtCz1",
+                "default_name": "Group H",
+                "elements": {
+                  "bTtCR1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "3. Include It on the Event Page"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": true,
+                      "height": 36,
+                      "left": -185.890625,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 2,
+                      "font_color": "var(--color_text_default)",
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtDA1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text H",
+                    "style": "Text_body_16_"
+                  },
+                  "bTtCV1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Add a short callout directly to your Luma, Eventbrite, or other event platform description with a clickable link."
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 36,
+                      "left": -185.890625,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 2,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "font_weight": "500",
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtDB1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text H",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              },
+              "bTtEJ1": {
+                "properties": {
+                  "height": 0,
+                  "left": 672,
+                  "top": 0,
+                  "width": 0,
+                  "zindex": 5,
+                  "vertical_centering": true,
+                  "order": 2,
+                  "row_gap": 5,
+                  "use_gap": true,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "flex-start",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtEH1",
+                "default_name": "Group L",
+                "elements": {
+                  "bTtEN1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Suggested Copy:"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": true,
+                      "height": 36,
+                      "left": -466,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "vert_alignment": "flex-start",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtCv1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text H",
+                    "style": "Text_body_16_"
+                  },
+                  "bTtEg1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Save time & money and meet attendees near you — [b][u]join carpool/rideshare here![/u][/b]"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": false,
+                      "height": 36,
+                      "left": 0,
+                      "top": 0,
+                      "underline": false,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 2,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "font_weight": "500",
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtEb1",
+                    "current_parent": "bTtEH1",
+                    "default_name": "Text L",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              }
+            },
+            "name": "Tip 3",
+            "style": "Group_transparent_"
+          },
+          "bTtDZ1": {
+            "properties": {
+              "height": 280,
+              "left": 268,
+              "top": 272.0703125,
+              "width": 280,
+              "zindex": 3,
+              "border_roundness": 10,
+              "vertical_centering": true,
+              "background_style": "bgcolor",
+              "order": 7,
+              "row_gap": 10,
+              "use_gap": true,
+              "fit_width": false,
+              "column_gap": 10,
+              "fit_height": true,
+              "padding_top": 20,
+              "padding_left": 20,
+              "single_width": false,
+              "min_width_css": "40px",
+              "padding_right": 20,
+              "single_height": false,
+              "min_height_css": "40px",
+              "padding_bottom": 20,
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "collapse_when_hidden": true
+            },
+            "type": "Group",
+            "id": "bTtDN1",
+            "current_parent": "bTtBP1",
+            "default_name": "Group I",
+            "elements": {
+              "bTtCQ1": {
+                "properties": {
+                  "height": 0,
+                  "left": 0,
+                  "top": 0,
+                  "width": 0,
+                  "zindex": 4,
+                  "vertical_centering": true,
+                  "order": 1,
+                  "row_gap": 5,
+                  "use_gap": true,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "300px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "flex-start",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtDT1",
+                "default_name": "Group I",
+                "elements": {
+                  "bTtCR1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "4. Add a Registration Question"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": true,
+                      "height": 36,
+                      "left": -185.890625,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 2,
+                      "font_color": "var(--color_text_default)",
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtDX1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text I",
+                    "style": "Text_body_16_"
+                  },
+                  "bTtCV1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Include a required question in your RSVP/registration form to make sure attendees see and consider the carpool option."
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 36,
+                      "left": -185.890625,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 2,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "font_weight": "500",
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtDY1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text I",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              },
+              "bTtET1": {
+                "properties": {
+                  "height": 0,
+                  "left": 672,
+                  "top": 0,
+                  "width": 0,
+                  "zindex": 5,
+                  "vertical_centering": true,
+                  "order": 2,
+                  "row_gap": 5,
+                  "use_gap": true,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "flex-start",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtEO1",
+                "default_name": "Group M",
+                "elements": {
+                  "bTtEU1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Suggested Question:"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": true,
+                      "height": 36,
+                      "left": -466,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "vert_alignment": "flex-start",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtDS1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text I",
+                    "style": "Text_body_16_"
+                  },
+                  "bTtEm1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Open to carpooling or sharing an Uber/Lyft?\nSign up here: [b]YOUR CREWZ LINK[/b]\n\n[b]Suggested Options:[/b]\n• Yes / Maybe\n• No"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 36,
+                      "left": 0,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 2,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "font_weight": "500",
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtEh1",
+                    "current_parent": "bTtEO1",
+                    "default_name": "Text M",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              }
+            },
+            "name": "Tip 4",
+            "style": "Group_transparent_"
+          },
+          "bTtFE1": {
+            "properties": {
+              "height": 280,
+              "left": 278,
+              "top": 282.0703125,
+              "width": 280,
+              "zindex": 3,
+              "border_roundness": 10,
+              "vertical_centering": true,
+              "background_style": "bgcolor",
+              "order": 8,
+              "row_gap": 10,
+              "use_gap": true,
+              "fit_width": false,
+              "column_gap": 10,
+              "fit_height": true,
+              "padding_top": 20,
+              "padding_left": 20,
+              "single_width": false,
+              "min_width_css": "40px",
+              "padding_right": 20,
+              "single_height": false,
+              "min_height_css": "40px",
+              "padding_bottom": 20,
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "collapse_when_hidden": true
+            },
+            "type": "Group",
+            "id": "bTtEn1",
+            "current_parent": "bTtBP1",
+            "default_name": "Group N",
+            "elements": {
+              "bTtCQ1": {
+                "properties": {
+                  "height": 0,
+                  "left": 0,
+                  "top": 0,
+                  "width": 0,
+                  "zindex": 4,
+                  "vertical_centering": true,
+                  "order": 1,
+                  "row_gap": 5,
+                  "use_gap": true,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "300px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "flex-start",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtEs1",
+                "default_name": "Group N",
+                "elements": {
+                  "bTtCR1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "5. Send a Reminder Message (Email or SMS)"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": true,
+                      "height": 36,
+                      "left": -185.890625,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 2,
+                      "font_color": "var(--color_text_default)",
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtEt1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text N",
+                    "style": "Text_body_16_"
+                  },
+                  "bTtCV1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "To maximize engagement, include the link in your event reminders. For Luma users, try placing the link at the very top of the message or even in the subject line — Luma SMS previews only show the first 34 characters."
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 36,
+                      "left": -185.890625,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 2,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "font_weight": "500",
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtEx1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text N",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              },
+              "bTtET1": {
+                "properties": {
+                  "height": 0,
+                  "left": 672,
+                  "top": 0,
+                  "width": 0,
+                  "zindex": 5,
+                  "vertical_centering": true,
+                  "order": 2,
+                  "row_gap": 5,
+                  "use_gap": true,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "flex-start",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtEy1",
+                "default_name": "Group N",
+                "elements": {
+                  "bTtEU1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Suggested Message:"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": true,
+                      "height": 36,
+                      "left": -466,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "vert_alignment": "flex-start",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtEz1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text N",
+                    "style": "Text_body_16_"
+                  },
+                  "bTtEm1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Join carpool: [b]YOUR CREWZ LINK[/b]"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 36,
+                      "left": 0,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_text_default)",
+                      "order": 2,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "font_weight": "500",
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtFD1",
+                    "current_parent": "bTtEO1",
+                    "default_name": "Text N",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              }
+            },
+            "name": "Tip 5",
+            "style": "Group_transparent_"
+          },
+          "bTtFi1": {
+            "properties": {
+              "height": 280,
+              "left": 288,
+              "top": 292.0703125,
+              "width": 280,
+              "zindex": 3,
+              "vertical_centering": true,
+              "order": 9,
+              "row_gap": 5,
+              "use_gap": true,
+              "fit_width": false,
+              "column_gap": 10,
+              "fit_height": true,
+              "padding_top": 10,
+              "padding_left": 10,
+              "single_width": false,
+              "min_width_css": "40px",
+              "padding_right": 10,
+              "single_height": false,
+              "min_height_css": "40px",
+              "padding_bottom": 10,
+              "horiz_alignment": "flex-start",
+              "container_layout": "row",
+              "collapse_when_hidden": true
+            },
+            "type": "Group",
+            "id": "bTtFR1",
+            "current_parent": "bTtBP1",
+            "default_name": "Group O",
+            "elements": {
+              "bTtCQ1": {
+                "properties": {
+                  "height": 0,
+                  "left": 0,
+                  "top": 0,
+                  "width": 0,
+                  "zindex": 4,
+                  "vertical_centering": true,
+                  "order": 1,
+                  "row_gap": 5,
+                  "use_gap": true,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "300px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "vert_alignment": "flex-start",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTtFW1",
+                "default_name": "Group O",
+                "elements": {
+                  "bTtCR1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "That’s it!"
+                        },
+                        "type": "TextExpression"
+                      },
+                      "bold": true,
+                      "height": 36,
+                      "left": -185.890625,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 2,
+                      "font_color": "var(--color_primary_contrast_default)",
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtFX1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text O",
+                    "style": "Text_body_16_"
+                  },
+                  "bTtCV1": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": "Thanks for helping make your events more sustainable, affordable, and social.\nFor any questions, just email us at support@crewz.co — we’re happy to help."
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 36,
+                      "left": -185.890625,
+                      "top": 0,
+                      "width": 100,
+                      "zindex": 3,
+                      "font_color": "var(--color_primary_contrast_default)",
+                      "order": 2,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "font_weight": "500",
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTtFb1",
+                    "current_parent": "bTtBn1",
+                    "default_name": "Text O",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              }
+            },
+            "name": "Summary",
+            "style": "Group_transparent_"
+          }
+        },
+        "name": "Main Content",
+        "style": "Group_transparent_"
+      }
+    },
+    "name": "Container Main",
+    "style": "Group_transparent_"
+  },
+  "bTtGr1": {
+    "properties": {
+      "height": 280,
+      "left": -280,
+      "top": -280,
+      "width": 280,
+      "zindex": 22,
+      "border_color": "var(--color_bTHBV_default)",
+      "border_roundness": 10,
+      "boxshadow_style": "none",
+      "vertical_centering": true,
+      "border_style": "solid",
+      "order": 2,
+      "reference": "bTtAB1",
+      "fit_height": true,
+      "offset_left": -80,
+      "padding_top": 4,
+      "padding_left": 4,
+      "single_width": false,
+      "max_width_css": "120px",
+      "min_width_css": "60px",
+      "padding_right": 4,
+      "single_height": false,
+      "padding_bottom": 4,
+      "horiz_alignment": "flex-start",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "GroupFocus",
+    "id": "bTtGf1",
+    "current_parent": "bTszP1",
+    "default_name": "GroupFocus A",
+    "elements": {
+      "bTsJp0": {
+        "properties": {
+          "height": 280,
+          "left": -280,
+          "top": -280,
+          "width": 280,
+          "zindex": 2,
+          "border_roundness": 5,
+          "vertical_centering": true,
+          "order": 1,
+          "fit_width": false,
+          "fit_height": true,
+          "padding_left": 8,
+          "single_width": false,
+          "min_width_css": "40px",
+          "padding_right": 8,
+          "single_height": false,
+          "min_height_css": "40px",
+          "horiz_alignment": "flex-start",
+          "container_layout": "column",
+          "collapse_when_hidden": true,
+          "container_vert_alignment": "center"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "type": "Message",
+                "name": "is_hovered",
+                "is_slidable": false
+              },
+              "type": "ThisElement",
+              "is_slidable": false
+            },
+            "properties": {
+              "background_style": "bgcolor",
+              "bgcolor": "var(--color_bTHBR_default)"
+            },
+            "type": "State"
+          }
+        },
+        "type": "Group",
+        "id": "bTtGk1",
+        "default_name": "Group R",
+        "elements": {
+          "bTsJv0": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": "Sign Up"
+                },
+                "type": "TextExpression"
+              },
+              "height": 36,
+              "left": -100,
+              "top": -36,
+              "width": 100,
+              "zindex": 2,
+              "order": 1,
+              "fit_width": true,
+              "fit_height": true,
+              "font_weight": "500",
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "type": "Text",
+            "id": "bTtGl1",
+            "default_name": "Text P",
+            "style": "Text_body_16_"
+          }
+        },
+        "name": "Group Signup",
+        "style": "Group_transparent_",
+        "transitions": {
+          "background_style": {
+            "fn": "ease",
+            "duration": 200
+          }
+        }
+      },
+      "bTsKF0": {
+        "properties": {
+          "height": 280,
+          "left": -270,
+          "top": -270,
+          "width": 280,
+          "zindex": 2,
+          "border_roundness": 5,
+          "vertical_centering": true,
+          "order": 2,
+          "fit_width": false,
+          "fit_height": true,
+          "padding_left": 8,
+          "single_width": false,
+          "min_width_css": "40px",
+          "padding_right": 8,
+          "single_height": false,
+          "min_height_css": "40px",
+          "horiz_alignment": "flex-start",
+          "container_layout": "column",
+          "collapse_when_hidden": true,
+          "container_vert_alignment": "center"
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "type": "Message",
+                "name": "is_hovered",
+                "is_slidable": false
+              },
+              "type": "ThisElement",
+              "is_slidable": false
+            },
+            "properties": {
+              "background_style": "bgcolor",
+              "bgcolor": "var(--color_bTHBR_default)"
+            },
+            "type": "State"
+          }
+        },
+        "type": "Group",
+        "id": "bTtGp1",
+        "current_parent": "bTsJh0",
+        "default_name": "Group R",
+        "elements": {
+          "bTsJv0": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": "Login"
+                },
+                "type": "TextExpression"
+              },
+              "height": 36,
+              "left": -100,
+              "top": -36,
+              "width": 100,
+              "zindex": 2,
+              "order": 1,
+              "fit_width": true,
+              "fit_height": true,
+              "font_weight": "500",
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "type": "Text",
+            "id": "bTtGq1",
+            "default_name": "Text P",
+            "style": "Text_body_16_"
+          }
+        },
+        "name": "Group Login",
+        "style": "Group_transparent_",
+        "transitions": {
+          "background_style": {
+            "fn": "ease",
+            "duration": 200
+          }
+        }
+      }
+    },
+    "name": "GroupFocus Signup/Login Menu",
+    "style": "GroupFocus_shadow_"
+  }
+}

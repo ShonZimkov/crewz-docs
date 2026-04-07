@@ -1,0 +1,266 @@
+{
+  "id": "bToDg",
+  "name": "[Logic] Calculate Trip Times (With Time Input)",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "background_style": "none",
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "custom.participation_to_an_event",
+        "optional": false,
+        "param_id": "bTkWr1",
+        "param_name": "Driver",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "custom.participation_to_an_event",
+        "optional": false,
+        "param_id": "bTkWs1",
+        "param_name": "Rider",
+        "editor_type": "DynamicValue"
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "number",
+        "optional": true,
+        "param_id": "bTkXL1",
+        "param_name": "detour_time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTtJR1"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTkXR1",
+        "param_name": "depart start time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bToCd"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "4": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTkXV1",
+        "param_name": "depart end time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bToCe"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "5": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTkXW1",
+        "param_name": "dropoff start time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bToCf"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "6": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTkXX1",
+        "param_name": "dropoff end time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bToCk"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "7": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTkXb1",
+        "param_name": "destination start time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bToCj"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "8": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTkXc1",
+        "param_name": "destination end time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bToCl"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "9": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTkXn1",
+        "param_name": "pickup start time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bToCw"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "10": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTkYe1",
+        "param_name": "pickup end time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bToCx"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "11": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bToIx0",
+        "param_name": "disabled?",
+        "editor_type": "DynamicValue",
+        "default_value": false
+      },
+      "12": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTpEp",
+        "param_name": "offer-Pickup",
+        "editor_type": "DynamicValue"
+      },
+      "13": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTpFB",
+        "param_name": "time-input-chosen-option",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "param_bTnCv1",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bToEv"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "14": {
+        "is_list": false,
+        "btype_id": "custom.offers_for_participation",
+        "optional": true,
+        "param_id": "bTpdZ0",
+        "param_name": "offer",
+        "editor_type": "DynamicValue"
+      }
+    },
+    "padding_top": 8,
+    "min_width_px": 0,
+    "padding_left": 8,
+    "default_width": 200,
+    "min_height_px": 0,
+    "padding_right": 8,
+    "padding_bottom": 8,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 3
+}

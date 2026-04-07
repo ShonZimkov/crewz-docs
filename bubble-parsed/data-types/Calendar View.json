@@ -1,0 +1,69 @@
+{
+  "id": "calendar_view",
+  "name": "Calendar View",
+  "display": "Calendar View",
+  "fields": {
+    "date_date": {
+      "display": "Date - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "sorting_number_number": {
+      "display": "Sorting Number - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "date_for_ordering_date": {
+      "display": "Date for Ordering",
+      "value": "date"
+    },
+    "canceled_carpool__boolean": {
+      "display": "Canceled Carpool?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "matched_trips_count_number": {
+      "display": "Matched Trips Count - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "attached_event_custom_event": {
+      "display": "Attached Event",
+      "value": "custom.event"
+    },
+    "number_to_be_ordered_in_number": {
+      "display": "Number to be ordered in - deleted",
+      "value": "number",
+      "deleted": true,
+      "default_val": 0
+    },
+    "calendar_type_option_calendar_type": {
+      "display": "Calendar Type OS - deleted",
+      "value": "option.calendar_type",
+      "deleted": true
+    },
+    "offer_custom_offers_for_participation": {
+      "display": "Offer (Not the list) - deleted",
+      "value": "custom.offers_for_participation",
+      "deleted": true
+    },
+    "offers_custom_offers_for_participation": {
+      "display": "Offers",
+      "value": "custom.offers_for_participation"
+    },
+    "users_that_can_view_this_entry_list_user": {
+      "display": "Users that can view this entry",
+      "value": "list.user"
+    },
+    "attached_carpool_custom_participation_to_an_event": {
+      "display": "Attached Carpool ",
+      "value": "custom.participation_to_an_event"
+    },
+    "matched_trips_list_custom_participation_to_an_event": {
+      "display": "Matched Trips - deleted",
+      "value": "list.custom.participation_to_an_event",
+      "deleted": true
+    }
+  },
+  "privacy_rules": {}
+}

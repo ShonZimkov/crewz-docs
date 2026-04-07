@@ -1,0 +1,52 @@
+{
+  "id": "bTJvn0",
+  "name": "[Header] Signup",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 0,
+    "width": 0,
+    "zindex": 14,
+    "boxshadow_style": "none",
+    "element_type": "Group",
+    "background_style": "bgcolor",
+    "order": 1,
+    "use_gap": true,
+    "fit_width": false,
+    "column_gap": 8,
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": false,
+        "param_id": "bTgXx0",
+        "param_name": "Signup?",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTvbX1",
+        "param_name": "Step back to",
+        "editor_type": "DynamicValue"
+      }
+    },
+    "padding_top": 12,
+    "min_width_px": 360,
+    "padding_left": 9,
+    "default_width": 380,
+    "min_height_px": 40,
+    "padding_right": 9,
+    "padding_bottom": 12,
+    "element_version": 5,
+    "horiz_alignment": "center",
+    "container_layout": "row",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web",
+    "container_horiz_alignment": "space-between"
+  },
+  "elementCount": 3,
+  "workflowCount": 1
+}

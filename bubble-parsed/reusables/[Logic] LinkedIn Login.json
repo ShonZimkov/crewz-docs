@@ -1,0 +1,187 @@
+{
+  "id": "bTlYP0",
+  "name": "[Logic] LinkedIn Login",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTlZh0",
+        "param_name": "auth url",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTlZP0"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTlfE",
+        "param_name": "linkedin ID",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTleb"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTlfJ",
+        "param_name": "linkedin first",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTlhV"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTlfK",
+        "param_name": "linkedin last",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTlhb"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "4": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTlfL",
+        "param_name": "linkedin email",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTlhh"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "5": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTlih",
+        "param_name": "linkedin picture",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTliW"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "6": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": false,
+        "param_id": "bTmaV0",
+        "param_name": "redirect_url",
+        "editor_type": "DynamicValue"
+      },
+      "7": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTmaZ0",
+        "param_name": "auto_link",
+        "editor_type": "DynamicValue",
+        "default_value": false
+      }
+    },
+    "min_width_px": 0,
+    "default_width": 200,
+    "min_height_px": 120,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 14,
+  "workflowCount": 3
+}

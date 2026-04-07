@@ -1,0 +1,25 @@
+{
+  "id": "bTxNX",
+  "name": "[Component] Student Flow",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 2,
+    "element_type": "Group",
+    "fit_width": false,
+    "fit_height": true,
+    "min_width_px": 40,
+    "default_width": 480,
+    "min_height_px": 40,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "nonant_alignment": "aa",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 3,
+  "workflowCount": 7
+}

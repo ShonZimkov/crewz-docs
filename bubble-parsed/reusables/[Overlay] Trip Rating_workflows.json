@@ -1,0 +1,118 @@
+[
+  {
+    "id": "bTdGQ",
+    "type": "ButtonClicked",
+    "name": "bTdFr",
+    "properties": {
+      "element_id": "bTdFr"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTdHN",
+    "type": "ButtonClicked",
+    "name": "bTdGu",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "type": "ElementParent",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "not_contains",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "favourite_users_list_user",
+          "is_slidable": false
+        },
+        "type": "CurrentUser",
+        "is_slidable": false
+      },
+      "element_id": "bTdGu"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTdHd",
+    "type": "ButtonClicked",
+    "name": "bTdGu",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "type": "ElementParent",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "contains",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "favourite_users_list_user",
+          "is_slidable": false
+        },
+        "type": "CurrentUser",
+        "is_slidable": false
+      },
+      "element_id": "bTdGu"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTdIg",
+    "type": "ButtonClicked",
+    "name": "bTdIB",
+    "properties": {
+      "element_id": "bTdIB"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTdJb",
+    "type": "ButtonClicked",
+    "name": "bTdIr",
+    "properties": {
+      "element_id": "bTdIr"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTdJj",
+    "type": "ButtonClicked",
+    "name": "bTdJJ",
+    "properties": {
+      "element_id": "bTdJJ"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTdJu",
+    "type": "ButtonClicked",
+    "name": "bTdFh",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_not_empty",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "custom.rating_",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTdEd"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTdFh"
+    },
+    "actionCount": 4
+  }
+]

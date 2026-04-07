@@ -1,0 +1,44 @@
+{
+  "id": "bTkzM0",
+  "name": "[View] Landing Page",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 0,
+    "width": 0,
+    "zindex": 13,
+    "element_type": "Group",
+    "background_style": "bgcolor",
+    "bgcolor": "var(--color_bTGzp_default)",
+    "order": 7,
+    "row_gap": 0,
+    "use_gap": true,
+    "fit_width": false,
+    "fit_height": true,
+    "min_width_px": 40,
+    "default_width": 1200,
+    "min_height_px": 40,
+    "lock_in_editor": false,
+    "wf_folder_list": {
+      "bTyfe": "New Landing Navigation",
+      "bTynK": "Footer",
+      "bUAIA": "Categories",
+      "bTpZR0": "Analytics"
+    },
+    "element_version": 5,
+    "horiz_alignment": "center",
+    "container_layout": "column",
+    "page_breakpoints": {
+      "custom_bTjMF": true,
+      "built-in-mobile": true,
+      "built-in-tablet": true,
+      "built-in-desktop": true,
+      "built-in-mobile-landing": true
+    },
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web",
+    "container_vert_alignment": "center"
+  },
+  "elementCount": 5,
+  "workflowCount": 32
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ski_resort",
+  "name": "Ski Resort",
+  "display": "Ski Resort",
+  "fields": {
+    "name_text": {
+      "display": "Name",
+      "value": "text"
+    },
+    "image_image": {
+      "display": "Image",
+      "value": "image"
+    },
+    "end_time_date": {
+      "display": "End Time",
+      "value": "date"
+    },
+    "start_time_date": {
+      "display": "Start Time",
+      "value": "date"
+    },
+    "description_text": {
+      "display": "Description",
+      "value": "text"
+    },
+    "address_geographic_address": {
+      "display": "Address",
+      "value": "geographic_address"
+    }
+  },
+  "privacy_rules": {}
+}

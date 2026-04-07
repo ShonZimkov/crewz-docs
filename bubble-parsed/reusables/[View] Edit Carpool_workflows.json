@@ -1,0 +1,282 @@
+[
+  {
+    "id": "bTnKP",
+    "type": "ButtonClicked",
+    "name": "bTnJF",
+    "properties": {
+      "element_id": "bTnJF",
+      "wf_folder": "bTiMm2"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTnKs",
+    "type": "ButtonClicked",
+    "name": "bTnKC",
+    "properties": {
+      "element_id": "bTnKC",
+      "wf_folder": "bTiMm2"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTnKy",
+    "type": "InputChanged",
+    "name": "bTiCe2",
+    "properties": {
+      "element_id": "bTiCe2",
+      "wf_folder": "bTiMm2"
+    },
+    "actionCount": 0
+  },
+  {
+    "id": "bTnLK",
+    "type": "InputChanged",
+    "name": "bTiCw2",
+    "properties": {
+      "element_id": "bTiCw2",
+      "wf_folder": "bTiMm2"
+    },
+    "actionCount": 0
+  },
+  {
+    "id": "bToQQ",
+    "type": "ButtonClicked",
+    "name": "bTiDl2",
+    "properties": {
+      "condition": {
+        "type": "ElementParent",
+        "is_slidable": false
+      },
+      "element_id": "bTiDl2",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bToQX",
+    "type": "ButtonClicked",
+    "name": "bTiDr2",
+    "properties": {
+      "condition": {
+        "type": "ElementParent",
+        "is_slidable": false
+      },
+      "element_id": "bTiDr2",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTsed",
+    "type": "ButtonClicked",
+    "name": "bTsdh",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTsdZ"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTsdh"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTsep",
+    "type": "ButtonClicked",
+    "name": "bTsdh",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_false",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTsdZ"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTsdh"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiIS2",
+    "type": "ButtonClicked",
+    "name": "bTiCf2",
+    "properties": {
+      "element_id": "bTiCf2",
+      "wf_folder": "bTiMn2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiIZ2",
+    "type": "ButtonClicked",
+    "name": "bTiCl2",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_false",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTiCk2"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTiCl2",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiIj2",
+    "type": "ButtonClicked",
+    "name": "bTiCl2",
+    "properties": {
+      "condition": {
+        "type": "ElementParent",
+        "is_slidable": false
+      },
+      "element_id": "bTiCl2",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiIq2",
+    "type": "ButtonClicked",
+    "name": "bTiCq2",
+    "properties": {
+      "element_id": "bTiCq2",
+      "wf_folder": "bTiMn2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiJf2",
+    "type": "ButtonClicked",
+    "name": "bTiBp2",
+    "properties": {
+      "element_id": "bTiBp2",
+      "wf_folder": "bTiMn2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiJm2",
+    "type": "ButtonClicked",
+    "name": "bTiCF2",
+    "properties": {
+      "element_id": "bTiCF2",
+      "wf_folder": "bTiMn2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiJx2",
+    "type": "ButtonClicked",
+    "name": "bTiDl2",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_false",
+          "is_slidable": false
+        },
+        "type": "ElementParent",
+        "is_slidable": false
+      },
+      "element_id": "bTiDl2",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiKF2",
+    "type": "ButtonClicked",
+    "name": "bTiDr2",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_false",
+          "is_slidable": false
+        },
+        "type": "ElementParent",
+        "is_slidable": false
+      },
+      "element_id": "bTiDr2",
+      "wf_folder": "bTiMf2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTiKd2",
+    "type": "ButtonClicked",
+    "name": "bTiEE2",
+    "properties": {
+      "element_id": "bTiEE2"
+    },
+    "actionCount": 7
+  },
+  {
+    "id": "bTiKo2",
+    "type": "ButtonClicked",
+    "name": "bTiEF2",
+    "properties": {
+      "element_id": "bTiEF2"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTpMV0",
+    "type": "CustomEvent",
+    "name": "bTpMV0",
+    "properties": {
+      "event_name": "Show Info Popup",
+      "wf_folder": "bTiMn2",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "option.os_info_bottom_popup",
+          "optional": false,
+          "param_id": "bTpLB0",
+          "param_name": "Info Popup"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTrwf1",
+    "type": "ButtonClicked",
+    "name": "bTrwO1",
+    "properties": {
+      "element_id": "bTrwO1"
+    },
+    "actionCount": 1
+  }
+]

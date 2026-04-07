@@ -1,0 +1,27 @@
+{
+  "id": "bTIlN",
+  "name": "[Component] Nav Bar",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "floating_reference": "bottom",
+    "boxshadow_horizontal": 0,
+    "boxshadow_style": "outset",
+    "boxshadow_vertical": -1,
+    "element_type": "FloatingGroup",
+    "boxshadow_blur": 1,
+    "boxshadow_color": "rgba(0,0,0,0.15)",
+    "min_width_px": 0,
+    "default_width": 360,
+    "max_height_px": 80,
+    "min_height_px": 80,
+    "element_version": 5,
+    "container_layout": "row",
+    "custom_element_platform": "web",
+    "container_vert_alignment": "center",
+    "container_horiz_alignment": "space-around"
+  },
+  "elementCount": 5,
+  "workflowCount": 6
+}

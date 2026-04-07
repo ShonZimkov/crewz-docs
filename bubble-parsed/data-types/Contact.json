@@ -1,0 +1,16 @@
+{
+  "id": "contact",
+  "name": "Contact",
+  "display": "Contact",
+  "fields": {
+    "name_text": {
+      "display": "Name",
+      "value": "text"
+    },
+    "phone_number_text": {
+      "display": "Phone Number",
+      "value": "text"
+    }
+  },
+  "privacy_rules": {}
+}

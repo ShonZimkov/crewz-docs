@@ -1,0 +1,34 @@
+{
+  "id": "bTgmJ",
+  "name": "[View] Edit Event",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 2,
+    "element_type": "Group",
+    "group_type": "custom.event",
+    "order": 56,
+    "row_gap": 10,
+    "use_gap": false,
+    "fit_width": false,
+    "fit_height": true,
+    "min_width_px": 280,
+    "default_width": 992,
+    "min_height_px": 280,
+    "lock_in_editor": true,
+    "vert_alignment": "flex-start",
+    "wf_folder_list": {
+      "bTvDK": "Multi-day"
+    },
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web",
+    "container_vert_alignment": "flex-start"
+  },
+  "elementCount": 2,
+  "workflowCount": 9
+}

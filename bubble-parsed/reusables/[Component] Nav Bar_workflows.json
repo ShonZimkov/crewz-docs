@@ -1,0 +1,77 @@
+[
+  {
+    "id": "bTImT",
+    "type": "ButtonClicked",
+    "name": "bTInb",
+    "properties": {
+      "element_id": "bTInb"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTIma",
+    "type": "ButtonClicked",
+    "name": "bTIoH",
+    "properties": {
+      "element_id": "bTIoH"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTImh",
+    "type": "ButtonClicked",
+    "name": "bTIoS",
+    "properties": {
+      "element_id": "bTIoS"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTImr",
+    "type": "ButtonClicked",
+    "name": "bTlns0",
+    "properties": {
+      "element_id": "bTlns0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTImy",
+    "type": "ButtonClicked",
+    "name": "bTIol",
+    "properties": {
+      "element_id": "bTIol"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTspO",
+    "type": "CustomEvent",
+    "name": "bTspO",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_false",
+          "is_slidable": false
+        },
+        "properties": {
+          "name": "AppIsTest"
+        },
+        "type": "PageData",
+        "is_slidable": false
+      },
+      "event_name": "Capture Tap Event",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTspP",
+          "param_name": "event name"
+        }
+      }
+    },
+    "actionCount": 1
+  }
+]

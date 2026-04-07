@@ -1,0 +1,40 @@
+{
+  "id": "bUCyQ",
+  "name": "login",
+  "properties": {
+    "height": 767,
+    "width": 1080,
+    "title": {
+      "entries": {
+        "0": "",
+        "1": {
+          "next": {
+            "type": "Message",
+            "name": "text",
+            "is_slidable": false
+          },
+          "properties": {
+            "option_set": "option.app_data",
+            "option_value": "app_name"
+          },
+          "type": "OptionValue",
+          "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+        },
+        "2": ""
+      },
+      "type": "TextExpression"
+    },
+    "fixed_width": true,
+    "min_width_px": 0,
+    "default_width": 1080,
+    "min_height_px": 767,
+    "new_responsive": true,
+    "element_version": 5,
+    "backdrop_bgcolor": "var(--color_bTHBQ_default)",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "backdrop_background_style": "bgcolor"
+  },
+  "elementCount": 1,
+  "workflowCount": 0
+}

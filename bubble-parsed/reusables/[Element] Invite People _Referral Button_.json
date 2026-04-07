@@ -1,0 +1,35 @@
+{
+  "id": "bTqll0",
+  "name": "[Element] Invite People (Referral Button)",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "custom.event",
+        "optional": true,
+        "param_id": "bTqnN0",
+        "param_name": "event",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bTwwr",
+        "param_name": "All Events design?",
+        "editor_type": "Checkbox"
+      }
+    },
+    "min_width_px": 0,
+    "default_width": 200,
+    "min_height_px": 120,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 3,
+  "workflowCount": 13
+}

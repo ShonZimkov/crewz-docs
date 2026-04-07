@@ -1,0 +1,20 @@
+{
+  "id": "user_route",
+  "name": "User Route",
+  "display": "User Route",
+  "fields": {
+    "user_user": {
+      "display": "User",
+      "value": "user"
+    },
+    "origin_address_geographic_address": {
+      "display": "Origin Address",
+      "value": "geographic_address"
+    },
+    "destination_address_geographic_address": {
+      "display": "Destination Address",
+      "value": "geographic_address"
+    }
+  },
+  "privacy_rules": {}
+}

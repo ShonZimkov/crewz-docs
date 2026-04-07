@@ -1,0 +1,49 @@
+{
+  "id": "bTzcI",
+  "name": "[Overlay] Trip creation",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "FloatingGroup",
+    "group_type": "custom.event",
+    "background_style": "bgcolor",
+    "bgcolor": "rgba(var(--color_bTHBd_default_rgb), 0.3)",
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bUBZq",
+        "param_name": "recurring?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "args": "yes",
+            "type": "Message",
+            "name": "equals",
+            "is_slidable": false
+          },
+          "properties": {
+            "parameter_name": {
+              "entries": {
+                "0": "recurringoverlay"
+              },
+              "type": "TextExpression"
+            }
+          },
+          "type": "GetParamFromUrl"
+        }
+      }
+    },
+    "padding_top": 24,
+    "min_width_px": 0,
+    "default_width": 480,
+    "min_height_px": 600,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 3,
+  "workflowCount": 5
+}

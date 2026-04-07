@@ -1,0 +1,150 @@
+{
+  "id": "bTfGO",
+  "name": "[View] Invites",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 2,
+    "element_type": "Group",
+    "group_type": "custom.participation_to_an_event",
+    "order": 17,
+    "row_gap": 0,
+    "use_gap": true,
+    "fit_width": false,
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTlwx0",
+        "param_name": "Confirmed Trip Header?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "next": {
+              "next": {
+                "args": {
+                  "properties": {
+                    "option_set": "option.status_of_offer",
+                    "option_value": "confirmed"
+                  },
+                  "type": "OneOptionValue",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "status_option_status_of_offer",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTfsF"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTlxh0",
+        "param_name": "Show I will drive/ride",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "is_empty",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "get_group_data",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTfsF"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "and_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "isnt_visible",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTsMd0"
+          },
+          "type": "GetElement",
+          "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+          "is_slidable": false
+        }
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bUBtK",
+        "param_name": "Data is not ready?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "next": {
+              "type": "Message",
+              "name": "is_false",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bToNQ1"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      }
+    },
+    "min_width_px": 280,
+    "default_width": 1200,
+    "min_height_px": 280,
+    "lock_in_editor": true,
+    "vert_alignment": "flex-start",
+    "wf_folder_list": {
+      "bTfhs": "Navigation",
+      "bTfhx": "Invite Functionality",
+      "bTfhy": "Payment/Invite To Drive",
+      "bTgcr0": "Message",
+      "bTmvV0": "Navigate to Google/Apple Maps",
+      "bTnQV0": "Stripe Connect",
+      "bTohJ0": "Hidden/Private Event",
+      "bTpce0": "Analytics",
+      "bTsLz0": "Overlay"
+    },
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web",
+    "container_vert_alignment": "flex-start"
+  },
+  "elementCount": 9,
+  "workflowCount": 41
+}

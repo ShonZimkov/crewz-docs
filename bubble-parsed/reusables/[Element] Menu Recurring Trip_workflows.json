@@ -1,0 +1,127 @@
+[
+  {
+    "id": "bTrCX",
+    "type": "ButtonClicked",
+    "name": "bTrAm",
+    "properties": {
+      "element_id": "bTrAm"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTrCf",
+    "type": "ButtonClicked",
+    "name": "bTrAy",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "type": "Message",
+              "name": "is_true",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "active__boolean",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTrAh"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTrAy"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTrDD",
+    "type": "ButtonClicked",
+    "name": "bTrBV",
+    "properties": {
+      "element_id": "bTrBV"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTrDJ",
+    "type": "ButtonClicked",
+    "name": "bTrCB",
+    "properties": {
+      "element_id": "bTrCB"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTrDt",
+    "type": "ButtonClicked",
+    "name": "bTrBv",
+    "properties": {
+      "element_id": "bTrBv"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTrFj",
+    "type": "ButtonClicked",
+    "name": "bTrAy",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "type": "Message",
+              "name": "is_false",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "active__boolean",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTrAh"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTrAy"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTrHD",
+    "type": "ButtonClicked",
+    "name": "bTrFw",
+    "properties": {
+      "element_id": "bTrFw"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTrHL",
+    "type": "ButtonClicked",
+    "name": "bTrFv",
+    "properties": {
+      "element_id": "bTrFv"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTrsf",
+    "type": "ButtonClicked",
+    "name": "bTrsS",
+    "properties": {
+      "element_id": "bTrsS"
+    },
+    "actionCount": 2
+  }
+]

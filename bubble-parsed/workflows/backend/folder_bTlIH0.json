@@ -1,0 +1,712 @@
+[
+  {
+    "id": "bTlIN0",
+    "name": "send emails to crewz Landing Page",
+    "type": "APIEvent",
+    "folder": "bTlIH0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "name",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "message",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "phone",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "3": {
+        "key": "email",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "4": {
+        "key": "organization",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": false
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "to": {
+            "entries": {
+              "0": "paul@crewz.co"
+            },
+            "type": "TextExpression"
+          },
+          "body": {
+            "entries": {
+              "0": "New form submission with following information:\nName: ",
+              "1": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "name",
+                  "param_name": "name"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\nOrganization Name: ",
+              "3": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "organization",
+                  "param_name": "organization"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": "\nEmail: ",
+              "5": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "email",
+                  "param_name": "email"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "6": "\nPhone: ",
+              "7": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "phone",
+                  "param_name": "phone"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "8": "\nMessage: ",
+              "9": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "message",
+                  "param_name": "message"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "10": ""
+            },
+            "type": "TextExpression"
+          },
+          "subject": {
+            "entries": {
+              "0": "New contact form submission from landing page"
+            },
+            "type": "TextExpression"
+          },
+          "sender_name": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "name",
+                  "param_name": "name"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SendEmail",
+        "id": "bTlIR0"
+      },
+      "1": {
+        "properties": {
+          "to": {
+            "entries": {
+              "0": "theo@crewz.co"
+            },
+            "type": "TextExpression"
+          },
+          "body": {
+            "entries": {
+              "0": "New form submission with following information:\nName: ",
+              "1": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "name",
+                  "param_name": "name"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\nOrganization Name: ",
+              "3": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "organization",
+                  "param_name": "organization"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": "\nEmail: ",
+              "5": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "email",
+                  "param_name": "email"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "6": "\nPhone: ",
+              "7": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "phone",
+                  "param_name": "phone"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "8": "\nMessage: ",
+              "9": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "message",
+                  "param_name": "message"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "10": ""
+            },
+            "type": "TextExpression"
+          },
+          "subject": {
+            "entries": {
+              "0": "New contact form submission from landing page"
+            },
+            "type": "TextExpression"
+          },
+          "sender_name": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTlIL0",
+                  "param_id": "name",
+                  "param_name": "name"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SendEmail",
+        "id": "bTlIY0"
+      }
+    }
+  },
+  {
+    "id": "bTnFc",
+    "name": "submit feedback",
+    "type": "APIEvent",
+    "folder": "bTlIH0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "subject",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "body",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 3,
+    "actions": {
+      "0": {
+        "properties": {
+          "initial_values": {
+            "0": {
+              "key": "user_user",
+              "value": {
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnFX",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "subject_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnFX",
+                      "param_id": "subject",
+                      "param_name": "subject"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "body_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnFX",
+                      "param_id": "body",
+                      "param_name": "body"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.feedback"
+        },
+        "type": "NewThing",
+        "id": "bTnFd"
+      },
+      "1": {
+        "properties": {
+          "to": {
+            "entries": {
+              "0": "paul@crewz.co"
+            },
+            "type": "TextExpression"
+          },
+          "body": {
+            "entries": {
+              "0": "New feedback submission with following information:\nName: ",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "name_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnFX",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\nFeedback Subject: ",
+              "3": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTnFX",
+                  "param_id": "subject",
+                  "param_name": "subject"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": "\nFeedback Body: ",
+              "5": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTnFX",
+                  "param_id": "body",
+                  "param_name": "body"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "6": ""
+            },
+            "type": "TextExpression"
+          },
+          "subject": {
+            "entries": {
+              "0": "New feedback submission from settings page"
+            },
+            "type": "TextExpression"
+          },
+          "sender_name": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "name_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnFX",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SendEmail",
+        "id": "bTnFn"
+      },
+      "2": {
+        "properties": {
+          "to": {
+            "entries": {
+              "0": "theo@crewz.co"
+            },
+            "type": "TextExpression"
+          },
+          "body": {
+            "entries": {
+              "0": "New feedback submission with following information:\nName: ",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "name_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnFX",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\nFeedback Subject: ",
+              "3": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTnFX",
+                  "param_id": "subject",
+                  "param_name": "subject"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": "\nFeedback Body: ",
+              "5": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTnFX",
+                  "param_id": "body",
+                  "param_name": "body"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "6": ""
+            },
+            "type": "TextExpression"
+          },
+          "subject": {
+            "entries": {
+              "0": "New feedback submission from settings page"
+            },
+            "type": "TextExpression"
+          },
+          "sender_name": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "name_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnFX",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SendEmail",
+        "id": "bTnFp"
+      }
+    }
+  },
+  {
+    "id": "bToKh0",
+    "name": "send emails to crewz help center",
+    "type": "APIEvent",
+    "folder": "bTlIH0",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "body",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "subject",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "to": {
+            "entries": {
+              "0": "support@crewz.co"
+            },
+            "type": "TextExpression"
+          },
+          "body": {
+            "entries": {
+              "0": "New form submission with following information:\nName: ",
+              "1": {
+                "next": {
+                  "type": "Message",
+                  "name": "name_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bToKX0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": "\nEmail: ",
+              "3": {
+                "next": {
+                  "type": "Message",
+                  "name": "verified_email_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bToKX0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "4": "\nPhone: ",
+              "5": {
+                "next": {
+                  "type": "Message",
+                  "name": "phone_number_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bToKX0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "6": "\nMessage: ",
+              "7": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bToKX0",
+                  "param_id": "body",
+                  "param_name": "body"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "8": ""
+            },
+            "type": "TextExpression"
+          },
+          "subject": {
+            "entries": {
+              "0": "",
+              "1": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bToKX0",
+                  "param_id": "subject",
+                  "param_name": "subject"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "2": ""
+            },
+            "type": "TextExpression"
+          },
+          "sender_name": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "name_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bToKX0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "SendEmail",
+        "id": "bToKc0"
+      }
+    }
+  }
+]

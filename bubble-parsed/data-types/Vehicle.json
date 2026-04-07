@@ -1,0 +1,16 @@
+{
+  "id": "vehicle",
+  "name": "Vehicle",
+  "display": "Vehicle",
+  "fields": {
+    "make_text": {
+      "display": "Make",
+      "value": "text"
+    },
+    "image_image": {
+      "display": "Image",
+      "value": "image"
+    }
+  },
+  "privacy_rules": {}
+}

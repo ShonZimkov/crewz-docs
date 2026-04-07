@@ -1,0 +1,318 @@
+{
+  "id": "user",
+  "name": "User",
+  "display": "User",
+  "fields": {
+    "bio_text": {
+      "display": "Bio",
+      "value": "text"
+    },
+    "name_text": {
+      "display": "Name",
+      "value": "text"
+    },
+    "real_date": {
+      "display": "real - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "time_date": {
+      "display": "Time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "title_text": {
+      "display": "Title",
+      "value": "text"
+    },
+    "company_text": {
+      "display": "Company",
+      "value": "text"
+    },
+    "number_number": {
+      "display": "Number - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "google_id_text": {
+      "display": "Google ID",
+      "value": "text"
+    },
+    "last_name_text": {
+      "display": "Last Name",
+      "value": "text"
+    },
+    "car_image_image": {
+      "display": "car image",
+      "value": "image"
+    },
+    "first_name_text": {
+      "display": "First Name",
+      "value": "text"
+    },
+    "work_email_text": {
+      "display": "Work Email",
+      "value": "text"
+    },
+    "car_details_text": {
+      "display": "car details",
+      "value": "text"
+    },
+    "linkedin_boolean": {
+      "display": "Linkedin?",
+      "value": "boolean"
+    },
+    "linkedin_id_text": {
+      "display": "Linkedin ID",
+      "value": "text"
+    },
+    "arrival_date_date": {
+      "display": "Arrival Date - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "google_email_text": {
+      "display": "Google Email",
+      "value": "text"
+    },
+    "linkedin_url_text": {
+      "display": "Linkedin Url",
+      "value": "text"
+    },
+    "phone_number_text": {
+      "display": "Phone Number",
+      "value": "text"
+    },
+    "profile_pic_image": {
+      "display": "Profile pic",
+      "value": "image",
+      "default_val": ""
+    },
+    "name_tetsts_number": {
+      "display": "name tetsts - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "notif_pref_boolean": {
+      "display": "Get SMS Pref?",
+      "value": "boolean",
+      "default_val": true
+    },
+    "test_user__boolean": {
+      "display": "Test User?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "country_code_number": {
+      "display": "Country Code - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "email___custom_text": {
+      "display": "Linkedin Email",
+      "value": "text"
+    },
+    "verified_email_text": {
+      "display": "Primary Email",
+      "value": "text"
+    },
+    "education_email_text": {
+      "display": "Education Email",
+      "value": "text"
+    },
+    "instagram_handle_text": {
+      "display": "Instagram handle",
+      "value": "text"
+    },
+    "tos_checked_date_date": {
+      "display": "ToS Checked Date",
+      "value": "date"
+    },
+    "stripe_card_brand_text": {
+      "display": "Stripe card brand",
+      "value": "text"
+    },
+    "force_calendar__boolean": {
+      "display": "Force Calendar? - deleted",
+      "value": "boolean",
+      "deleted": true
+    },
+    "number_verified_boolean": {
+      "display": "Number Verified?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "stripe_card_last_4_text": {
+      "display": "Stripe card last 4",
+      "value": "text"
+    },
+    "stripe_card_wallet_text": {
+      "display": "Stripe card wallet",
+      "value": "text"
+    },
+    "stripe_customer_id_text": {
+      "display": "Stripe Customer ID (custom)",
+      "value": "text"
+    },
+    "verification_code_number": {
+      "display": "Verification Code - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "__blocked_users_list_user": {
+      "display": "⛔ Blocked Users",
+      "value": "list.user"
+    },
+    "favourite_users_list_user": {
+      "display": "Favourite Users",
+      "value": "list.user"
+    },
+    "referral_rewarded_boolean": {
+      "display": "💰 Referral Signup Rewarded",
+      "value": "boolean",
+      "default_val": false
+    },
+    "stripe_card_exp_year_text": {
+      "display": "Stripe card exp_year",
+      "value": "text"
+    },
+    "stripe_connect_email_text": {
+      "display": "Stripe Connect Email",
+      "value": "text"
+    },
+    "stripe_card_exp_month_text": {
+      "display": "Stripe card exp_month",
+      "value": "text"
+    },
+    "is_driver_verified__boolean": {
+      "display": "Is Driver Verified?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "referral_attributed_at_date": {
+      "display": "💰 Referral Attributed At",
+      "value": "date"
+    },
+    "welcome_popup_shown__boolean": {
+      "display": "Welcome Popup Shown?",
+      "value": "boolean"
+    },
+    "get_riding_offer_pref_boolean": {
+      "display": "Get Best Match Pref?",
+      "value": "boolean",
+      "default_val": true
+    },
+    "stripe_payment_method_id_text": {
+      "display": "Stripe Payment Method ID",
+      "value": "text"
+    },
+    "user_role_option_os_user_role": {
+      "display": "User Role",
+      "value": "option.os_user_role",
+      "default_val": "standard"
+    },
+    "verification_code__text__text": {
+      "display": "Verification Code",
+      "value": "text"
+    },
+    "locations_list_custom_location": {
+      "display": "Locations",
+      "value": "list.custom.location"
+    },
+    "rating_prompt_pending__boolean": {
+      "display": "Rating Prompt Pending?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "stripe_connect_account_id_text": {
+      "display": "Stripe Connect Account ID",
+      "value": "text"
+    },
+    "__reports_received_total_number": {
+      "display": "⛔ Reports Received Total",
+      "value": "number"
+    },
+    "tags_list_custom_event_category": {
+      "display": "Tags",
+      "value": "list.custom.event_category"
+    },
+    "__reports_unique_users_list_user": {
+      "display": "⛔ Reports Unique Users",
+      "value": "list.user"
+    },
+    "country_code_custom_country_code": {
+      "display": "Country Code",
+      "value": "custom.country_code"
+    },
+    "origin_address_geographic_address": {
+      "display": "Origin Address - deleted",
+      "value": "geographic_address",
+      "deleted": true
+    },
+    "stripe_connect_onboarded__boolean": {
+      "display": "Stripe Connect Onboarded?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "open_to_share_to_uber_lyft_boolean": {
+      "display": "Open to share to Uber/Lyft - deleted",
+      "value": "boolean",
+      "deleted": true
+    },
+    "don_t_show_instagram_popup__boolean": {
+      "display": "Don't Show Instagram Popup?",
+      "value": "boolean"
+    },
+    "riding_pref_option_riding_preference": {
+      "display": "Riding Pref - deleted",
+      "value": "option.riding_preference",
+      "deleted": true
+    },
+    "referred_by_link_custom_referral_link": {
+      "display": "💰 Referred By Link",
+      "value": "custom.referral_link"
+    },
+    "destination_address_geographic_address": {
+      "display": "Destination Address - deleted",
+      "value": "geographic_address",
+      "deleted": true
+    },
+    "account_status_option_os_account_status": {
+      "display": "⛔ Account Status",
+      "value": "option.os_account_status",
+      "default_val": "active"
+    },
+    "___referral_rewards_credit__cents__number": {
+      "display": "💰 Referral Rewards Credit (Cents)",
+      "value": "number"
+    },
+    "___referral_ski_marketing_rewarded__boolean": {
+      "display": "💰 Referral Ski Marketing Rewarded?",
+      "value": "boolean"
+    },
+    "stripe_connect_driver_pending_balance__number": {
+      "display": "Stripe Connect Driver Pending Balance",
+      "value": "number",
+      "default_val": 0
+    },
+    "___referral_first_transaction_rewarded_boolean": {
+      "display": "💰 Referral First Transaction Rewarded",
+      "value": "boolean",
+      "default_val": false
+    },
+    "verified_organizations_list_custom_organization": {
+      "display": "Verified Organizations",
+      "value": "list.custom.organization"
+    },
+    "which_trip_to_rate_custom_participation_to_an_event": {
+      "display": "which trip to rate - deleted",
+      "value": "custom.participation_to_an_event",
+      "deleted": true
+    },
+    "which_trip_to_rate__offer__custom_offers_for_participation": {
+      "display": "which trip to rate (Offer)",
+      "value": "custom.offers_for_participation"
+    }
+  },
+  "privacy_rules": {}
+}

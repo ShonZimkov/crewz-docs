@@ -1,0 +1,13 @@
+{
+  "id": "os_menu_settings_tabs",
+  "name": "OS Menu Settings tabs",
+  "display": "OS Menu Settings tabs",
+  "attributes": {
+    "header_text": {
+      "display": "Header Text",
+      "value": "text",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

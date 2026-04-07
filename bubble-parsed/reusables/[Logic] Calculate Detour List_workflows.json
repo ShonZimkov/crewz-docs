@@ -1,0 +1,214 @@
+[
+  {
+    "id": "bTpgx",
+    "type": "1488796042609x768734193128308700-AAX",
+    "name": "bTpga",
+    "properties": {
+      "element_id": "bTpga"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTphE",
+    "type": "1488796042609x768734193128308700-AAX",
+    "name": "bTpgU",
+    "properties": {
+      "element_id": "bTpgU"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTpiM",
+    "type": "ConditionTrue",
+    "name": "bTpiM",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "is_true",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "get_group_data",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTpjD"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "type": "Message",
+                      "name": "is_true",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "get_group_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTpir"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "or_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "or_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "is_true",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTpgI"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "workflow_disabled": false
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTpjU",
+    "type": "ConditionTrue",
+    "name": "bTpjU",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "is_true",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "get_group_data",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTpjD"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "type": "Message",
+                      "name": "is_true",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "get_group_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTpir"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "next": {
+                  "args": {
+                    "next": {
+                      "type": "Message",
+                      "name": "is_visible",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "element_id": "bTpfv0"
+                    },
+                    "type": "ThisElement",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "or_",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "or_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "or_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "is_true",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTpgI"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "workflow_disabled": false
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTpjg",
+    "type": "ConditionTrue",
+    "name": "bTpjg",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_true",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "custom.needs_retrigger__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTpfv0"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTpjm",
+    "type": "CustomEvent",
+    "name": "bTpjm",
+    "properties": {
+      "event_name": "Re-trigger"
+    },
+    "actionCount": 3
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "id": "google_access",
+  "name": "Google Access",
+  "display": "Google Access",
+  "fields": {
+    "owner_user": {
+      "display": "Owner",
+      "value": "user"
+    },
+    "expired_at_date": {
+      "display": "Expired at",
+      "value": "date"
+    },
+    "access_token_text": {
+      "display": "Access Token",
+      "value": "text"
+    },
+    "refresh_token_text": {
+      "display": "Refresh Token",
+      "value": "text"
+    }
+  },
+  "privacy_rules": {}
+}

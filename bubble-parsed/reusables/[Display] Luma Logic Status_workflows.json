@@ -1,0 +1,57 @@
+[
+  {
+    "id": "bTvWv",
+    "type": "CustomEvent",
+    "name": "bTvWv",
+    "properties": {
+      "event_name": "trigger luma link creation",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTvYo",
+          "param_name": "url"
+        }
+      },
+      "return_types": {
+        "0": {
+          "display": "image",
+          "is_list": false,
+          "btype_id": "image",
+          "optional": false,
+          "return_id": "bTvZZ"
+        },
+        "1": {
+          "display": "title",
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "return_id": "bTvZd"
+        },
+        "2": {
+          "display": "organizer",
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "return_id": "bTvZe"
+        },
+        "3": {
+          "display": "location",
+          "is_list": false,
+          "btype_id": "geographic_address",
+          "optional": false,
+          "return_id": "bTvZf"
+        },
+        "4": {
+          "display": "date range",
+          "is_list": false,
+          "btype_id": "date_range",
+          "optional": false,
+          "return_id": "bTvZj"
+        }
+      }
+    },
+    "actionCount": 12
+  }
+]

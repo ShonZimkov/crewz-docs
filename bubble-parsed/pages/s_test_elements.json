@@ -1,0 +1,2808 @@
+{
+  "bTtPY": {
+    "properties": {
+      "height": 0,
+      "left": 0,
+      "top": 0,
+      "width": 0,
+      "zindex": 12,
+      "is_visible": false,
+      "vertical_centering": true,
+      "order": 3,
+      "fit_width": false,
+      "fit_height": true,
+      "single_width": false,
+      "min_width_css": "40px",
+      "single_height": false,
+      "min_height_css": "40px",
+      "horiz_alignment": "flex-start",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "Group",
+    "id": "bTtPT",
+    "default_name": "Group F",
+    "elements": {
+      "bTtPZ": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Add sluged URL"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 0,
+          "top": 0,
+          "width": 150,
+          "zindex": 10,
+          "icon": "phosphor regular star",
+          "vertical_centering": true,
+          "order": 1,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTovR0",
+        "default_name": "Button B",
+        "style": "Button_filled_light_primary_"
+      },
+      "bTtPd": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Add Trip Duration"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 0,
+          "top": 0,
+          "width": 150,
+          "zindex": 10,
+          "icon": "phosphor regular star",
+          "vertical_centering": true,
+          "order": 2,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTtJe1",
+        "current_parent": "bTeKH4",
+        "default_name": "Button F",
+        "style": "Button_filled_light_primary_"
+      },
+      "bTtPe": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Top Up Recurring Trips"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 0,
+          "top": 0,
+          "width": 150,
+          "zindex": 10,
+          "icon": "phosphor regular star",
+          "vertical_centering": true,
+          "order": 3,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTqxN",
+        "current_parent": "bTeKH4",
+        "default_name": "Button C",
+        "style": "Button_filled_light_primary_"
+      },
+      "bTtPj": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "UPDATE ALL EVENTS SEARCHABLE TEXT"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 0,
+          "top": 0,
+          "width": 150,
+          "zindex": 10,
+          "icon": "phosphor regular star",
+          "vertical_centering": true,
+          "order": 7,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTsyy1",
+        "current_parent": "bTeKH4",
+        "default_name": "Button E",
+        "style": "Button_filled_light_primary_"
+      },
+      "bTtPk": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "name_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "value": "custom.event",
+                  "parameter_name": {
+                    "entries": {
+                      "0": "event"
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "GetParamFromUrl"
+              },
+              "1": "\n",
+              "2": {
+                "next": {
+                  "type": "Message",
+                  "name": "Slug",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "value": "custom.event",
+                  "parameter_name": {
+                    "entries": {
+                      "0": "event"
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "GetParamFromUrl",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+              },
+              "3": "\n",
+              "4": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "name_text",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "first_element",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "constraints": {
+                    "0": {
+                      "key": "Slug",
+                      "value": {
+                        "entries": {
+                          "0": {
+                            "properties": {
+                              "parameter_name": {
+                                "entries": {
+                                  "0": "event"
+                                },
+                                "type": "TextExpression"
+                              }
+                            },
+                            "type": "GetParamFromUrl"
+                          }
+                        },
+                        "type": "TextExpression"
+                      },
+                      "constraint_type": "equals"
+                    }
+                  },
+                  "type_to_find": "custom.event"
+                },
+                "type": "Search"
+              },
+              "5": ""
+            },
+            "type": "TextExpression"
+          },
+          "height": 36,
+          "left": 0,
+          "top": 0,
+          "width": 100,
+          "zindex": 11,
+          "order": 10,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "0px",
+          "single_height": false,
+          "min_height_css": "0px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Text",
+        "id": "bTovf0",
+        "default_name": "Text D",
+        "style": "Text_body_16_"
+      },
+      "bTxHd": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "UPDATE ALL TRIPS BEST MATCHES"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 4,
+          "top": 147,
+          "width": 150,
+          "zindex": 17,
+          "icon": "feather star",
+          "vertical_centering": true,
+          "order": 6,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTxHX",
+        "current_parent": "bTwYT1",
+        "default_name": "Button J",
+        "style": "Button_filled_light_primary_"
+      },
+      "bTxcV": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Update Signup Ref links"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 20,
+          "top": 20,
+          "width": 150,
+          "zindex": 10,
+          "icon": "phosphor regular star",
+          "vertical_centering": true,
+          "order": 9,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTxcQ",
+        "current_parent": "bTtPT",
+        "default_name": "Button K",
+        "style": "Button_filled_light_primary_"
+      },
+      "bTtdX0": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Push Pra"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 10,
+          "top": 10,
+          "width": 150,
+          "zindex": 10,
+          "icon": "phosphor regular star",
+          "vertical_centering": true,
+          "order": 8,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTtdV0",
+        "current_parent": "bTtPT",
+        "default_name": "Button G",
+        "style": "Button_filled_light_primary_"
+      }
+    },
+    "name": "Group F",
+    "style": "Group_transparent_"
+  },
+  "bTtQC": {
+    "properties": {
+      "height": 0,
+      "left": 0,
+      "top": 0,
+      "width": 0,
+      "zindex": 15,
+      "is_visible": false,
+      "vertical_centering": true,
+      "order": 4,
+      "row_gap": 8,
+      "use_gap": true,
+      "fit_width": false,
+      "fit_height": true,
+      "single_width": false,
+      "min_width_css": "40px",
+      "single_height": false,
+      "min_height_css": "40px",
+      "horiz_alignment": "flex-start",
+      "container_layout": "row",
+      "collapse_when_hidden": true
+    },
+    "type": "Group",
+    "id": "bTtPx",
+    "default_name": "Group G",
+    "elements": {
+      "bTtQs": {
+        "properties": {
+          "height": 0,
+          "left": 0,
+          "top": 25,
+          "width": 0,
+          "zindex": 17,
+          "vertical_centering": true,
+          "order": 1,
+          "row_gap": 16,
+          "use_gap": true,
+          "fit_width": false,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "40px",
+          "single_height": false,
+          "min_height_css": "40px",
+          "horiz_alignment": "flex-start",
+          "container_layout": "column",
+          "collapse_when_hidden": true
+        },
+        "type": "Group",
+        "id": "bTtQn",
+        "default_name": "Group J",
+        "elements": {
+          "bTtQt": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": "Theo's Address Testing Tool"
+                },
+                "type": "TextExpression"
+              },
+              "height": 36,
+              "left": 0,
+              "top": -25,
+              "width": 100,
+              "zindex": 15,
+              "font_size": 32,
+              "order": 1,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "type": "Text",
+            "id": "bTtQI",
+            "default_name": "Text E",
+            "style": "Text_body_16_"
+          },
+          "bTtQx": {
+            "properties": {
+              "height": 48,
+              "left": 0,
+              "top": -25,
+              "width": 250,
+              "zindex": 13,
+              "placeholder": {
+                "entries": {
+                  "0": "address"
+                },
+                "type": "TextExpression"
+              },
+              "vertical_centering": true,
+              "order": 2,
+              "fit_height": false,
+              "no_language": true,
+              "single_width": false,
+              "choices_style": "geographic_places",
+              "max_width_css": "420px",
+              "min_width_css": "250px",
+              "single_height": true,
+              "min_height_css": "48px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "type": "AutocompleteDropdown",
+            "id": "bTtPl",
+            "default_name": "SearchBox A",
+            "style": "AutocompleteDropdown_standard_search_"
+          },
+          "bTtQy": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "get_group_data",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "element_id": "bTtQb"
+                    },
+                    "type": "GetElement",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "height": 36,
+              "left": 0,
+              "top": -25,
+              "width": 100,
+              "zindex": 16,
+              "is_visible": false,
+              "order": 3,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "states": {
+              "0": {
+                "condition": {
+                  "next": {
+                    "next": {
+                      "type": "Message",
+                      "name": "is_not_empty",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "get_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTtPl"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "is_visible": true
+                },
+                "type": "State"
+              }
+            },
+            "type": "Text",
+            "id": "bTtQO",
+            "default_name": "Text F",
+            "style": "Text_body_16_"
+          },
+          "bTtRd": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": "Status: ",
+                  "1": {
+                    "next": {
+                      "next": {
+                        "properties": {
+                          "formatting_for_true": {
+                            "entries": {
+                              "0": "[color=#00ff00]Valid[/color]"
+                            },
+                            "type": "TextExpression"
+                          },
+                          "formatting_for_false": {
+                            "entries": {
+                              "0": "[color=#ff0000]Invalid[/color]"
+                            },
+                            "type": "TextExpression"
+                          }
+                        },
+                        "type": "Message",
+                        "name": "format_boolean",
+                        "is_slidable": true
+                      },
+                      "type": "Message",
+                      "name": "get_group_data",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "element_id": "bTtQh"
+                    },
+                    "type": "GetElement",
+                    "is_slidable": false
+                  },
+                  "2": ""
+                },
+                "type": "TextExpression"
+              },
+              "height": 36,
+              "left": 84.5,
+              "top": 147,
+              "width": 100,
+              "zindex": 16,
+              "is_visible": false,
+              "order": 4,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "states": {
+              "0": {
+                "condition": {
+                  "next": {
+                    "next": {
+                      "type": "Message",
+                      "name": "is_not_empty",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "get_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTtPl"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "is_visible": true
+                },
+                "type": "State"
+              }
+            },
+            "type": "Text",
+            "id": "bTtRX",
+            "default_name": "Text I",
+            "style": "Text_body_16_"
+          },
+          "bTvNe": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": "Intersection? ",
+                  "1": {
+                    "next": {
+                      "type": "Message",
+                      "name": "get_group_data",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "element_id": "bTvNT"
+                    },
+                    "type": "GetElement",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "height": 36,
+              "left": 0,
+              "top": 0,
+              "width": 100,
+              "zindex": 2,
+              "order": 5,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "type": "Text",
+            "id": "bTvNZ",
+            "current_parent": "bTtQn",
+            "default_name": "Text K",
+            "style": "Text_body_16_"
+          }
+        },
+        "style": "Group_transparent_"
+      },
+      "bTtRE": {
+        "properties": {
+          "height": 0,
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "zindex": 18,
+          "vertical_centering": true,
+          "order": 2,
+          "row_gap": 16,
+          "use_gap": true,
+          "fit_width": false,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "40px",
+          "single_height": false,
+          "min_height_css": "40px",
+          "horiz_alignment": "flex-start",
+          "container_layout": "column",
+          "collapse_when_hidden": true
+        },
+        "type": "Group",
+        "id": "bTtQz",
+        "default_name": "Group K",
+        "elements": {
+          "bTtRF": {
+            "properties": {
+              "height": 350,
+              "left": 0,
+              "top": 0,
+              "width": 280,
+              "zindex": 5,
+              "data_source": {
+                "next": {
+                  "properties": {
+                    "separator": {
+                      "entries": {
+                        "0": ","
+                      },
+                      "type": "TextExpression"
+                    }
+                  },
+                  "type": "Message",
+                  "name": "split_by",
+                  "is_slidable": true
+                },
+                "properties": {
+                  "arbitrary_text": {
+                    "entries": {
+                      "0": "locality,administrative_area_level_1,administrative_area_level_2,country,postal_code,neighborhood,route"
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "ArbitraryText"
+              },
+              "group_type": "text",
+              "order": 2,
+              "fit_width": false,
+              "fit_height": true,
+              "fixed_rows": false,
+              "single_width": false,
+              "min_width_css": "1px",
+              "single_height": false,
+              "min_height_css": "1px",
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "cell_min_height_css": "32px",
+              "collapse_when_hidden": true
+            },
+            "type": "RepeatingGroup",
+            "id": "bTtQV",
+            "current_parent": "bTtPx",
+            "default_name": "RepeatingGroup C",
+            "elements": {
+              "bTtRQ": {
+                "properties": {
+                  "text": {
+                    "entries": {
+                      "0": {
+                        "type": "ElementParent",
+                        "is_slidable": false
+                      }
+                    },
+                    "type": "TextExpression"
+                  },
+                  "height": 36,
+                  "left": 81.5,
+                  "top": 28,
+                  "width": 100,
+                  "zindex": 2,
+                  "order": 1,
+                  "fit_width": true,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "0px",
+                  "horiz_alignment": "flex-start",
+                  "collapse_when_hidden": true
+                },
+                "states": {
+                  "0": {
+                    "condition": {
+                      "next": {
+                        "args": {
+                          "next": {
+                            "type": "Message",
+                            "name": "get_group_data",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "element_id": "bTtQb"
+                          },
+                          "type": "GetElement",
+                          "is_slidable": false
+                        },
+                        "next": {
+                          "args": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "is_not_empty",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "get_data",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "element_id": "bTtPl"
+                            },
+                            "type": "GetElement",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "and_",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "equals",
+                        "is_slidable": false
+                      },
+                      "type": "ElementParent",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "font_color": "var(--color_destructive_default)"
+                    },
+                    "type": "State"
+                  }
+                },
+                "type": "Text",
+                "id": "bTtRL",
+                "default_name": "Text G",
+                "style": "Text_body_16_"
+              }
+            },
+            "name": "var - invalid types",
+            "style": "RepeatingGroup_transparent_"
+          },
+          "bTtRJ": {
+            "properties": {
+              "height": 280,
+              "left": 0,
+              "top": 0,
+              "width": 280,
+              "zindex": 2,
+              "data_source": {
+                "next": {
+                  "next": {
+                    "next": {
+                      "next": {
+                        "next": {
+                          "type": "Message",
+                          "name": "first_element",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "_api_c2_types",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "_api_c2_address_components",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "first_element",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "_api_c2_results",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "provider": "apiconnector2.bTIax1.bTtLJ0",
+                  "url_params_ENCODED_ADDRESS": {
+                    "entries": {
+                      "0": {
+                        "next": {
+                          "next": {
+                            "next": {
+                              "properties": {
+                                "formatting_type": "url_encode"
+                              },
+                              "type": "Message",
+                              "name": "format_text",
+                              "is_slidable": true
+                            },
+                            "type": "Message",
+                            "name": "formatted_address",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "get_data",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "element_id": "bTtPl"
+                        },
+                        "type": "GetElement",
+                        "is_slidable": false
+                      }
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "GetDataFromAPI"
+              },
+              "group_type": "text",
+              "vertical_centering": true,
+              "order": 3,
+              "fit_width": false,
+              "unique_id": {
+                "type": "TextExpression"
+              },
+              "fit_height": true,
+              "single_width": true,
+              "min_width_css": "1px",
+              "single_height": true,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "collapse_when_hidden": true
+            },
+            "type": "Group",
+            "id": "bTtQb",
+            "current_parent": "bTtPx",
+            "default_name": "Group H",
+            "name": "var - current address type",
+            "style": "Group_transparent_"
+          },
+          "bTtRK": {
+            "properties": {
+              "height": 280,
+              "left": 0,
+              "top": 0,
+              "width": 280,
+              "zindex": 2,
+              "data_source": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "next": {
+                        "type": "Message",
+                        "name": "get_list_data",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "element_id": "bTtQV"
+                      },
+                      "type": "GetElement",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "is_not_contained_by_list",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "get_group_data",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTtQb"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "group_type": "boolean",
+              "vertical_centering": true,
+              "order": 5,
+              "fit_width": false,
+              "unique_id": {
+                "type": "TextExpression"
+              },
+              "fit_height": true,
+              "single_width": true,
+              "min_width_css": "1px",
+              "single_height": true,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "collapse_when_hidden": true
+            },
+            "states": {
+              "0": {
+                "condition": {
+                  "next": {
+                    "type": "Message",
+                    "name": "get_group_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTvNT"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "data_source": true
+                },
+                "type": "State"
+              }
+            },
+            "type": "Group",
+            "id": "bTtQh",
+            "current_parent": "bTtPx",
+            "default_name": "Group I",
+            "name": "var - valid address?",
+            "style": "Group_transparent_"
+          },
+          "bTtRW": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": "Invalid Types"
+                },
+                "type": "TextExpression"
+              },
+              "height": 36,
+              "left": 0,
+              "top": 0,
+              "width": 100,
+              "zindex": 6,
+              "font_size": 32,
+              "order": 1,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "type": "Text",
+            "id": "bTtRR",
+            "default_name": "Text H",
+            "style": "Text_body_16_"
+          },
+          "bTvNY": {
+            "properties": {
+              "height": 280,
+              "left": 10,
+              "top": 10,
+              "width": 280,
+              "zindex": 2,
+              "data_source": {
+                "next": {
+                  "next": {
+                    "next": {
+                      "next": {
+                        "next": {
+                          "next": {
+                            "next": {
+                              "args": 0,
+                              "type": "Message",
+                              "name": "greater_than",
+                              "is_slidable": false
+                            },
+                            "type": "Message",
+                            "name": "count",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "constraints": {
+                              "0": {
+                                "key": "_advanced_search_constraint",
+                                "value": {
+                                  "next": {
+                                    "args": "intersection",
+                                    "type": "Message",
+                                    "name": "equals",
+                                    "is_slidable": false
+                                  },
+                                  "type": "InjectedValue",
+                                  "is_slidable": false
+                                },
+                                "constraint_type": {
+                                  "type": "Empty"
+                                }
+                              }
+                            }
+                          },
+                          "type": "Message",
+                          "name": "filtered",
+                          "is_slidable": true
+                        },
+                        "type": "Message",
+                        "name": "_api_c2_types",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "_api_c2_address_components",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "first_element",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "_api_c2_results",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "provider": "apiconnector2.bTIax1.bTtLJ0",
+                  "url_params_ENCODED_ADDRESS": {
+                    "entries": {
+                      "0": {
+                        "next": {
+                          "next": {
+                            "next": {
+                              "properties": {
+                                "formatting_type": "url_encode"
+                              },
+                              "type": "Message",
+                              "name": "format_text",
+                              "is_slidable": true
+                            },
+                            "type": "Message",
+                            "name": "formatted_address",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "get_data",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "element_id": "bTtPl"
+                        },
+                        "type": "GetElement",
+                        "is_slidable": false
+                      }
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "GetDataFromAPI"
+              },
+              "group_type": "boolean",
+              "vertical_centering": true,
+              "order": 4,
+              "fit_width": false,
+              "unique_id": {
+                "type": "TextExpression"
+              },
+              "fit_height": true,
+              "single_width": true,
+              "min_width_css": "1px",
+              "single_height": true,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "collapse_when_hidden": true
+            },
+            "type": "Group",
+            "id": "bTvNT",
+            "current_parent": "bTtQz",
+            "default_name": "Group L",
+            "name": "var - intersection type?",
+            "style": "Group_transparent_"
+          }
+        },
+        "style": "Group_transparent_"
+      }
+    },
+    "name": "Theo Address Testing",
+    "style": "Group_transparent_"
+  },
+  "bUCls": {
+    "properties": {
+      "height": 0,
+      "left": 0,
+      "top": 0,
+      "width": 0,
+      "zindex": 26,
+      "is_visible": true,
+      "vertical_centering": true,
+      "order": 8,
+      "fit_width": false,
+      "fit_height": true,
+      "single_width": false,
+      "min_width_css": "40px",
+      "single_height": false,
+      "min_height_css": "40px",
+      "horiz_alignment": "flex-start",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "Group",
+    "id": "bUCln",
+    "default_name": "Group O",
+    "elements": {
+      "bUClt": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": {
+                "next": {
+                  "properties": {
+                    "formatting_type": "url_encode"
+                  },
+                  "type": "Message",
+                  "name": "format_text",
+                  "is_slidable": true
+                },
+                "properties": {
+                  "arbitrary_text": {
+                    "entries": {
+                      "0": "https://crewz.co/version-test/?page=register&stateofreg=noreg"
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "ArbitraryText"
+              },
+              "1": ""
+            },
+            "type": "TextExpression"
+          },
+          "height": 36,
+          "left": 0,
+          "top": 0,
+          "width": 100,
+          "zindex": 2,
+          "order": 1,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "0px",
+          "single_height": false,
+          "min_height_css": "0px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Text",
+        "id": "bUBwX",
+        "current_parent": "bTzuD",
+        "default_name": "Text L",
+        "style": "Text_body_16_"
+      },
+      "bUClx": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Google Login"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 0,
+          "top": 0,
+          "width": 150,
+          "zindex": 24,
+          "icon": "material outlined star_border",
+          "vertical_centering": true,
+          "order": 3,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTztY",
+        "default_name": "Button M",
+        "style": "Button_filled_light_primary_"
+      },
+      "bUCly": {
+        "properties": {
+          "height": 350,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 25,
+          "group_type": "api.apiconnector2.bTwMH0.bTzsp.items",
+          "order": 4,
+          "fit_width": false,
+          "fit_height": true,
+          "fixed_rows": false,
+          "single_width": false,
+          "min_width_css": "140px",
+          "single_height": false,
+          "horiz_alignment": "flex-start",
+          "container_layout": "column",
+          "cell_min_height_css": "56px",
+          "collapse_when_hidden": true
+        },
+        "type": "RepeatingGroup",
+        "id": "bTzuD",
+        "default_name": "RepeatingGroup D",
+        "elements": {
+          "bTzuO": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": "Calendar Event: ",
+                  "1": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_summary",
+                      "is_slidable": false
+                    },
+                    "type": "ElementParent",
+                    "is_slidable": false
+                  },
+                  "2": ", ",
+                  "3": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_description",
+                      "is_slidable": false
+                    },
+                    "type": "ElementParent",
+                    "is_slidable": false
+                  },
+                  "4": ", ",
+                  "5": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_start.dateTime",
+                      "is_slidable": false
+                    },
+                    "type": "ElementParent",
+                    "is_slidable": false
+                  },
+                  "6": " - ",
+                  "7": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_end.dateTime",
+                      "is_slidable": false
+                    },
+                    "type": "ElementParent",
+                    "is_slidable": false
+                  },
+                  "8": ", ",
+                  "9": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_hangoutLink",
+                      "is_slidable": false
+                    },
+                    "type": "ElementParent",
+                    "is_slidable": false
+                  },
+                  "10": ""
+                },
+                "type": "TextExpression"
+              },
+              "height": 36,
+              "left": 131.5,
+              "top": 23,
+              "width": 100,
+              "zindex": 2,
+              "order": 1,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "0px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "type": "Text",
+            "id": "bTzuJ",
+            "default_name": "Text J",
+            "style": "Text_body_16_"
+          }
+        },
+        "style": "RepeatingGroup_transparent_"
+      },
+      "bUClz": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Calendar Events"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 0,
+          "top": 0,
+          "width": 150,
+          "zindex": 24,
+          "icon": "material outlined star_border",
+          "vertical_centering": true,
+          "order": 5,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTztr",
+        "current_parent": "bTeKH4",
+        "default_name": "Button N",
+        "style": "Button_filled_light_primary_"
+      },
+      "bUCmD": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "DELETE ALL TRIPS AND CALENDAR TEST USERS"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 0,
+          "top": 0,
+          "width": 150,
+          "zindex": 10,
+          "icon": "phosphor regular star",
+          "vertical_centering": true,
+          "order": 6,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTsqV",
+        "current_parent": "bTeKH4",
+        "default_name": "Button D",
+        "style": "Button_filled_light_primary_"
+      },
+      "bUCmE": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Public settings to every trip"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 0,
+          "top": 0,
+          "width": 150,
+          "zindex": 10,
+          "icon": "phosphor regular star",
+          "vertical_centering": true,
+          "order": 7,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bUARN",
+        "current_parent": "bTeKH4",
+        "default_name": "Button O",
+        "style": "Button_filled_light_primary_"
+      },
+      "bUCmF": {
+        "properties": {
+          "height": 0,
+          "width": 0,
+          "zindex": 23,
+          "is_visible": false,
+          "vertical_centering": true,
+          "order": 2,
+          "fit_width": false,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "40px",
+          "single_height": false,
+          "min_height_css": "40px",
+          "horiz_alignment": "flex-start",
+          "container_layout": "column",
+          "collapse_when_hidden": true
+        },
+        "type": "Group",
+        "id": "bTztL",
+        "default_name": "Group N",
+        "elements": {
+          "bTztR": {
+            "properties": {
+              "height": 200,
+              "left": 0,
+              "top": -44,
+              "width": 200,
+              "zindex": 20,
+              "floating_reference": "top",
+              "custom_id": "bTxun",
+              "order": 1,
+              "max_width": 100,
+              "min_width": 0,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "0px",
+              "single_height": false,
+              "min_height_css": "120px",
+              "horiz_alignment": "flex-start",
+              "floating_reference_horizontal": "none",
+              "floating_reference_horizontal_resp": "left"
+            },
+            "type": "CustomElement",
+            "id": "bTxvT",
+            "default_name": "[Logic] Uni/Work Email Verifier A"
+          },
+          "bTztS": {
+            "properties": {
+              "height": 48,
+              "left": 0,
+              "top": -44,
+              "width": 250,
+              "zindex": 21,
+              "content": {
+                "entries": {
+                  "0": "shon@student.eit.edu.au"
+                },
+                "type": "TextExpression"
+              },
+              "content_format": "email",
+              "vertical_centering": true,
+              "order": 2,
+              "fit_height": false,
+              "single_width": true,
+              "min_width_css": "250px",
+              "single_height": true,
+              "min_height_css": "48px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "type": "Input",
+            "id": "bTxvZ",
+            "default_name": "Input A",
+            "name": "Input Check uni",
+            "style": "Input_standard_input_"
+          },
+          "bTztT": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": "Check uni"
+                },
+                "type": "TextExpression"
+              },
+              "height": 44,
+              "left": 0,
+              "top": -44,
+              "width": 150,
+              "zindex": 22,
+              "icon": "phosphor regular star",
+              "vertical_centering": true,
+              "order": 3,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "60px",
+              "single_height": false,
+              "min_height_css": "44px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "type": "Button",
+            "id": "bTxvf",
+            "default_name": "Button H",
+            "style": "Button_filled_light_primary_"
+          },
+          "bTztX": {
+            "properties": {
+              "text": {
+                "entries": {
+                  "0": "Check Work"
+                },
+                "type": "TextExpression"
+              },
+              "height": 44,
+              "left": 0,
+              "top": -44,
+              "width": 150,
+              "zindex": 22,
+              "icon": "phosphor regular star",
+              "vertical_centering": true,
+              "order": 4,
+              "fit_width": true,
+              "fit_height": true,
+              "single_width": false,
+              "min_width_css": "60px",
+              "single_height": false,
+              "min_height_css": "44px",
+              "horiz_alignment": "flex-start",
+              "collapse_when_hidden": true
+            },
+            "type": "Button",
+            "id": "bTxwf",
+            "current_parent": "bTeKH4",
+            "default_name": "Button L",
+            "style": "Button_filled_light_primary_"
+          }
+        },
+        "style": "Group_transparent_"
+      }
+    },
+    "style": "Group_transparent_"
+  },
+  "bUCnB": {
+    "properties": {
+      "height": 250,
+      "left": 152,
+      "top": 428,
+      "width": 320,
+      "zindex": 30,
+      "vertical_centering": true,
+      "background_style": "none",
+      "opacity": 0,
+      "fit_height": true,
+      "single_width": true,
+      "min_width_css": "1px",
+      "single_height": true,
+      "min_height_css": "1px",
+      "horiz_alignment": "flex-start",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "FloatingGroup",
+    "id": "bUCmz",
+    "default_name": "FloatingGroup A",
+    "elements": {
+      "bUCnF": {
+        "properties": {
+          "height": 200,
+          "left": 0,
+          "top": 0,
+          "width": 200,
+          "zindex": 29,
+          "floating_reference": "top",
+          "custom_id": "bUClP",
+          "order": 1,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": true,
+          "single_width": true,
+          "min_width_css": "0px",
+          "single_height": true,
+          "min_height_css": "1px",
+          "horiz_alignment": "flex-start",
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "type": "CustomElement",
+        "id": "bUCmt",
+        "default_name": "[Logic] Uber Deeplink A"
+      }
+    },
+    "name": "vars",
+    "style": "FloatingGroup_shadow_"
+  },
+  "bUCnZ": {
+    "properties": {
+      "height": 0,
+      "left": 0,
+      "top": 0,
+      "width": 0,
+      "zindex": 31,
+      "is_visible": false,
+      "vertical_centering": true,
+      "order": 9,
+      "row_gap": 16,
+      "use_gap": true,
+      "fit_width": false,
+      "fit_height": true,
+      "single_width": false,
+      "min_width_css": "40px",
+      "single_height": false,
+      "min_height_css": "40px",
+      "horiz_alignment": "flex-start",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "Group",
+    "id": "bUCnX",
+    "default_name": "Group P",
+    "elements": {
+      "bUCnd": {
+        "properties": {
+          "height": 48,
+          "left": 0,
+          "top": 0,
+          "width": 250,
+          "zindex": 27,
+          "mandatory": true,
+          "placeholder": {
+            "entries": {
+              "0": "Origin"
+            },
+            "type": "TextExpression"
+          },
+          "vertical_centering": true,
+          "order": 1,
+          "disabled": false,
+          "fit_height": false,
+          "no_language": true,
+          "single_width": true,
+          "choices_style": "geographic_places",
+          "min_width_css": "250px",
+          "single_height": true,
+          "min_height_css": "48px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "AutocompleteDropdown",
+        "id": "bUCmJ",
+        "default_name": "SearchBox B",
+        "style": "AutocompleteDropdown_standard_search_"
+      },
+      "bUCne": {
+        "properties": {
+          "height": 48,
+          "left": 0,
+          "top": 0,
+          "width": 250,
+          "zindex": 27,
+          "mandatory": true,
+          "placeholder": {
+            "entries": {
+              "0": "Destination"
+            },
+            "type": "TextExpression"
+          },
+          "vertical_centering": true,
+          "order": 4,
+          "fit_height": false,
+          "no_language": true,
+          "single_width": true,
+          "choices_style": "geographic_places",
+          "min_width_css": "250px",
+          "single_height": true,
+          "min_height_css": "48px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "AutocompleteDropdown",
+        "id": "bUCmP",
+        "current_parent": "bTeKH4",
+        "default_name": "SearchBox C",
+        "style": "AutocompleteDropdown_standard_search_"
+      },
+      "bUCnf": {
+        "properties": {
+          "height": 48,
+          "left": 0,
+          "top": 0,
+          "width": 250,
+          "zindex": 27,
+          "placeholder": {
+            "entries": {
+              "0": "Drop off 1 (optional)"
+            },
+            "type": "TextExpression"
+          },
+          "vertical_centering": true,
+          "order": 2,
+          "fit_height": false,
+          "no_language": true,
+          "single_width": true,
+          "choices_style": "geographic_places",
+          "min_width_css": "250px",
+          "single_height": true,
+          "min_height_css": "48px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "states": {
+          "0": {
+            "condition": {
+              "next": {
+                "next": {
+                  "type": "Message",
+                  "name": "is_not_empty",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "get_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bUCmb"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            },
+            "properties": {
+              "mandatory": true
+            },
+            "type": "State"
+          }
+        },
+        "type": "AutocompleteDropdown",
+        "id": "bUCmV",
+        "current_parent": "bTeKH4",
+        "default_name": "SearchBox D",
+        "style": "AutocompleteDropdown_standard_search_"
+      },
+      "bUCnj": {
+        "properties": {
+          "height": 48,
+          "left": 0,
+          "top": 0,
+          "width": 250,
+          "zindex": 27,
+          "placeholder": {
+            "entries": {
+              "0": "Drop off 2 (optional)"
+            },
+            "type": "TextExpression"
+          },
+          "vertical_centering": true,
+          "order": 3,
+          "fit_height": false,
+          "no_language": true,
+          "single_width": true,
+          "choices_style": "geographic_places",
+          "min_width_css": "250px",
+          "single_height": true,
+          "min_height_css": "48px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "AutocompleteDropdown",
+        "id": "bUCmb",
+        "current_parent": "bTeKH4",
+        "default_name": "SearchBox E",
+        "style": "AutocompleteDropdown_standard_search_"
+      },
+      "bUCnk": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Uber Deep Link"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 0,
+          "top": 0,
+          "width": 150,
+          "zindex": 28,
+          "icon": "material outlined star_border",
+          "vertical_centering": true,
+          "order": 5,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bUCmh",
+        "default_name": "Button P",
+        "style": "Button_filled_light_primary_"
+      }
+    },
+    "name": "Uber Test",
+    "style": "Group_transparent_"
+  },
+  "bUCqB": {
+    "properties": {
+      "height": 200,
+      "left": 194,
+      "top": 399,
+      "width": 200,
+      "zindex": 32,
+      "floating_reference": "top",
+      "custom_id": "bUCot",
+      "is_visible": false,
+      "order": 10,
+      "max_width": 100,
+      "min_width": 0,
+      "fit_height": false,
+      "single_width": false,
+      "min_width_css": "0px",
+      "single_height": false,
+      "min_height_css": "120px",
+      "horiz_alignment": "flex-start",
+      "collapse_when_hidden": true,
+      "floating_reference_horizontal": "none",
+      "floating_reference_horizontal_resp": "left"
+    },
+    "type": "CustomElement",
+    "id": "bUCpz",
+    "default_name": "[Component] EventBrite A"
+  },
+  "bTovB0": {
+    "properties": {
+      "height": 0,
+      "left": 0,
+      "top": 0,
+      "width": 0,
+      "zindex": 9,
+      "is_visible": false,
+      "vertical_centering": true,
+      "order": 2,
+      "fit_width": false,
+      "fit_height": true,
+      "single_width": false,
+      "min_width_css": "40px",
+      "single_height": false,
+      "min_height_css": "40px",
+      "horiz_alignment": "flex-start",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "Group",
+    "id": "bTouz0",
+    "default_name": "Group E",
+    "elements": {
+      "bTovF0": {
+        "properties": {
+          "height": 280,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 7,
+          "data_source": {
+            "next": {
+              "type": "Message",
+              "name": "first_element",
+              "is_slidable": false
+            },
+            "properties": {
+              "constraints": {
+                "0": {
+                  "key": "_id",
+                  "value": "1753129490322x652528820894040000",
+                  "constraint_type": {
+                    "type": "Empty"
+                  }
+                }
+              },
+              "type_to_find": "custom.event"
+            },
+            "type": "Search"
+          },
+          "group_type": "custom.event",
+          "vertical_centering": true,
+          "order": 1,
+          "fit_width": false,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "40px",
+          "single_height": false,
+          "min_height_css": "40px",
+          "horiz_alignment": "flex-start",
+          "container_layout": "column",
+          "collapse_when_hidden": true
+        },
+        "type": "Group",
+        "id": "bTooK0",
+        "default_name": "Group A",
+        "name": "var - event",
+        "style": "Group_transparent_"
+      },
+      "bTovG0": {
+        "properties": {
+          "height": 30,
+          "left": 0,
+          "top": 0,
+          "width": 100,
+          "zindex": 3,
+          "AAQ": {
+            "entries": {
+              "0": "tripSorter_A"
+            },
+            "type": "TextExpression"
+          },
+          "AAR": true,
+          "AAS": true,
+          "AAT": "text",
+          "AAU": false,
+          "order": 2,
+          "collapse_when_hidden": true
+        },
+        "type": "1488796042609x768734193128308700-AAP",
+        "id": "bTonN0",
+        "default_name": "JavascripttoBubble A"
+      },
+      "bTovH0": {
+        "properties": {
+          "height": 30,
+          "left": 0,
+          "top": 0,
+          "width": 100,
+          "zindex": 3,
+          "AAQ": {
+            "entries": {
+              "0": "tripSorter_B"
+            },
+            "type": "TextExpression"
+          },
+          "AAR": true,
+          "AAS": true,
+          "AAT": "text",
+          "AAU": false,
+          "order": 3,
+          "collapse_when_hidden": true
+        },
+        "type": "1488796042609x768734193128308700-AAP",
+        "id": "bTooc0",
+        "current_parent": "bTeKH4",
+        "default_name": "JavascripttoBubble B"
+      },
+      "bTovL0": {
+        "properties": {
+          "height": 150,
+          "left": 0,
+          "top": 0,
+          "width": 280,
+          "zindex": 2,
+          "html": {
+            "entries": {
+              "0": "<script>\n(function() {\n  console.log(\"[TripSorter] Starting universal script...\");\n\n  // Sort trips and send to Bubble\n  function sortAndSend(trips, target) {\n    if (!Array.isArray(trips)) {\n      console.error(\"[TripSorter] Input is not an array for target:\", target);\n      return;\n    }\n\n    // Sort by detour\n    trips.sort((a, b) => a.detour - b.detour);\n\n    // Create output string: ID|Detour\n    const output = trips.map(t => `${t.id}|${t.detour.toFixed(2)}`).join(\",\");\n    console.log(`[TripSorter] Output for ${target}:`, output);\n\n    // Send to correct JS2Bubble\n    if (target === \"A\" && typeof bubble_fn_tripSorter_A === \"function\") {\n      bubble_fn_tripSorter_A(output);\n    } else if (target === \"B\" && typeof bubble_fn_tripSorter_B === \"function\") {\n      bubble_fn_tripSorter_B(output);\n    } else {\n      console.warn(`[TripSorter] JS2Bubble for ${target} not ready!`);\n    }\n  }\n\n  // Expose functions globally\n  window.sendTripsToSorterA = function(trips) {\n    sortAndSend(trips, \"A\");\n  };\n  window.sendTripsToSorterB = function(trips) {\n    sortAndSend(trips, \"B\");\n  };\n\n  console.log(\"[TripSorter] Universal script initialized.\");\n})();\n</script>"
+            },
+            "type": "TextExpression"
+          },
+          "vertical_centering": true,
+          "order": 4,
+          "fit_height": true,
+          "single_width": true,
+          "min_width_css": "280px",
+          "single_height": true,
+          "min_height_css": "1px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "HTML",
+        "id": "bTonH0",
+        "default_name": "HTML A",
+        "style": "HTML_default_"
+      },
+      "bTovM0": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Trigger"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 0,
+          "top": 0,
+          "width": 150,
+          "zindex": 4,
+          "icon": "phosphor regular star",
+          "vertical_centering": true,
+          "order": 5,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTonT0",
+        "default_name": "Button A",
+        "style": "Button_filled_light_primary_"
+      },
+      "bTovN0": {
+        "properties": {
+          "height": 0,
+          "left": 0,
+          "top": 0,
+          "width": 0,
+          "zindex": 8,
+          "vertical_centering": true,
+          "order": 6,
+          "fit_width": false,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "40px",
+          "single_height": false,
+          "min_height_css": "40px",
+          "horiz_alignment": "flex-start",
+          "container_layout": "row",
+          "collapse_when_hidden": true
+        },
+        "type": "Group",
+        "id": "bTooi0",
+        "default_name": "Group C",
+        "elements": {
+          "bTooo0": {
+            "properties": {
+              "height": 350,
+              "left": 0,
+              "top": -145,
+              "width": 280,
+              "zindex": 5,
+              "data_source": {
+                "next": {
+                  "next": {
+                    "properties": {
+                      "separator": {
+                        "entries": {
+                          "0": ","
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "Message",
+                    "name": "split_by",
+                    "is_slidable": true
+                  },
+                  "type": "Message",
+                  "name": "get_AAV",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTonN0"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "group_type": "text",
+              "order": 1,
+              "fit_width": true,
+              "fit_height": true,
+              "fixed_rows": false,
+              "single_width": false,
+              "min_width_css": "140px",
+              "single_height": false,
+              "min_height_css": "232px",
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "cell_min_height_css": "56px",
+              "collapse_when_hidden": true
+            },
+            "type": "RepeatingGroup",
+            "id": "bTonh0",
+            "default_name": "RepeatingGroup A",
+            "elements": {
+              "bTons0": {
+                "properties": {
+                  "text": {
+                    "entries": {
+                      "0": "Detour: ",
+                      "1": {
+                        "next": {
+                          "next": {
+                            "type": "Message",
+                            "name": "last_element",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "separator": {
+                              "entries": {
+                                "0": "|"
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "Message",
+                          "name": "split_by",
+                          "is_slidable": true
+                        },
+                        "type": "ElementParent",
+                        "is_slidable": false
+                      }
+                    },
+                    "type": "TextExpression"
+                  },
+                  "height": 36,
+                  "left": 73.5,
+                  "top": 54.5,
+                  "width": 100,
+                  "zindex": 2,
+                  "order": 2,
+                  "fit_width": true,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "0px",
+                  "horiz_alignment": "flex-start",
+                  "collapse_when_hidden": true
+                },
+                "type": "Text",
+                "id": "bTonn0",
+                "default_name": "Text A",
+                "style": "Text_body_16_"
+              },
+              "bTooV0": {
+                "properties": {
+                  "height": 280,
+                  "left": 0,
+                  "top": 0,
+                  "width": 280,
+                  "zindex": 3,
+                  "data_source": {
+                    "next": {
+                      "type": "Message",
+                      "name": "first_element",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "constraints": {
+                        "0": {
+                          "key": "_id",
+                          "value": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "first_element",
+                                "is_slidable": false
+                              },
+                              "properties": {
+                                "separator": {
+                                  "entries": {
+                                    "0": "|"
+                                  },
+                                  "type": "TextExpression"
+                                }
+                              },
+                              "type": "Message",
+                              "name": "split_by",
+                              "is_slidable": true
+                            },
+                            "type": "ElementParent",
+                            "is_slidable": false
+                          },
+                          "constraint_type": {
+                            "type": "Empty"
+                          }
+                        }
+                      },
+                      "type_to_find": "custom.participation_to_an_event"
+                    },
+                    "type": "Search"
+                  },
+                  "group_type": "custom.participation_to_an_event",
+                  "vertical_centering": true,
+                  "order": 1,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "40px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bTooQ0",
+                "default_name": "Group B",
+                "elements": {
+                  "bToob0": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "name_text",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "owner_user",
+                              "is_slidable": false
+                            },
+                            "type": "ElementParent",
+                            "is_slidable": false
+                          },
+                          "1": "\n",
+                          "2": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "display",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "riding_pref_option_riding_preference",
+                              "is_slidable": false
+                            },
+                            "type": "ElementParent",
+                            "is_slidable": false
+                          },
+                          "3": ""
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 36,
+                      "left": 99.5,
+                      "top": 15.6015625,
+                      "width": 100,
+                      "zindex": 2,
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTooW0",
+                    "default_name": "Text C",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              }
+            },
+            "style": "RepeatingGroup_transparent_"
+          },
+          "bTopA0": {
+            "properties": {
+              "height": 350,
+              "left": 0,
+              "top": 0,
+              "width": 280,
+              "zindex": 5,
+              "data_source": {
+                "next": {
+                  "next": {
+                    "properties": {
+                      "separator": {
+                        "entries": {
+                          "0": ","
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "Message",
+                    "name": "split_by",
+                    "is_slidable": true
+                  },
+                  "type": "Message",
+                  "name": "get_AAV",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTooc0"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "group_type": "text",
+              "order": 2,
+              "fit_width": true,
+              "fit_height": true,
+              "fixed_rows": false,
+              "single_width": false,
+              "min_width_css": "140px",
+              "single_height": false,
+              "min_height_css": "232px",
+              "horiz_alignment": "flex-start",
+              "container_layout": "column",
+              "cell_min_height_css": "56px",
+              "collapse_when_hidden": true
+            },
+            "type": "RepeatingGroup",
+            "id": "bToop0",
+            "current_parent": "bTooi0",
+            "default_name": "RepeatingGroup B",
+            "elements": {
+              "bTons0": {
+                "properties": {
+                  "text": {
+                    "entries": {
+                      "0": "Detour: ",
+                      "1": {
+                        "next": {
+                          "next": {
+                            "type": "Message",
+                            "name": "last_element",
+                            "is_slidable": false
+                          },
+                          "properties": {
+                            "separator": {
+                              "entries": {
+                                "0": "|"
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "Message",
+                          "name": "split_by",
+                          "is_slidable": true
+                        },
+                        "type": "ElementParent",
+                        "is_slidable": false
+                      }
+                    },
+                    "type": "TextExpression"
+                  },
+                  "height": 36,
+                  "left": 73.5,
+                  "top": 54.5,
+                  "width": 100,
+                  "zindex": 2,
+                  "order": 2,
+                  "fit_width": true,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "0px",
+                  "single_height": false,
+                  "min_height_css": "0px",
+                  "horiz_alignment": "flex-start",
+                  "collapse_when_hidden": true
+                },
+                "type": "Text",
+                "id": "bToou0",
+                "default_name": "Text B",
+                "style": "Text_body_16_"
+              },
+              "bTooV0": {
+                "properties": {
+                  "height": 280,
+                  "left": 0,
+                  "top": 0,
+                  "width": 280,
+                  "zindex": 3,
+                  "data_source": {
+                    "next": {
+                      "type": "Message",
+                      "name": "first_element",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "constraints": {
+                        "0": {
+                          "key": "_id",
+                          "value": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "first_element",
+                                "is_slidable": false
+                              },
+                              "properties": {
+                                "separator": {
+                                  "entries": {
+                                    "0": "|"
+                                  },
+                                  "type": "TextExpression"
+                                }
+                              },
+                              "type": "Message",
+                              "name": "split_by",
+                              "is_slidable": true
+                            },
+                            "type": "ElementParent",
+                            "is_slidable": false
+                          },
+                          "constraint_type": {
+                            "type": "Empty"
+                          }
+                        }
+                      },
+                      "type_to_find": "custom.participation_to_an_event"
+                    },
+                    "type": "Search"
+                  },
+                  "group_type": "custom.participation_to_an_event",
+                  "vertical_centering": true,
+                  "order": 1,
+                  "fit_width": false,
+                  "fit_height": true,
+                  "single_width": false,
+                  "min_width_css": "40px",
+                  "single_height": false,
+                  "min_height_css": "40px",
+                  "horiz_alignment": "flex-start",
+                  "container_layout": "column",
+                  "collapse_when_hidden": true
+                },
+                "type": "Group",
+                "id": "bToov0",
+                "default_name": "Group D",
+                "elements": {
+                  "bToob0": {
+                    "properties": {
+                      "text": {
+                        "entries": {
+                          "0": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "name_text",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "owner_user",
+                              "is_slidable": false
+                            },
+                            "type": "ElementParent",
+                            "is_slidable": false
+                          },
+                          "1": "\n",
+                          "2": {
+                            "next": {
+                              "next": {
+                                "type": "Message",
+                                "name": "display",
+                                "is_slidable": false
+                              },
+                              "type": "Message",
+                              "name": "riding_pref_option_riding_preference",
+                              "is_slidable": false
+                            },
+                            "type": "ElementParent",
+                            "is_slidable": false
+                          },
+                          "3": ""
+                        },
+                        "type": "TextExpression"
+                      },
+                      "height": 36,
+                      "left": 99.5,
+                      "top": 15.6015625,
+                      "width": 100,
+                      "zindex": 2,
+                      "order": 1,
+                      "fit_width": true,
+                      "fit_height": true,
+                      "single_width": false,
+                      "min_width_css": "0px",
+                      "single_height": false,
+                      "min_height_css": "0px",
+                      "horiz_alignment": "flex-start",
+                      "collapse_when_hidden": true
+                    },
+                    "type": "Text",
+                    "id": "bTooz0",
+                    "default_name": "Text B",
+                    "style": "Text_body_16_"
+                  }
+                },
+                "style": "Group_transparent_"
+              }
+            },
+            "style": "RepeatingGroup_transparent_"
+          }
+        },
+        "style": "Group_transparent_"
+      }
+    },
+    "name": "Detour Time Best Matches Sorting",
+    "style": "Group_transparent_"
+  },
+  "bTwNN0": {
+    "properties": {
+      "height": 200,
+      "left": 101.5,
+      "top": 316,
+      "width": 200,
+      "zindex": 16,
+      "floating_reference": "top",
+      "custom_id": "bTwJd0",
+      "is_visible": false,
+      "order": 5,
+      "max_width": 100,
+      "min_width": 0,
+      "fit_height": true,
+      "param_bTmaV0": {
+        "entries": {
+          "0": "https://crewz.co/version-test/s_test"
+        },
+        "type": "TextExpression"
+      },
+      "single_width": false,
+      "min_width_css": "0px",
+      "single_height": false,
+      "min_height_css": "120px",
+      "horiz_alignment": "flex-start",
+      "collapse_when_hidden": true,
+      "floating_reference_horizontal": "none",
+      "floating_reference_horizontal_resp": "left"
+    },
+    "type": "CustomElement",
+    "id": "bTwNI0",
+    "default_name": "[Logic] Google Login A"
+  },
+  "bTwYS1": {
+    "properties": {
+      "height": 200,
+      "left": 0,
+      "top": 0,
+      "width": 200,
+      "zindex": 18,
+      "floating_reference": "top",
+      "custom_id": "bTkYf1",
+      "is_visible": false,
+      "order": 7,
+      "max_width": 100,
+      "min_width": 0,
+      "fit_height": true,
+      "param_bTkWr1": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "current_user_trip_custom_participation_to_an_event",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTwYT1"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "param_bTkWs1": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "linked_carpool_custom_participation_to_an_event",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTwYT1"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "single_width": false,
+      "min_width_css": "0px",
+      "single_height": false,
+      "min_height_css": "0px",
+      "horiz_alignment": "flex-start",
+      "collapse_when_hidden": true,
+      "floating_reference_horizontal": "none",
+      "floating_reference_horizontal_resp": "left"
+    },
+    "type": "CustomElement",
+    "id": "bTwYN1",
+    "default_name": "[Logic] Calculate Trip Times A"
+  },
+  "bTwYY1": {
+    "properties": {
+      "height": 280,
+      "left": 0,
+      "top": 0,
+      "width": 280,
+      "zindex": 19,
+      "data_source": {
+        "next": {
+          "type": "Message",
+          "name": "first_element"
+        },
+        "properties": {
+          "constraints": {
+            "0": {
+              "key": "_id",
+              "value": "1761079463882x400069340932536640",
+              "constraint_type": {
+                "type": "Empty"
+              }
+            }
+          },
+          "type_to_find": "custom.offers_for_participation"
+        },
+        "type": "Search"
+      },
+      "group_type": "custom.offers_for_participation",
+      "is_visible": false,
+      "vertical_centering": true,
+      "order": 6,
+      "fit_width": false,
+      "fit_height": true,
+      "single_width": false,
+      "min_width_css": "40px",
+      "single_height": false,
+      "min_height_css": "40px",
+      "horiz_alignment": "flex-start",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "Group",
+    "id": "bTwYT1",
+    "default_name": "Group M",
+    "elements": {
+      "bTwxa0": {
+        "properties": {
+          "text": {
+            "entries": {
+              "0": "Login Google"
+            },
+            "type": "TextExpression"
+          },
+          "height": 44,
+          "left": 143.5,
+          "top": 344,
+          "width": 150,
+          "zindex": 17,
+          "icon": "feather star",
+          "vertical_centering": true,
+          "order": 2,
+          "fit_width": true,
+          "fit_height": true,
+          "single_width": false,
+          "min_width_css": "60px",
+          "single_height": false,
+          "min_height_css": "44px",
+          "horiz_alignment": "flex-start",
+          "collapse_when_hidden": true
+        },
+        "type": "Button",
+        "id": "bTwXz1",
+        "current_parent": "bTeKH4",
+        "default_name": "Button I",
+        "style": "Button_filled_light_primary_"
+      }
+    },
+    "name": "var - offer",
+    "style": "Group_transparent_"
+  },
+  "bUEWA0": {
+    "properties": {
+      "text": {
+        "entries": {
+          "0": "Time zone Event"
+        },
+        "type": "TextExpression"
+      },
+      "height": 44,
+      "left": 0,
+      "top": 0,
+      "width": 150,
+      "zindex": 28,
+      "icon": "material outlined star_border",
+      "vertical_centering": true,
+      "order": 11,
+      "fit_width": true,
+      "fit_height": true,
+      "single_width": false,
+      "min_width_css": "60px",
+      "single_height": false,
+      "min_height_css": "44px",
+      "horiz_alignment": "flex-start",
+      "collapse_when_hidden": true
+    },
+    "type": "Button",
+    "id": "bUEVv0",
+    "current_parent": "bTeKH4",
+    "default_name": "Button Q",
+    "style": "Button_filled_light_primary_"
+  },
+  "bUEWR0": {
+    "properties": {
+      "text": {
+        "entries": {
+          "0": "Time zone Trip"
+        },
+        "type": "TextExpression"
+      },
+      "height": 44,
+      "left": 10,
+      "top": 10,
+      "width": 150,
+      "zindex": 28,
+      "icon": "material outlined star_border",
+      "vertical_centering": true,
+      "order": 12,
+      "fit_width": true,
+      "fit_height": true,
+      "single_width": false,
+      "min_width_css": "60px",
+      "single_height": false,
+      "min_height_css": "44px",
+      "horiz_alignment": "flex-start",
+      "collapse_when_hidden": true
+    },
+    "type": "Button",
+    "id": "bUEWM0",
+    "current_parent": "bTeKH4",
+    "default_name": "Button R",
+    "style": "Button_filled_light_primary_"
+  },
+  "bUEWr0": {
+    "properties": {
+      "text": {
+        "entries": {
+          "0": "SErver Scrip log"
+        },
+        "type": "TextExpression"
+      },
+      "height": 44,
+      "left": 20,
+      "top": 20,
+      "width": 150,
+      "zindex": 28,
+      "icon": "material outlined star_border",
+      "vertical_centering": true,
+      "order": 13,
+      "fit_width": true,
+      "fit_height": true,
+      "single_width": false,
+      "min_width_css": "60px",
+      "single_height": false,
+      "min_height_css": "44px",
+      "horiz_alignment": "flex-start",
+      "collapse_when_hidden": true
+    },
+    "type": "Button",
+    "id": "bUEWp0",
+    "current_parent": "bTeKH4",
+    "default_name": "Button S",
+    "style": "Button_filled_light_primary_"
+  }
+}

@@ -1,0 +1,99 @@
+[
+  {
+    "id": "bTylH",
+    "type": "ButtonClicked",
+    "name": "bTyjn",
+    "properties": {
+      "element_id": "bTyjn",
+      "wf_folder": "bTxoj"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTylR",
+    "type": "ButtonClicked",
+    "name": "bTyjn",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_false",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTyjn"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "element_id": "bTyjn",
+      "wf_folder": "bTxoj",
+      "workflow_disabled": true
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTylZ",
+    "type": "ButtonClicked",
+    "name": "bTykW",
+    "properties": {
+      "element_id": "bTykW",
+      "wf_folder": "bTxoj"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTylj",
+    "type": "ButtonClicked",
+    "name": "bTykW",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_false",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTykW"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "element_id": "bTykW",
+      "wf_folder": "bTxoj",
+      "workflow_disabled": true
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTyoH",
+    "type": "ConditionTrue",
+    "name": "bTyoH",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTyja"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 1
+  }
+]

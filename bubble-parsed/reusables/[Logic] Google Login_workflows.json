@@ -1,0 +1,136 @@
+[
+  {
+    "id": "bTlex",
+    "type": "ConditionTrue",
+    "name": "bTlex",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "next": {
+                "args": "google",
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "properties": {
+                "parameter_name": {
+                  "entries": {
+                    "0": "state"
+                  },
+                  "type": "TextExpression"
+                }
+              },
+              "type": "GetParamFromUrl"
+            },
+            "type": "Message",
+            "name": "and_",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "is_not_empty",
+          "is_slidable": false
+        },
+        "properties": {
+          "parameter_name": {
+            "entries": {
+              "0": "code"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "run_when": "every_time",
+      "workflow_disabled": false
+    },
+    "actionCount": 8
+  },
+  {
+    "id": "bTxWQ0",
+    "type": "ConditionTrue",
+    "name": "bTxWQ0",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "type": "Message",
+              "name": "is_not_empty",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "_api_c2_id",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "param_bTwzH0",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTwJd0"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTxWh0",
+    "type": "CustomEvent",
+    "name": "bTxWh0",
+    "properties": {
+      "event_name": "Google Login",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bTljf",
+          "param_name": "user"
+        }
+      },
+      "event_color": "green"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTxXp0",
+    "type": "CustomEvent",
+    "name": "bTxXp0",
+    "properties": {
+      "event_name": "Google Singup",
+      "event_color": "orange"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxZK0",
+    "type": "ConditionTrue",
+    "name": "bTxZK0",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "is_not_empty",
+          "is_slidable": false
+        },
+        "properties": {
+          "parameter_name": {
+            "entries": {
+              "0": "google_id"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "run_when": "every_time",
+      "event_color": "blue"
+    },
+    "actionCount": 2
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "bUESv": {
+    "properties": {
+      "height": 0,
+      "left": 44,
+      "top": 0,
+      "width": 0,
+      "zindex": 3,
+      "vertical_centering": true,
+      "background_style": "bgcolor",
+      "bgcolor": "var(--color_text_default)",
+      "order": 1,
+      "fit_width": false,
+      "fit_height": false,
+      "single_width": false,
+      "max_width_css": "992px",
+      "min_width_css": "40px",
+      "single_height": false,
+      "min_height_css": "40px",
+      "horiz_alignment": "center",
+      "container_layout": "column",
+      "collapse_when_hidden": true
+    },
+    "type": "Group",
+    "id": "bUESt",
+    "default_name": "Group A",
+    "elements": {
+      "bUESz": {
+        "properties": {
+          "height": 200,
+          "left": 0,
+          "top": 0,
+          "width": 200,
+          "zindex": 2,
+          "floating_reference": "top",
+          "custom_id": "bTgKN1",
+          "is_visible": true,
+          "order": 1,
+          "max_width": 100,
+          "min_width": 0,
+          "fit_height": false,
+          "single_width": false,
+          "single_height": false,
+          "horiz_alignment": "center",
+          "collapse_when_hidden": true,
+          "floating_reference_horizontal": "none",
+          "floating_reference_horizontal_resp": "left"
+        },
+        "type": "CustomElement",
+        "id": "bUDUG",
+        "default_name": "[View] Registration A"
+      }
+    },
+    "name": "Register Container",
+    "style": "Group_transparent_"
+  }
+}

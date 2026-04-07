@@ -1,0 +1,23 @@
+{
+  "id": "bUCAY",
+  "name": "[View] Address Credit (Signup)",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "background_style": "none",
+    "padding_top": 24,
+    "min_width_px": 0,
+    "padding_left": 24,
+    "default_width": 900,
+    "min_height_px": 490,
+    "padding_right": 24,
+    "padding_bottom": 24,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 12
+}

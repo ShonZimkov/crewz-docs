@@ -1,0 +1,31 @@
+{
+  "id": "bThUp0",
+  "name": "[View] Events",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 2,
+    "element_type": "Group",
+    "group_type": "custom.event",
+    "order": 51,
+    "row_gap": 20,
+    "use_gap": false,
+    "fit_width": false,
+    "fit_height": true,
+    "min_width_px": 280,
+    "default_width": 480,
+    "min_height_px": 280,
+    "lock_in_editor": true,
+    "vert_alignment": "flex-start",
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web",
+    "container_vert_alignment": "flex-start"
+  },
+  "elementCount": 1,
+  "workflowCount": 12
+}

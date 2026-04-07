@@ -1,0 +1,52 @@
+{
+  "id": "___event_outreach",
+  "name": "📢 Event Outreach",
+  "display": "📢 Event Outreach",
+  "fields": {
+    "title_text": {
+      "display": "Title - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "source_url_text": {
+      "display": "source_url",
+      "value": "text"
+    },
+    "description_text": {
+      "display": "Description",
+      "value": "text"
+    },
+    "event_custom_event": {
+      "display": "Event",
+      "value": "custom.event"
+    },
+    "organizer_name_text": {
+      "display": "organizer_name",
+      "value": "text"
+    },
+    "organizer_email_text": {
+      "display": "organizer_email",
+      "value": "text"
+    },
+    "created_by_bot_boolean": {
+      "display": "created_by_bot - deleted",
+      "value": "boolean",
+      "deleted": true
+    },
+    "outreach_email_body_text": {
+      "display": "outreach_email_body",
+      "value": "text"
+    },
+    "outreach_email_sent_boolean": {
+      "display": "outreach_email_sent",
+      "value": "boolean",
+      "default_val": false
+    },
+    "status_option____event_outreach_status": {
+      "display": "Status",
+      "value": "option.___event_outreach_status",
+      "default_val": "pending"
+    }
+  },
+  "privacy_rules": {}
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "bUBhX",
+    "type": "ConditionTrue",
+    "name": "bUBhX",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": "skicreation",
+          "type": "Message",
+          "name": "equals",
+          "is_slidable": false
+        },
+        "properties": {
+          "parameter_name": {
+            "entries": {
+              "0": "overlay"
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "GetParamFromUrl"
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBhj",
+    "type": "ConditionTrue",
+    "name": "bUBhj",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "custom.hide_overlay__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUBhK"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "workflow_disabled": false
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bUBip",
+    "type": "ButtonClicked",
+    "name": "bUBht",
+    "properties": {
+      "element_id": "bUBht"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBiw",
+    "type": "ButtonClicked",
+    "name": "bUBiB",
+    "properties": {
+      "element_id": "bUBiB"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUBjD",
+    "type": "ButtonClicked",
+    "name": "bUBiG",
+    "properties": {
+      "element_id": "bUBiG"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUBjN",
+    "type": "ButtonClicked",
+    "name": "bUBiH",
+    "properties": {
+      "element_id": "bUBiH"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUBjs",
+    "type": "ButtonClicked",
+    "name": "bUBjT",
+    "properties": {
+      "element_id": "bUBjT"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBkD",
+    "type": "ButtonClicked",
+    "name": "bUBjV",
+    "properties": {
+      "element_id": "bUBjV"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUBnF",
+    "type": "PageLoaded",
+    "name": "bUBnF",
+    "actionCount": 2
+  }
+]

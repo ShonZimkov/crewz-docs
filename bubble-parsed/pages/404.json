@@ -1,0 +1,39 @@
+{
+  "id": "AAX",
+  "name": "404",
+  "properties": {
+    "height": 1699,
+    "left": 0,
+    "top": 0,
+    "width": 1080,
+    "title": {
+      "entries": {
+        "0": "",
+        "1": {
+          "next": {
+            "type": "Message",
+            "name": "text",
+            "is_slidable": false
+          },
+          "properties": {
+            "option_set": "option.app_data",
+            "option_value": "app_name"
+          },
+          "type": "OptionValue",
+          "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+        },
+        "2": ""
+      },
+      "type": "TextExpression"
+    },
+    "min_width_px": 0,
+    "preset_width": "custom",
+    "default_width": 1080,
+    "min_height_px": 0,
+    "new_responsive": true,
+    "element_version": 5,
+    "container_layout": "column"
+  },
+  "elementCount": 2,
+  "workflowCount": 0
+}

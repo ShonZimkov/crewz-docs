@@ -1,0 +1,243 @@
+{
+  "id": "bTvWR",
+  "name": "[Display] Luma Logic Status",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 11,
+    "border_roundness": 10,
+    "element_type": "Group",
+    "order": 3,
+    "row_gap": 8,
+    "use_gap": false,
+    "fit_width": false,
+    "column_gap": 8,
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "date_range",
+        "optional": true,
+        "param_id": "bTvYX",
+        "param_name": "event date range",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTvXI"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTvYb",
+        "param_name": "event title",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": "",
+            "1": {
+              "next": {
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTvXP"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            },
+            "2": ""
+          },
+          "type": "TextExpression"
+        }
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTvYc",
+        "param_name": "even organizer",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTvXb"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "image",
+        "optional": true,
+        "param_id": "bTvYd",
+        "param_name": "event image",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTvXh"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "4": {
+        "is_list": false,
+        "btype_id": "geographic_address",
+        "optional": true,
+        "param_id": "bTvYi",
+        "param_name": "event location ",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "properties": {
+            "arbitrary_text": {
+              "entries": {
+                "0": "",
+                "1": {
+                  "next": {
+                    "type": "Message",
+                    "name": "get_group_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTwNm1"
+                  },
+                  "type": "GetElement",
+                  "is_slidable": false
+                },
+                "2": " ",
+                "3": {
+                  "next": {
+                    "type": "Message",
+                    "name": "get_group_data",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "element_id": "bTvXV"
+                  },
+                  "type": "GetElement",
+                  "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                  "is_slidable": false
+                },
+                "4": ""
+              },
+              "type": "TextExpression"
+            }
+          },
+          "type": "ArbitraryText"
+        }
+      },
+      "5": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTvYj",
+        "param_name": "success?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTvXn"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "6": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTvYn",
+        "param_name": "warning/missing fields",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTvYR"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "7": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTwNs1",
+        "param_name": "event venue",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTwNm1"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      }
+    },
+    "padding_top": 12,
+    "min_width_px": 40,
+    "padding_left": 12,
+    "default_width": 480,
+    "min_height_px": 40,
+    "padding_right": 12,
+    "padding_bottom": 12,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "row",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 3,
+  "workflowCount": 1
+}

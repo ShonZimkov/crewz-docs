@@ -1,0 +1,32 @@
+{
+  "id": "contact_form",
+  "name": "Contact Form",
+  "display": "Contact Form",
+  "fields": {
+    "name_text": {
+      "display": "Name",
+      "value": "text"
+    },
+    "email_text": {
+      "display": "email",
+      "value": "text"
+    },
+    "message_text": {
+      "display": "message",
+      "value": "text"
+    },
+    "org_name_text": {
+      "display": "org name",
+      "value": "text"
+    },
+    "phone1_number": {
+      "display": "Phone",
+      "value": "number"
+    },
+    "phone_number_text": {
+      "display": "Phone Number",
+      "value": "text"
+    }
+  },
+  "privacy_rules": {}
+}

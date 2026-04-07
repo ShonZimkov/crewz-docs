@@ -1,0 +1,97 @@
+[
+  {
+    "id": "bTghj",
+    "type": "CustomEvent",
+    "name": "bTghj",
+    "properties": {
+      "event_name": "send message",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bTgdl0",
+          "param_name": "to user"
+        },
+        "1": {
+          "is_list": false,
+          "btype_id": "custom.conversation",
+          "optional": false,
+          "param_id": "bTggz0",
+          "param_name": "conversation"
+        },
+        "2": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTghD0",
+          "param_name": "content"
+        }
+      }
+    },
+    "actionCount": 6
+  },
+  {
+    "id": "bTgaz0",
+    "type": "ButtonClicked",
+    "name": "bTgYp0",
+    "properties": {
+      "element_id": "bTgYp0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTgbW0",
+    "type": "ButtonClicked",
+    "name": "bTgaN0",
+    "properties": {
+      "element_id": "bTgaN0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTmGE0",
+    "type": "CustomEvent",
+    "name": "bTmGE0",
+    "properties": {
+      "event_name": "Navigate to offer",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bTjWR0",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTmLZ0",
+    "type": "CustomEvent",
+    "name": "bTmLZ0",
+    "properties": {
+      "event_name": "Navigate to trip details",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.participation_to_an_event",
+          "optional": false,
+          "param_id": "bTjWR0",
+          "param_name": "carpool"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTqNa1",
+    "type": "ButtonClicked",
+    "name": "bTqNP1",
+    "properties": {
+      "element_id": "bTqNP1"
+    },
+    "actionCount": 1
+  }
+]

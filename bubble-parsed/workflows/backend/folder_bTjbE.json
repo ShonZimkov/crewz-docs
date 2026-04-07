@@ -1,0 +1,3088 @@
+[
+  {
+    "id": "bTjbK",
+    "name": "assign customer ID with charge ID",
+    "type": "APIEvent",
+    "folder": "bTjbE",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "charge ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "stripe_customer_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_customer",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "provider": "apiconnector2.bTjaV.bTjan",
+                      "url_params_ChargeID": {
+                        "entries": {
+                          "0": {
+                            "properties": {
+                              "btype_id": "text",
+                              "event_id": "bTjbF",
+                              "param_id": "charge ID",
+                              "param_name": "charge ID"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          }
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "GetDataFromAPI"
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "stripe_payment_method_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_payment_method",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "provider": "apiconnector2.bTjaV.bTjan",
+                      "url_params_ChargeID": {
+                        "entries": {
+                          "0": {
+                            "properties": {
+                              "btype_id": "text",
+                              "event_id": "bTjbF",
+                              "param_id": "charge ID",
+                              "param_name": "charge ID"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          }
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "GetDataFromAPI",
+                    "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "stripe_card_last_4_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_payment_method_details.card.last4",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "provider": "apiconnector2.bTjaV.bTjan",
+                      "url_params_ChargeID": {
+                        "entries": {
+                          "0": {
+                            "properties": {
+                              "btype_id": "text",
+                              "event_id": "bTjbF",
+                              "param_id": "charge ID",
+                              "param_name": "charge ID"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          }
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "GetDataFromAPI",
+                    "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "stripe_card_exp_month_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_payment_method_details.card.exp_month",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "provider": "apiconnector2.bTjaV.bTjan",
+                      "url_params_ChargeID": {
+                        "entries": {
+                          "0": {
+                            "properties": {
+                              "btype_id": "text",
+                              "event_id": "bTjbF",
+                              "param_id": "charge ID",
+                              "param_name": "charge ID"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          }
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "GetDataFromAPI",
+                    "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "stripe_card_exp_year_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_payment_method_details.card.exp_year",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "provider": "apiconnector2.bTjaV.bTjan",
+                      "url_params_ChargeID": {
+                        "entries": {
+                          "0": {
+                            "properties": {
+                              "btype_id": "text",
+                              "event_id": "bTjbF",
+                              "param_id": "charge ID",
+                              "param_name": "charge ID"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          }
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "GetDataFromAPI",
+                    "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "5": {
+              "key": "stripe_card_brand_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_payment_method_details.card.brand",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "provider": "apiconnector2.bTjaV.bTjan",
+                      "url_params_ChargeID": {
+                        "entries": {
+                          "0": {
+                            "properties": {
+                              "btype_id": "text",
+                              "event_id": "bTjbF",
+                              "param_id": "charge ID",
+                              "param_name": "charge ID"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          }
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "GetDataFromAPI",
+                    "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "6": {
+              "key": "stripe_card_wallet_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "next": {
+                          "properties": {
+                            "formatting_for_true": {
+                              "entries": {
+                                "0": ""
+                              },
+                              "type": "TextExpression"
+                            },
+                            "formatting_for_false": {
+                              "entries": {
+                                "0": {
+                                  "next": {
+                                    "type": "Message",
+                                    "name": "_api_c2_payment_method_details.card.wallet.type",
+                                    "is_slidable": false
+                                  },
+                                  "properties": {
+                                    "provider": "apiconnector2.bTjaV.bTjan",
+                                    "url_params_ChargeID": {
+                                      "entries": {
+                                        "0": {
+                                          "properties": {
+                                            "btype_id": "text",
+                                            "event_id": "bTjbF",
+                                            "param_id": "charge ID",
+                                            "param_name": "charge ID"
+                                          },
+                                          "type": "APIEventParameter",
+                                          "is_slidable": false
+                                        }
+                                      },
+                                      "type": "TextExpression"
+                                    }
+                                  },
+                                  "type": "GetDataFromAPI",
+                                  "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                                },
+                                "1": ""
+                              },
+                              "type": "TextExpression"
+                            }
+                          },
+                          "type": "Message",
+                          "name": "format_boolean",
+                          "is_slidable": true
+                        },
+                        "type": "Message",
+                        "name": "is_empty",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "_api_c2_payment_method_details.card.wallet.type",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "provider": "apiconnector2.bTjaV.bTjan",
+                      "url_params_ChargeID": {
+                        "entries": {
+                          "0": {
+                            "properties": {
+                              "btype_id": "text",
+                              "event_id": "bTjbF",
+                              "param_id": "charge ID",
+                              "param_name": "charge ID"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          }
+                        },
+                        "type": "TextExpression"
+                      }
+                    },
+                    "type": "GetDataFromAPI",
+                    "said": "ZnJhbWlsaWVzLWV2ZW50cw=="
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTjbF",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTjbL"
+      }
+    }
+  },
+  {
+    "id": "bTjbp",
+    "name": "Pay on Success with Payment Intent ID 01",
+    "type": "APIEvent",
+    "folder": "bTjbE",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "Offer",
+        "value": "custom.offers_for_participation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "Payment Intent ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "Transaction",
+        "value": "custom.transaction",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 3,
+    "actions": {
+      "0": {
+        "properties": {
+          "url_params_PaymentIntent ID": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTjbj",
+                  "param_id": "Payment Intent ID",
+                  "param_name": "Payment Intent ID"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTjaV.bTjbX",
+        "id": "bTjbt"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "args": "succeeded",
+                "type": "Message",
+                "name": "equals",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "_api_c2_status",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTjbt"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTnSf",
+          "_wf_param_Offer": {
+            "properties": {
+              "btype_id": "custom.offers_for_participation",
+              "event_id": "bTjbj",
+              "param_id": "Offer",
+              "param_name": "Offer"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_Currency": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_currency",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTjbt"
+                },
+                "type": "PreviousStep",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "ignore_privacy_rules": true,
+          "_wf_param_Customer ID": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_customer",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTjbt"
+                },
+                "type": "PreviousStep",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_Transaction": {
+            "properties": {
+              "btype_id": "custom.transaction",
+              "event_id": "bTjbj",
+              "param_id": "Transaction",
+              "param_name": "Transaction"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_Payment Intent ID": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTjbj",
+                  "param_id": "Payment Intent ID",
+                  "param_name": "Payment Intent ID"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_Payment Method ID": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_payment_method",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTjbt"
+                },
+                "type": "PreviousStep",
+                "said": "ZnJhbWlsaWVzLWV2ZW50cw==",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTnSr"
+      },
+      "2": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "args": "succeeded",
+                "type": "Message",
+                "name": "not_equals",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "_api_c2_status",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTjbt"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTnSS",
+          "_wf_param_Offer": {
+            "properties": {
+              "btype_id": "custom.offers_for_participation",
+              "event_id": "bTjbj",
+              "param_id": "Offer",
+              "param_name": "Offer"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_Currency": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_currency",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTjbt"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "ignore_privacy_rules": true,
+          "_wf_param_Customer ID": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_customer",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTjbt"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_Transaction": {
+            "properties": {
+              "btype_id": "custom.transaction",
+              "event_id": "bTjbj",
+              "param_id": "Transaction",
+              "param_name": "Transaction"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_Payment Intent ID": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTjbj",
+                  "param_id": "Payment Intent ID",
+                  "param_name": "Payment Intent ID"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_Payment Method ID": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_payment_method",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTjbt"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTnSp"
+      }
+    }
+  },
+  {
+    "id": "bTjcq",
+    "name": "charge-existing-payment-method",
+    "type": "APIEvent",
+    "folder": "bTjbE",
+    "exposed": true,
+    "parameters": {
+      "0": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "amount",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 2,
+    "actions": {
+      "0": {
+        "properties": {
+          "url_params_amount": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTjcl",
+                  "param_id": "amount",
+                  "param_name": "amount"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "url_params_customer_ID": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "stripe_customer_id_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTjcl",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "url_params_Payment_Method_ID": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "stripe_payment_method_id_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTjcl",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTjaV.bTjaZ",
+        "id": "bTjcr"
+      },
+      "1": {
+        "properties": {
+          "parameters_actions": {
+            "0": {
+              "key": "success",
+              "value": "boolean",
+              "content": {
+                "next": {
+                  "next": {
+                    "args": "requires_capture",
+                    "type": "Message",
+                    "name": "equals",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "_api_c2_status",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTjcr"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "list": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "payment intent ID",
+              "value": "text",
+              "content": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTjcr"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "list": {
+                "type": "Empty"
+              }
+            }
+          }
+        },
+        "type": "APIReturnData",
+        "id": "bTjcw"
+      }
+    }
+  },
+  {
+    "id": "bTnRj0",
+    "name": "create transaction 00",
+    "type": "APIEvent",
+    "folder": "bTjbE",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "payment intent ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "offer",
+        "value": "custom.offers_for_participation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "amount",
+        "value": "number",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "3": {
+        "key": "app fee",
+        "value": "number",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 4,
+    "actions": {
+      "0": {
+        "properties": {
+          "initial_values": {
+            "0": {
+              "key": "amount_number",
+              "value": {
+                "next": {
+                  "args": 0,
+                  "type": "Message",
+                  "name": "round",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "number",
+                  "event_id": "bTnRh0",
+                  "param_id": "amount",
+                  "param_name": "amount"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "seller_account_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "type": "Message",
+                        "name": "stripe_connect_account_id_text",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "driver_user",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "custom.offers_for_participation",
+                      "event_id": "bTnRh0",
+                      "param_id": "offer",
+                      "param_name": "offer"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "offer_custom_offers_for_participation",
+              "value": {
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTnRh0",
+                  "param_id": "offer",
+                  "param_name": "offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "payment_intent_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnRh0",
+                      "param_id": "payment intent ID",
+                      "param_name": "payment intent ID"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "payment_intent_status_option_os_transaction_status",
+              "value": {
+                "properties": {
+                  "option_set": "option.os_transaction_status",
+                  "option_value": "authorized"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "5": {
+              "key": "transaction_type_option_os_transaction_type",
+              "value": {
+                "properties": {
+                  "option_set": "option.os_transaction_type",
+                  "option_value": "ride_transfer"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "6": {
+              "key": "app_fee_number",
+              "value": {
+                "properties": {
+                  "btype_id": "number",
+                  "event_id": "bTnRh0",
+                  "param_id": "app fee",
+                  "param_name": "app fee"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.transaction"
+        },
+        "type": "NewThing",
+        "id": "bTnRn0"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_false",
+              "is_slidable": false
+            },
+            "properties": {
+              "name": "AppIsTest"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "date": {
+            "next": {
+              "next": {
+                "args": 1,
+                "type": "Message",
+                "name": "plus_days",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "rider_destination_start_time_date",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.offers_for_participation",
+              "event_id": "bTnRh0",
+              "param_id": "offer",
+              "param_name": "offer"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "api_event": "bTjbj",
+          "_wf_param_Offer": {
+            "properties": {
+              "btype_id": "custom.offers_for_participation",
+              "event_id": "bTnRh0",
+              "param_id": "offer",
+              "param_name": "offer"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "ignore_privacy_rules": true,
+          "_wf_param_Transaction": {
+            "properties": {
+              "action_id": "bTnRn0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "_wf_param_Payment Intent ID": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTnRh0",
+                  "param_id": "payment intent ID",
+                  "param_name": "payment intent ID"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTnRt0"
+      },
+      "2": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "args": {
+                  "next": {
+                    "next": {
+                      "next": {
+                        "args": "14156336783",
+                        "type": "Message",
+                        "name": "equals",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "phone_number_text",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "rider_of_trip_user",
+                    "is_slidable": false
+                  },
+                  "properties": {
+                    "btype_id": "custom.offers_for_participation",
+                    "event_id": "bTnRh0",
+                    "param_id": "offer",
+                    "param_name": "offer"
+                  },
+                  "type": "APIEventParameter",
+                  "is_slidable": false
+                },
+                "type": "Message",
+                "name": "or_",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "is_true",
+              "is_slidable": false
+            },
+            "properties": {
+              "name": "AppIsTest"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "date": {
+            "next": {
+              "args": 5,
+              "type": "Message",
+              "name": "plus_minutes",
+              "is_slidable": false
+            },
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTjbj",
+          "_wf_param_Offer": {
+            "properties": {
+              "btype_id": "custom.offers_for_participation",
+              "event_id": "bTnRh0",
+              "param_id": "offer",
+              "param_name": "offer"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "ignore_privacy_rules": true,
+          "_wf_param_Transaction": {
+            "properties": {
+              "action_id": "bTnRn0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "_wf_param_Payment Intent ID": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTnRh0",
+                  "param_id": "payment intent ID",
+                  "param_name": "payment intent ID"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTnRv0"
+      },
+      "3": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "scheduled_payment_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "properties": {
+                          "formatting_for_true": {
+                            "entries": {
+                              "0": {
+                                "properties": {
+                                  "action_id": "bTnRv0"
+                                },
+                                "type": "PreviousStep",
+                                "is_slidable": false
+                              }
+                            },
+                            "type": "TextExpression"
+                          },
+                          "formatting_for_false": {
+                            "entries": {
+                              "0": {
+                                "properties": {
+                                  "action_id": "bTnRt0"
+                                },
+                                "type": "PreviousStep",
+                                "is_slidable": false
+                              }
+                            },
+                            "type": "TextExpression"
+                          }
+                        },
+                        "type": "Message",
+                        "name": "format_boolean",
+                        "is_slidable": true
+                      },
+                      "type": "Message",
+                      "name": "is_empty",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnRt0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "stripe_payment_intent_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnRh0",
+                      "param_id": "payment intent ID",
+                      "param_name": "payment intent ID"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.offers_for_participation",
+              "event_id": "bTnRh0",
+              "param_id": "offer",
+              "param_name": "offer"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTnTP1"
+      }
+    }
+  },
+  {
+    "id": "bTnSe",
+    "name": "capture-handle-fail 02,2",
+    "type": "APIEvent",
+    "folder": "bTjbE",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "Offer",
+        "value": "custom.offers_for_participation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "Payment Intent ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "Transaction",
+        "value": "custom.transaction",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "3": {
+        "key": "Payment Method ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "4": {
+        "key": "Currency",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "5": {
+        "key": "Customer ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 1,
+    "actions": {
+      "0": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "captured_at_date",
+              "value": {
+                "properties": {
+                  "name": "Current Date/Time"
+                },
+                "type": "PageData",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "seller_account_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "type": "Message",
+                        "name": "stripe_connect_account_id_text",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "driver_user",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "custom.offers_for_participation",
+                      "event_id": "bTnSS",
+                      "param_id": "Offer",
+                      "param_name": "Offer"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "payment_intent_status_option_os_transaction_status",
+              "value": {
+                "properties": {
+                  "option_set": "option.os_transaction_status",
+                  "option_value": "failed"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "payment_method_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnSS",
+                      "param_id": "Payment Method ID",
+                      "param_name": "Payment Method ID"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "currency_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnSS",
+                      "param_id": "Currency",
+                      "param_name": "Currency"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "5": {
+              "key": "customer_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnSS",
+                      "param_id": "Customer ID",
+                      "param_name": "Customer ID"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "6": {
+              "key": "payment_intent_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnSS",
+                      "param_id": "Payment Intent ID",
+                      "param_name": "Payment Intent ID"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.transaction",
+              "event_id": "bTnSS",
+              "param_id": "Transaction",
+              "param_name": "Transaction"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTnSZ"
+      }
+    }
+  },
+  {
+    "id": "bTnSl",
+    "name": "capture-handle-success 02",
+    "type": "APIEvent",
+    "folder": "bTjbE",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "Offer",
+        "value": "custom.offers_for_participation",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "1": {
+        "key": "Payment Intent ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "2": {
+        "key": "Transaction",
+        "value": "custom.transaction",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "3": {
+        "key": "Payment Method ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "4": {
+        "key": "Customer ID",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      },
+      "5": {
+        "key": "Currency",
+        "value": "text",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 6,
+    "actions": {
+      "0": {
+        "properties": {
+          "url_params_account_id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "stripe_connect_account_id_text",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "driver_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTjbj",
+                  "param_id": "Offer",
+                  "param_name": "Offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTjaV.bTmjb",
+        "id": "bTnTB"
+      },
+      "1": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "_api_c2_payouts_enabled",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTnTB"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "body_params_amount": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "next": {
+                        "type": "Message",
+                        "name": "app_fee_number",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "btype_id": "custom.transaction",
+                        "event_id": "bTnSf",
+                        "param_id": "Transaction",
+                        "param_name": "Transaction"
+                      },
+                      "type": "APIEventParameter",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "minus",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "amount_number",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.transaction",
+                  "event_id": "bTnSf",
+                  "param_id": "Transaction",
+                  "param_name": "Transaction"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body_params_currency": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "currency_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.transaction",
+                  "event_id": "bTnSf",
+                  "param_id": "Transaction",
+                  "param_name": "Transaction"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body_params_accountID": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "stripe_connect_account_id_text",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "driver_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTnSf",
+                  "param_id": "Offer",
+                  "param_name": "Offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body_params_transfer_group": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTnSf",
+                  "param_id": "Offer",
+                  "param_name": "Offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTjaV.bTmxZ1",
+        "id": "bTnSw"
+      },
+      "2": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "is_not_empty",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "_api_c2_id",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTnSw"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "captured_at_date",
+              "value": {
+                "properties": {
+                  "name": "Current Date/Time"
+                },
+                "type": "PageData",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "seller_account_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "type": "Message",
+                        "name": "stripe_connect_account_id_text",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "driver_user",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "custom.offers_for_participation",
+                      "event_id": "bTnSf",
+                      "param_id": "Offer",
+                      "param_name": "Offer"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "payment_intent_status_option_os_transaction_status",
+              "value": {
+                "properties": {
+                  "option_set": "option.os_transaction_status",
+                  "option_value": "captured_transferred"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "transaction_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_id",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnSw"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "transfered__boolean",
+              "value": true,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "5": {
+              "key": "payment_method_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnSf",
+                      "param_id": "Payment Method ID",
+                      "param_name": "Payment Method ID"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "6": {
+              "key": "currency_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnSf",
+                      "param_id": "Currency",
+                      "param_name": "Currency"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "7": {
+              "key": "customer_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnSf",
+                      "param_id": "Customer ID",
+                      "param_name": "Customer ID"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.transaction",
+              "event_id": "bTnSf",
+              "param_id": "Transaction",
+              "param_name": "Transaction"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTnSk"
+      },
+      "3": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "is_empty",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "_api_c2_id",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTnSw"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "captured_at_date",
+              "value": {
+                "properties": {
+                  "name": "Current Date/Time"
+                },
+                "type": "PageData",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "seller_account_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "next": {
+                        "type": "Message",
+                        "name": "stripe_connect_account_id_text",
+                        "is_slidable": false
+                      },
+                      "type": "Message",
+                      "name": "driver_user",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "custom.offers_for_participation",
+                      "event_id": "bTnSf",
+                      "param_id": "Offer",
+                      "param_name": "Offer"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "payment_intent_status_option_os_transaction_status",
+              "value": {
+                "properties": {
+                  "option_set": "option.os_transaction_status",
+                  "option_value": "captured_pending"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "transfered__boolean",
+              "value": false,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "payment_method_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnSf",
+                      "param_id": "Payment Method ID",
+                      "param_name": "Payment Method ID"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "5": {
+              "key": "currency_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnSf",
+                      "param_id": "Currency",
+                      "param_name": "Currency"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "6": {
+              "key": "customer_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "properties": {
+                      "btype_id": "text",
+                      "event_id": "bTnSf",
+                      "param_id": "Customer ID",
+                      "param_name": "Customer ID"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "custom.transaction",
+              "event_id": "bTnSf",
+              "param_id": "Transaction",
+              "param_name": "Transaction"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTnTD"
+      },
+      "4": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "is_empty",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "_api_c2_id",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTnSw"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "stripe_connect_driver_pending_balance__number",
+              "value": {
+                "next": {
+                  "next": {
+                    "args": {
+                      "next": {
+                        "next": {
+                          "args": {
+                            "next": {
+                              "type": "Message",
+                              "name": "app_fee_number",
+                              "is_slidable": false
+                            },
+                            "properties": {
+                              "btype_id": "custom.transaction",
+                              "event_id": "bTnSf",
+                              "param_id": "Transaction",
+                              "param_name": "Transaction"
+                            },
+                            "type": "APIEventParameter",
+                            "is_slidable": false
+                          },
+                          "type": "Message",
+                          "name": "minus",
+                          "is_slidable": false
+                        },
+                        "type": "Message",
+                        "name": "amount_number",
+                        "is_slidable": false
+                      },
+                      "properties": {
+                        "btype_id": "custom.transaction",
+                        "event_id": "bTnSf",
+                        "param_id": "Transaction",
+                        "param_name": "Transaction"
+                      },
+                      "type": "APIEventParameter",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "plus",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "stripe_connect_driver_pending_balance__number",
+                  "is_slidable": false
+                },
+                "type": "InjectedValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "next": {
+              "type": "Message",
+              "name": "driver_user",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.offers_for_participation",
+              "event_id": "bTnSf",
+              "param_id": "Offer",
+              "param_name": "Offer"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTnTI"
+      },
+      "5": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "is_false",
+              "is_slidable": false
+            },
+            "properties": {
+              "name": "AppIsTest"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "date": {
+            "properties": {
+              "name": "Current Date/Time"
+            },
+            "type": "PageData",
+            "is_slidable": false
+          },
+          "api_event": "bTsoA",
+          "_wf_param_offer ID": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_id",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTnSf",
+                  "param_id": "Offer",
+                  "param_name": "Offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_event name": {
+            "entries": {
+              "0": "Payment_Completed"
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_distinct ID": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "_id",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "rider_of_trip_user",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "custom.offers_for_participation",
+                  "event_id": "bTnSf",
+                  "param_id": "Offer",
+                  "param_name": "Offer"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "_wf_param_payout amount": {
+            "next": {
+              "type": "Message",
+              "name": "amount_number",
+              "is_slidable": false
+            },
+            "properties": {
+              "btype_id": "custom.transaction",
+              "event_id": "bTnSf",
+              "param_id": "Transaction",
+              "param_name": "Transaction"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          },
+          "_wf_param_payout currency": {
+            "entries": {
+              "0": {
+                "properties": {
+                  "btype_id": "text",
+                  "event_id": "bTnSf",
+                  "param_id": "Currency",
+                  "param_name": "Currency"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "ScheduleAPIEvent",
+        "id": "bTspC"
+      }
+    }
+  },
+  {
+    "id": "bTnTz0",
+    "name": "update onboarded driver",
+    "type": "APIEvent",
+    "folder": "bTjbE",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 5,
+    "actions": {
+      "0": {
+        "properties": {
+          "url_params_account_id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "stripe_connect_account_id_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnTx0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTjaV.bTmjb",
+        "id": "bTnUK0"
+      },
+      "1": {
+        "properties": {
+          "changes": {
+            "0": {
+              "key": "stripe_connect_onboarded__boolean",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_payouts_enabled",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTnUK0"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTnTx0",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTnUD0"
+      },
+      "2": {
+        "properties": {
+          "condition": {
+            "next": {
+              "type": "Message",
+              "name": "_api_c2_payouts_enabled",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTnUK0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "body_params_amount": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "stripe_connect_driver_pending_balance__number",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnTx0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body_params_currency": {
+            "type": "TextExpression"
+          },
+          "body_params_accountID": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "stripe_connect_account_id_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnTx0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body_params_transfer_group": {
+            "entries": {
+              "0": "",
+              "1": {
+                "properties": {
+                  "arbitrary_text": {
+                    "entries": {
+                      "0": "onboarded_",
+                      "1": {
+                        "next": {
+                          "type": "Message",
+                          "name": "_id",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "btype_id": "user",
+                          "event_id": "bTnTx0",
+                          "param_id": "user",
+                          "param_name": "user"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      },
+                      "2": ""
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "ArbitraryText"
+              },
+              "2": ""
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTjaV.bTmxZ1",
+        "id": "bTnUF0"
+      },
+      "3": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "is_not_empty",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "_api_c2_id",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTnUF0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "initial_values": {
+            "0": {
+              "key": "amount_number",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "stripe_connect_driver_pending_balance__number",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnTx0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "captured_at_date",
+              "value": {
+                "properties": {
+                  "name": "Current Date/Time"
+                },
+                "type": "PageData",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "currency_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_currency",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnUF0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "seller_account_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_id",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnUK0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "transaction_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_id",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnUF0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "5": {
+              "key": "transfered__boolean",
+              "value": true,
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "6": {
+              "key": "transaction_type_option_os_transaction_type",
+              "value": {
+                "properties": {
+                  "option_set": "option.os_transaction_type",
+                  "option_value": "onboarding_transfer"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.transaction"
+        },
+        "type": "NewThing",
+        "id": "bTnUR0"
+      },
+      "4": {
+        "properties": {
+          "condition": {
+            "next": {
+              "next": {
+                "type": "Message",
+                "name": "is_not_empty",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "_api_c2_id",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTnUF0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          },
+          "changes": {
+            "0": {
+              "key": "stripe_connect_driver_pending_balance__number",
+              "value": 0,
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "to_change": {
+            "properties": {
+              "btype_id": "user",
+              "event_id": "bTnTx0",
+              "param_id": "user",
+              "param_name": "user"
+            },
+            "type": "APIEventParameter",
+            "is_slidable": false
+          }
+        },
+        "type": "ChangeThing",
+        "id": "bTnUP0"
+      }
+    }
+  },
+  {
+    "id": "bTnYM0",
+    "name": "payout the user",
+    "type": "APIEvent",
+    "folder": "bTjbE",
+    "exposed": false,
+    "parameters": {
+      "0": {
+        "key": "user",
+        "value": "user",
+        "in_url": {
+          "type": "Empty"
+        },
+        "is_list": {
+          "type": "Empty"
+        },
+        "optional": {
+          "type": "Empty"
+        }
+      }
+    },
+    "actionCount": 4,
+    "actions": {
+      "0": {
+        "properties": {
+          "url_params_account_id": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "stripe_connect_account_id_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnYH0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTjaV.bTmjb",
+        "id": "bTnYd0"
+      },
+      "1": {
+        "properties": {
+          "body_params_amount": {
+            "entries": {
+              "0": {
+                "next": {
+                  "next": {
+                    "next": {
+                      "type": "Message",
+                      "name": "sum",
+                      "is_slidable": false
+                    },
+                    "type": "Message",
+                    "name": "_api_c2_amount",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "_api_c2_available",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "provider": "apiconnector2.bTjaV.bTnTh1",
+                  "headers_Stripe-Account": {
+                    "entries": {
+                      "0": {
+                        "next": {
+                          "type": "Message",
+                          "name": "stripe_connect_account_id_text",
+                          "is_slidable": false
+                        },
+                        "properties": {
+                          "btype_id": "user",
+                          "event_id": "bTnYH0",
+                          "param_id": "user",
+                          "param_name": "user"
+                        },
+                        "type": "APIEventParameter",
+                        "is_slidable": false
+                      }
+                    },
+                    "type": "TextExpression"
+                  }
+                },
+                "type": "GetDataFromAPI"
+              }
+            },
+            "type": "TextExpression"
+          },
+          "body_params_currency": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_default_currency",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTnYd0"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          },
+          "headers_Stripe-Account": {
+            "entries": {
+              "0": {
+                "next": {
+                  "type": "Message",
+                  "name": "stripe_connect_account_id_text",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "btype_id": "user",
+                  "event_id": "bTnYH0",
+                  "param_id": "user",
+                  "param_name": "user"
+                },
+                "type": "APIEventParameter",
+                "is_slidable": false
+              }
+            },
+            "type": "TextExpression"
+          }
+        },
+        "type": "apiconnector2-bTjaV.bTnXv0",
+        "id": "bTnYN0"
+      },
+      "2": {
+        "properties": {
+          "AAG": {
+            "next": {
+              "type": "Message",
+              "name": "_api_c2_arrival_date",
+              "is_slidable": false
+            },
+            "properties": {
+              "action_id": "bTnYN0"
+            },
+            "type": "PreviousStep",
+            "is_slidable": false
+          }
+        },
+        "type": "1606844920806x825163917875478500-AAF",
+        "id": "bTnYf0"
+      },
+      "3": {
+        "properties": {
+          "initial_values": {
+            "0": {
+              "key": "amount_number",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "_api_c2_amount",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTnYN0"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "1": {
+              "key": "captured_at_date",
+              "value": {
+                "properties": {
+                  "name": "Current Date/Time"
+                },
+                "type": "PageData",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "2": {
+              "key": "currency_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_default_currency",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnYd0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "3": {
+              "key": "seller_account_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "stripe_connect_account_id_text",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "btype_id": "user",
+                      "event_id": "bTnYH0",
+                      "param_id": "user",
+                      "param_name": "user"
+                    },
+                    "type": "APIEventParameter",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "4": {
+              "key": "payout_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_id",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnYN0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "5": {
+              "key": "arrival_date_date",
+              "value": {
+                "next": {
+                  "type": "Message",
+                  "name": "date",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "action_id": "bTnYf0"
+                },
+                "type": "PreviousStep",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "6": {
+              "key": "destination_bank_id_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_destination",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnYN0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "7": {
+              "key": "balance_transcription_text",
+              "value": {
+                "entries": {
+                  "0": {
+                    "next": {
+                      "type": "Message",
+                      "name": "_api_c2_balance_transaction",
+                      "is_slidable": false
+                    },
+                    "properties": {
+                      "action_id": "bTnYN0"
+                    },
+                    "type": "PreviousStep",
+                    "is_slidable": false
+                  }
+                },
+                "type": "TextExpression"
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "8": {
+              "key": "transaction_type_option_os_transaction_type",
+              "value": {
+                "properties": {
+                  "option_set": "option.os_transaction_type",
+                  "option_value": "payout___withdraw"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            },
+            "9": {
+              "key": "payment_intent_status_option_os_transaction_status",
+              "value": {
+                "properties": {
+                  "option_set": "option.os_transaction_status",
+                  "option_value": "payout_initiated"
+                },
+                "type": "OneOptionValue",
+                "is_slidable": false
+              },
+              "action": {
+                "type": "Empty"
+              }
+            }
+          },
+          "thing_type": "custom.transaction"
+        },
+        "type": "NewThing",
+        "id": "bTnYS0"
+      }
+    }
+  }
+]

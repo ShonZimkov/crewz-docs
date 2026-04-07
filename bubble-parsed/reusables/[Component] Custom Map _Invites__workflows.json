@@ -1,0 +1,70 @@
+[
+  {
+    "id": "bToTR",
+    "type": "ConditionTrue",
+    "name": "bToTR",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "next": {
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bToUX"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "and_",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bToSf"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bToTo",
+    "type": "CustomEvent",
+    "name": "bToTo",
+    "properties": {
+      "event_name": "Init Map"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTxBi",
+    "type": "ConditionTrue",
+    "name": "bTxBi",
+    "properties": {
+      "condition": {
+        "next": {
+          "type": "Message",
+          "name": "isnt_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bToSf"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 1
+  }
+]

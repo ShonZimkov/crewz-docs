@@ -1,0 +1,253 @@
+[
+  {
+    "id": "bTrtV",
+    "type": "CustomEvent",
+    "name": "bTrtV",
+    "properties": {
+      "event_name": "trigger event flows"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTrtl",
+    "type": "CustomEvent",
+    "name": "bTrtl",
+    "properties": {
+      "event_name": "Display Sharing Modal for Owner/Logged-out User",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTrtn",
+          "param_name": "url"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTqmh0",
+    "type": "ButtonClicked",
+    "name": "bTqmW0",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": {
+            "properties": {
+              "breakpoint_id": "built-in-tablet"
+            },
+            "type": "Breakpoint",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "greater_than",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTqlh0",
+          "name": "Current Page Width"
+        },
+        "type": "PageData",
+        "is_slidable": false
+      },
+      "element_id": "bTqmW0"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTqnB0",
+    "type": "CustomEvent",
+    "name": "bTqnB0",
+    "properties": {
+      "event_name": "Change Copy Button Text",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTqnF0",
+          "param_name": "text"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTqnT0",
+    "type": "CustomEvent",
+    "name": "bTqnT0",
+    "properties": {
+      "event_name": "Create or Find Event Link",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.event",
+          "optional": false,
+          "param_id": "bTqnX0",
+          "param_name": "event"
+        }
+      }
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTqnq0",
+    "type": "CustomEvent",
+    "name": "bTqnq0",
+    "properties": {
+      "event_name": "Display Link & Open Popup",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.referral_link",
+          "optional": false,
+          "param_id": "bTqnr0",
+          "param_name": "Referral Link"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTqoV0",
+    "type": "CustomEvent",
+    "name": "bTqoV0",
+    "properties": {
+      "event_name": "Create or Find Signup Link"
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTqob0",
+    "type": "ButtonClicked",
+    "name": "bTqlm0",
+    "properties": {
+      "element_id": "bTqlm0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTrTD0",
+    "type": "CustomEvent",
+    "name": "bTrTD0",
+    "properties": {
+      "event_name": "Referral Display Sharing Modal with referral link",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.referral_link",
+          "optional": false,
+          "param_id": "bTqnr0",
+          "param_name": "Referral Link"
+        }
+      }
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTrVr1",
+    "type": "ButtonClicked",
+    "name": "bTqmW0",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": {
+            "properties": {
+              "breakpoint_id": "built-in-tablet"
+            },
+            "type": "Breakpoint",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "less_or_equal_than",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTqlh0",
+          "name": "Current Page Width"
+        },
+        "type": "PageData",
+        "is_slidable": false
+      },
+      "element_id": "bTqmW0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTsIP0",
+    "type": "ButtonClicked",
+    "name": "bTsHv0",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": {
+            "properties": {
+              "breakpoint_id": "built-in-tablet"
+            },
+            "type": "Breakpoint",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "less_or_equal_than",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTqlh0",
+          "name": "Current Page Width"
+        },
+        "type": "PageData",
+        "is_slidable": false
+      },
+      "element_id": "bTsHv0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTsIh0",
+    "type": "ButtonClicked",
+    "name": "bTsHv0",
+    "properties": {
+      "condition": {
+        "next": {
+          "args": {
+            "properties": {
+              "breakpoint_id": "built-in-tablet"
+            },
+            "type": "Breakpoint",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "greater_than",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTqlh0",
+          "name": "Current Page Width"
+        },
+        "type": "PageData",
+        "is_slidable": false
+      },
+      "element_id": "bTsHv0"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTsIy0",
+    "type": "CustomEvent",
+    "name": "bTsIy0",
+    "properties": {
+      "event_name": "Shortened Change Copy Button Text",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTqnF0",
+          "param_name": "text"
+        }
+      }
+    },
+    "actionCount": 1
+  }
+]

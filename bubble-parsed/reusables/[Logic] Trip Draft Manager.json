@@ -1,0 +1,341 @@
+{
+  "id": "bTsQe0",
+  "name": "[Logic] Trip Draft Manager",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTsQf0",
+        "param_name": "event ID",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTsQj0",
+        "param_name": "trigger save",
+        "editor_type": "DynamicValue",
+        "default_value": false
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTsQw0",
+        "param_name": "form_data",
+        "editor_type": "DynamicValue"
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTsRN0",
+        "param_name": "last saved form data",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTsRz0"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "4": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTsXN",
+        "param_name": "Load Origin",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTsWL"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "5": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTsXO",
+        "param_name": "Load Destination",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTsWR"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "6": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTsXU",
+        "param_name": "Load Ride Type",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTsWX"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "7": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTsXV",
+        "param_name": "Load Flow Type",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTsWd"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      },
+      "8": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTsXZ",
+        "param_name": "Load Flexible Pickup?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_AAV",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTsWj"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "9": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTsXa",
+        "param_name": "Load Start Date time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_AAV",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTsWp"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "10": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTsXb",
+        "param_name": "Load End Date time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_AAV",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTsWv"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "11": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTsXf",
+        "param_name": "Load Return Stare Date time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_AAV",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTsXB"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "12": {
+        "is_list": false,
+        "btype_id": "date",
+        "optional": true,
+        "param_id": "bTsXg",
+        "param_name": "Load Return End Date time",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_AAV",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTsXH"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "13": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTsjC",
+        "param_name": "Load Return Address",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": "",
+            "1": {
+              "next": {
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTsjJ"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            },
+            "2": ""
+          },
+          "type": "TextExpression"
+        }
+      },
+      "14": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTsuM",
+        "param_name": "Load Free Ride?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "next": {
+                  "properties": {
+                    "formatting_for_true": {
+                      "entries": {
+                        "0": "true"
+                      },
+                      "type": "TextExpression"
+                    },
+                    "formatting_for_false": {
+                      "entries": {
+                        "0": "false"
+                      },
+                      "type": "TextExpression"
+                    }
+                  },
+                  "type": "Message",
+                  "name": "format_boolean",
+                  "is_slidable": true
+                },
+                "type": "Message",
+                "name": "get_AAV",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTsjD"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      }
+    },
+    "min_width_px": 0,
+    "default_width": 200,
+    "min_height_px": 120,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 14,
+  "workflowCount": 7
+}

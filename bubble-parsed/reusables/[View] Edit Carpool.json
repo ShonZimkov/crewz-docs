@@ -1,0 +1,37 @@
+{
+  "id": "bTiBF2",
+  "name": "[View] Edit Carpool",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 2,
+    "element_type": "Group",
+    "group_type": "custom.participation_to_an_event",
+    "order": 62,
+    "row_gap": 15,
+    "use_gap": false,
+    "fit_width": false,
+    "fit_height": true,
+    "min_width_px": 280,
+    "default_width": 480,
+    "min_height_px": 280,
+    "lock_in_editor": true,
+    "padding_bottom": 0,
+    "vert_alignment": "flex-start",
+    "wf_folder_list": {
+      "bTiMf2": "Checkbox Preference",
+      "bTiMm2": "Locations",
+      "bTiMn2": "Tooltips"
+    },
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web",
+    "container_vert_alignment": "flex-start"
+  },
+  "elementCount": 3,
+  "workflowCount": 20
+}

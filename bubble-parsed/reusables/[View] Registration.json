@@ -1,0 +1,62 @@
+{
+  "id": "bTgKR1",
+  "name": "[View] Registration",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "background_style": "none",
+    "fit_width": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTqbp",
+        "param_name": "loading Screen?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTqbq"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      }
+    },
+    "single_width": false,
+    "default_width": 480,
+    "min_height_px": 200,
+    "wf_folder_list": {
+      "bTlio": "Linkedin",
+      "bTvjt": "Overlay (no dependency)",
+      "bTwoI": "Tos Checkbox (no dependecy)",
+      "bTxTJ": "Student Flow (student flow reusable)",
+      "bTzor": "signup selection (no dependency)",
+      "bTzrt": "Work email flow (work flow reuable)",
+      "bUEUC": "[Login page] Login Page App store",
+      "bUFVw": "Country Code (no dependecy)",
+      "bUFVx": "Page Load (trip data preserve + socials dependencies)",
+      "bTgVL0": "Login",
+      "bTgVP0": "Signup (no dependency)",
+      "bTgVQ0": "Verification/Twillio (no dependency)",
+      "bTgXa0": "Navigation",
+      "bTpZd0": "Analytics (no dependecy)",
+      "bTqlB0": "Referrals (signup extended)",
+      "bTvdO1": "Header Back button Navigation",
+      "bTxXq0": "Google SSO (no dependency)"
+    },
+    "element_version": 5,
+    "container_layout": "column",
+    "responsive_version": 1,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 3,
+  "workflowCount": 73
+}

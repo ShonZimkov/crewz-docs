@@ -1,0 +1,34 @@
+{
+  "id": "event_instance",
+  "name": "Event Instance",
+  "display": "Event Instance",
+  "fields": {
+    "title_text": {
+      "display": "Title",
+      "value": "text",
+      "deleted": true
+    },
+    "end_date_date": {
+      "display": "End Date",
+      "value": "date"
+    },
+    "start_date_date": {
+      "display": "Start Date",
+      "value": "date"
+    },
+    "ski_resort__boolean": {
+      "display": "Ski Resort?",
+      "value": "boolean"
+    },
+    "og_event_custom_event": {
+      "display": "OG Event",
+      "value": "custom.event"
+    },
+    "end_after_midnight__boolean": {
+      "display": "End After Midnight?",
+      "value": "boolean",
+      "default_val": false
+    }
+  },
+  "privacy_rules": {}
+}

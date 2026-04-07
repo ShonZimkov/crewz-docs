@@ -1,0 +1,47 @@
+{
+  "id": "message",
+  "name": "Message",
+  "display": "Message",
+  "fields": {
+    "sender_user": {
+      "display": "Sender",
+      "value": "user"
+    },
+    "content_text": {
+      "display": "Content",
+      "value": "text"
+    },
+    "recipient_user": {
+      "display": "Recipient",
+      "value": "user"
+    },
+    "read_by_list_user": {
+      "display": "Read by",
+      "value": "list.user"
+    },
+    "carpool_message__boolean": {
+      "display": "Carpool message? - deleted",
+      "value": "boolean",
+      "deleted": true,
+      "default_val": false
+    },
+    "convo_custom_conversation": {
+      "display": "Convo",
+      "value": "custom.conversation"
+    },
+    "related_trip_card_message_custom_message": {
+      "display": "Related Trip Card Message",
+      "value": "custom.message"
+    },
+    "linked_carpool_custom_participation_to_an_event": {
+      "display": "Linked carpool - deleted",
+      "value": "custom.participation_to_an_event",
+      "deleted": true
+    },
+    "linked_carpools_list_custom_participation_to_an_event": {
+      "display": "Linked carpools",
+      "value": "list.custom.participation_to_an_event"
+    }
+  },
+  "privacy_rules": {}
+}

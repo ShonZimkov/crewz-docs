@@ -1,0 +1,155 @@
+{
+  "id": "event",
+  "name": "Event",
+  "display": "Event",
+  "fields": {
+    "date_date": {
+      "display": "Date",
+      "value": "date"
+    },
+    "name_text": {
+      "display": "Name",
+      "value": "text"
+    },
+    "time_date": {
+      "display": "Time - deleted",
+      "value": "date",
+      "deleted": true
+    },
+    "owner_user": {
+      "display": "Owner",
+      "value": "user"
+    },
+    "tz_id_text": {
+      "display": "TZ ID",
+      "value": "text",
+      "deleted": false
+    },
+    "image_image": {
+      "display": "Image",
+      "value": "image",
+      "default_val": "//ee34cf7f879e87a84818f59fe119123d.cdn.bubble.io/f1759475397022x628246718743641600/image%20%2814%29.png"
+    },
+    "tz_short_text": {
+      "display": "TZ short",
+      "value": "text",
+      "deleted": false
+    },
+    "from_time_date": {
+      "display": "From time ",
+      "value": "date"
+    },
+    "organizer_text": {
+      "display": "Organizer",
+      "value": "text"
+    },
+    "end_time_number": {
+      "display": "End Time - deleted",
+      "value": "number",
+      "deleted": true
+    },
+    "event_link_text": {
+      "display": "Event Link",
+      "value": "text"
+    },
+    "private_boolean": {
+      "display": "Private? - deleted",
+      "value": "boolean",
+      "deleted": true
+    },
+    "searchable_text": {
+      "display": "Searchable Text",
+      "value": "text"
+    },
+    "venue_name_text": {
+      "display": "Venue Name",
+      "value": "text"
+    },
+    "description_text": {
+      "display": "Description",
+      "value": "text"
+    },
+    "platform_id_text": {
+      "display": "Platform ID",
+      "value": "text"
+    },
+    "to_time_api_date": {
+      "display": "To time ",
+      "value": "date"
+    },
+    "verified_boolean": {
+      "display": "Verified?",
+      "value": "boolean"
+    },
+    "cancelled_boolean": {
+      "display": "Cancelled",
+      "value": "boolean",
+      "default_val": false
+    },
+    "participants_user": {
+      "display": "Participants - deleted",
+      "value": "user",
+      "deleted": true
+    },
+    "ski_resort__boolean": {
+      "display": "Ski Resort?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "to_time_option_time": {
+      "display": "To Time - deleted",
+      "value": "option.time",
+      "deleted": true
+    },
+    "university__boolean": {
+      "display": "University?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "from_time_option_time": {
+      "display": "From Time - deleted",
+      "value": "option.time",
+      "deleted": true
+    },
+    "participants_list_user": {
+      "display": "Participants",
+      "value": "list.user"
+    },
+    "multi_day_event__boolean": {
+      "display": "Multi-day Event?",
+      "value": "boolean",
+      "default_val": false
+    },
+    "address_geographic_address": {
+      "display": "Address",
+      "value": "geographic_address"
+    },
+    "event_short_sharing_link_text": {
+      "display": "Event short sharing link",
+      "value": "text"
+    },
+    "event_type_option_os_event_type": {
+      "display": "Event Type",
+      "value": "option.os_event_type",
+      "default_val": "public"
+    },
+    "tags_list_custom_event_category": {
+      "display": "Tags",
+      "value": "list.custom.event_category"
+    },
+    "participations_custom_participation_to_an_event": {
+      "display": "Participations - deleted",
+      "value": "custom.participation_to_an_event",
+      "deleted": true
+    },
+    "event_organizer_referral_link_custom_referral_link": {
+      "display": "Event Organizer Referral Link",
+      "value": "custom.referral_link"
+    },
+    "participations_list_custom_participation_to_an_event": {
+      "display": "Participations",
+      "value": "list.custom.participation_to_an_event"
+    }
+  },
+  "privacy_rules": {}
+}

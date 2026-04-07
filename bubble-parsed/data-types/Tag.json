@@ -1,0 +1,16 @@
+{
+  "id": "event_category",
+  "name": "Tag",
+  "display": "Tag",
+  "fields": {
+    "tag_text": {
+      "display": "Tag",
+      "value": "text"
+    },
+    "category_option_os_tag_category": {
+      "display": "Category",
+      "value": "option.os_tag_category"
+    }
+  },
+  "privacy_rules": {}
+}

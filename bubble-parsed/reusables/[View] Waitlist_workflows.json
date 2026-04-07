@@ -1,0 +1,11 @@
+[
+  {
+    "id": "bTgsb",
+    "type": "ButtonClicked",
+    "name": "bTgsP",
+    "properties": {
+      "element_id": "bTgsP"
+    },
+    "actionCount": 1
+  }
+]

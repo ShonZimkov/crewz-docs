@@ -1,0 +1,47 @@
+[
+  {
+    "id": "bUCIb",
+    "type": "ButtonClicked",
+    "name": "bUCHn",
+    "properties": {
+      "element_id": "bUCHn"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUCIj",
+    "type": "CustomEvent",
+    "name": "bUCIj",
+    "properties": {
+      "event_name": "check inputs valid",
+      "return_types": {
+        "0": {
+          "display": "valid?",
+          "is_list": false,
+          "btype_id": "boolean",
+          "optional": false,
+          "return_id": "bUCIn"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUCyz",
+    "type": "InputChanged",
+    "name": "bUCGB",
+    "properties": {
+      "element_id": "bUCGB"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bUCzL",
+    "type": "InputChanged",
+    "name": "bUCGN",
+    "properties": {
+      "element_id": "bUCGN"
+    },
+    "actionCount": 1
+  }
+]

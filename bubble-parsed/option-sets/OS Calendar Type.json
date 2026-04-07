@@ -1,0 +1,14 @@
+{
+  "id": "calendar_type",
+  "name": "OS Calendar Type",
+  "display": "OS Calendar Type",
+  "attributes": {
+    "time": {
+      "display": "time - deleted",
+      "value": "date",
+      "deleted": true,
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

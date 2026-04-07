@@ -1,0 +1,32 @@
+{
+  "id": "bUCjE",
+  "name": "[Display] Empty State",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 10,
+    "element_type": "Group",
+    "order": 4,
+    "row_gap": 16,
+    "use_gap": true,
+    "fit_width": false,
+    "fit_height": true,
+    "padding_top": 16,
+    "min_width_px": 40,
+    "padding_left": 16,
+    "default_width": 400,
+    "min_height_px": 40,
+    "padding_right": 16,
+    "padding_bottom": 16,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web",
+    "container_vert_alignment": "center"
+  },
+  "elementCount": 2,
+  "workflowCount": 1
+}

@@ -1,0 +1,42 @@
+{
+  "id": "___referral_ledger",
+  "name": "💰 Referral Ledger",
+  "display": "💰 Referral Ledger",
+  "fields": {
+    "referee_user": {
+      "display": "Referee",
+      "value": "user"
+    },
+    "referrer_user": {
+      "display": "Referrer",
+      "value": "user"
+    },
+    "amount_cents_number": {
+      "display": "Amount Cents",
+      "value": "number"
+    },
+    "qualifying_event_text": {
+      "display": "Qualifying Event - deleted",
+      "value": "text",
+      "deleted": true
+    },
+    "kind_option_os_referral_kind": {
+      "display": "Kind",
+      "value": "option.os_referral_kind",
+      "default_val": "credit"
+    },
+    "amount_cents__referee__number": {
+      "display": "Amount Cents (Referee)",
+      "value": "number"
+    },
+    "status_option_os_referral_status": {
+      "display": "Status",
+      "value": "option.os_referral_status"
+    },
+    "qualifying_event_option_os_referral_qualifying_event": {
+      "display": "Trigger Event",
+      "value": "option.os_referral_qualifying_event"
+    }
+  },
+  "privacy_rules": {}
+}

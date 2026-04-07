@@ -1,0 +1,24 @@
+{
+  "id": "bTkSG1",
+  "name": "[Element] Profile picture",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "border_roundness": 360,
+    "element_type": "Group",
+    "group_type": "user",
+    "background_style": "bgcolor",
+    "bgcolor": "var(--color_bTHBQ_default)",
+    "fit_width": true,
+    "single_width": false,
+    "default_width": 200,
+    "min_height_px": 200,
+    "element_version": 5,
+    "container_layout": "column",
+    "responsive_version": 1,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 1,
+  "workflowCount": 0
+}

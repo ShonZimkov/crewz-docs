@@ -1,0 +1,13 @@
+{
+  "id": "os_how_it_works_images",
+  "name": "OS How it works images",
+  "display": "OS How it works images",
+  "attributes": {
+    "url": {
+      "display": "url",
+      "value": "text",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

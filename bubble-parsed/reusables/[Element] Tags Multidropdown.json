@@ -1,0 +1,51 @@
+{
+  "id": "bTpdy0",
+  "name": "[Element] Tags Multidropdown",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "background_style": "none",
+    "fit_width": true,
+    "parameters": {
+      "0": {
+        "is_list": true,
+        "btype_id": "custom.event_category",
+        "optional": true,
+        "param_id": "bTpeF0",
+        "param_name": "tags",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": true,
+        "btype_id": "custom.event_category",
+        "optional": true,
+        "param_id": "bTpfM0",
+        "param_name": "output tags",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_list_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTpfF0"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      }
+    },
+    "single_width": false,
+    "default_width": 480,
+    "min_height_px": 200,
+    "element_version": 5,
+    "container_layout": "column",
+    "responsive_version": 1,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 3,
+  "workflowCount": 0
+}

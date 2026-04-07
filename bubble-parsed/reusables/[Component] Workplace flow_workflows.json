@@ -1,0 +1,130 @@
+[
+  {
+    "id": "bTxPP",
+    "type": "ButtonClicked",
+    "name": "bTzpR",
+    "properties": {
+      "element_id": "bTzpR"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxPa",
+    "type": "ButtonClicked",
+    "name": "bTzpb",
+    "properties": {
+      "element_id": "bTzpb"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxPg",
+    "type": "ButtonClicked",
+    "name": "bTzph",
+    "properties": {
+      "element_id": "bTzph"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTxQE",
+    "type": "CustomEvent",
+    "name": "bTxQE",
+    "properties": {
+      "event_name": "send verification code",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "text",
+          "optional": false,
+          "param_id": "bTxQF",
+          "param_name": "email"
+        }
+      }
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTxSH",
+    "type": "ConditionTrue",
+    "name": "bTxSH",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "right__boolean",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_group_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTzpn"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTxUr",
+    "type": "ButtonClicked",
+    "name": "bTzqA",
+    "properties": {
+      "element_id": "bTzqA"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxzf",
+    "type": "ConditionTrue",
+    "name": "bTxzf",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "next": {
+                    "type": "Message",
+                    "name": "is_true",
+                    "is_slidable": false
+                  },
+                  "type": "Message",
+                  "name": "custom.done__",
+                  "is_slidable": false
+                },
+                "properties": {
+                  "element_id": "bTzpp"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "and_",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "is_true",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "custom.start__",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTzpp"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 4
+  }
+]

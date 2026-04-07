@@ -1,0 +1,37 @@
+{
+  "id": "bTpJX0",
+  "name": "[Popup - App] Info Popup",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "floating_reference": "top",
+    "element_type": "FloatingGroup",
+    "bgcolor": "var(--color_bTglR_default)",
+    "row_gap": 20,
+    "use_gap": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "option.os_info_bottom_popup",
+        "optional": false,
+        "param_id": "bTpJt0",
+        "param_name": "OS Info Popup",
+        "editor_type": "DynamicValue"
+      }
+    },
+    "padding_top": 15,
+    "min_width_px": 300,
+    "padding_left": 0,
+    "default_width": 200,
+    "min_height_px": 400,
+    "padding_right": 0,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web",
+    "container_vert_alignment": "center",
+    "floating_reference_horizontal_resp": "center"
+  },
+  "elementCount": 1,
+  "workflowCount": 1
+}

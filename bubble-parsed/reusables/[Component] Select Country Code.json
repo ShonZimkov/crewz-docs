@@ -1,0 +1,24 @@
+{
+  "id": "bTPom",
+  "name": "[Component] Select Country Code",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "floating_reference": "top",
+    "element_type": "FloatingGroup",
+    "background_style": "bgcolor",
+    "bgcolor": "var(--color_bTGzq_default)",
+    "row_gap": 20,
+    "use_gap": true,
+    "min_width_px": 375,
+    "default_width": 200,
+    "min_height_px": 600,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web",
+    "floating_reference_horizontal_resp": "center"
+  },
+  "elementCount": 2,
+  "workflowCount": 4
+}

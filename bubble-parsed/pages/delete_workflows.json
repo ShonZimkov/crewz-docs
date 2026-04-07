@@ -1,0 +1,17 @@
+[
+  {
+    "id": "bUDUw",
+    "type": "ButtonClicked",
+    "name": "bUDUf",
+    "properties": {
+      "element_id": "bUDUf"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bUDVJ",
+    "type": "LoggedOut",
+    "name": "bUDVJ",
+    "actionCount": 1
+  }
+]

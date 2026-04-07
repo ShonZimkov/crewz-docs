@@ -1,0 +1,100 @@
+[
+  {
+    "id": "bTVJq",
+    "type": "ButtonClicked",
+    "name": "bTcAt2",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_empty",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "stripe_payment_method_id_text",
+          "is_slidable": false
+        },
+        "type": "CurrentUser",
+        "is_slidable": false
+      },
+      "element_id": "bTcAt2"
+    },
+    "actionCount": 18
+  },
+  {
+    "id": "bTjck",
+    "type": "ButtonClicked",
+    "name": "bTcAt2",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_not_empty",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "stripe_payment_method_id_text",
+          "is_slidable": false
+        },
+        "type": "CurrentUser",
+        "is_slidable": false
+      },
+      "element_id": "bTcAt2"
+    },
+    "actionCount": 18
+  },
+  {
+    "id": "bTslR",
+    "type": "CustomEvent",
+    "name": "bTslR",
+    "properties": {
+      "event_name": "Invite Accepted posthog trip funnel #5",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bTskR",
+          "param_name": "offer"
+        },
+        "1": {
+          "is_list": false,
+          "btype_id": "custom.participation_to_an_event",
+          "optional": false,
+          "param_id": "bTskX",
+          "param_name": "participation"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTsor",
+    "type": "CustomEvent",
+    "name": "bTsor",
+    "properties": {
+      "event_name": "post hog payment event (copy)",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bTsoX",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTpUC0",
+    "type": "ButtonClicked",
+    "name": "bTpDW",
+    "properties": {
+      "element_id": "bTpDW"
+    },
+    "actionCount": 1
+  }
+]

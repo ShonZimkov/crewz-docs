@@ -1,0 +1,65 @@
+[
+  {
+    "id": "bTjBS",
+    "type": "ButtonClicked",
+    "name": "bTqGS1",
+    "properties": {
+      "element_id": "bTqGS1"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTqHT1",
+    "type": "CustomEvent",
+    "name": "bTqHT1",
+    "properties": {
+      "event_name": "Open Popup",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.conversation",
+          "optional": false,
+          "param_id": "bTqHZ1",
+          "param_name": "conversation"
+        }
+      }
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTqKH1",
+    "type": "ButtonClicked",
+    "name": "bTqJp1",
+    "properties": {
+      "element_id": "bTqJp1"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTqKP1",
+    "type": "ButtonClicked",
+    "name": "bTqHy1",
+    "properties": {
+      "element_id": "bTqHy1"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTqKa1",
+    "type": "ButtonClicked",
+    "name": "bTqHI1",
+    "properties": {
+      "element_id": "bTqHI1"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTqKn1",
+    "type": "ButtonClicked",
+    "name": "bTqHx1",
+    "properties": {
+      "element_id": "bTqHx1"
+    },
+    "actionCount": 3
+  }
+]

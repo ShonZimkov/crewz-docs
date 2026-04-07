@@ -1,0 +1,13 @@
+{
+  "id": "riding_preference",
+  "name": "OS Riding Preference",
+  "display": "OS Riding Preference",
+  "attributes": {
+    "url": {
+      "display": "url",
+      "value": "text",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}

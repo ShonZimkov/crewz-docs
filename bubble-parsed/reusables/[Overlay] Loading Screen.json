@@ -1,0 +1,31 @@
+{
+  "id": "bTdYu",
+  "name": "[Overlay] Loading Screen",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "FloatingGroup",
+    "row_gap": 16,
+    "use_gap": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTqhH",
+        "param_name": "register confirmation?",
+        "editor_type": "DynamicValue"
+      }
+    },
+    "min_width_px": 0,
+    "default_width": 480,
+    "min_height_px": 600,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web",
+    "container_vert_alignment": "center"
+  },
+  "elementCount": 2,
+  "workflowCount": 0
+}

@@ -1,0 +1,24 @@
+{
+  "id": "country_code",
+  "name": "Country Code",
+  "display": "Country Code",
+  "fields": {
+    "code_number": {
+      "display": "code",
+      "value": "number"
+    },
+    "country_text": {
+      "display": "country",
+      "value": "text"
+    },
+    "featured_boolean": {
+      "display": "Featured",
+      "value": "boolean"
+    },
+    "country_iso_code_text": {
+      "display": "Country ISO Code",
+      "value": "text"
+    }
+  },
+  "privacy_rules": {}
+}

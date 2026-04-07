@@ -1,0 +1,19 @@
+{
+  "id": "bTlPN0",
+  "name": "[Display] User Chip",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "group_type": "user",
+    "background_style": "none",
+    "min_width_px": 0,
+    "default_width": 200,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 1,
+  "workflowCount": 0
+}

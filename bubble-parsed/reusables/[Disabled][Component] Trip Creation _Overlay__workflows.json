@@ -1,0 +1,210 @@
+[
+  {
+    "id": "bTuyd",
+    "type": "1581095540181x938333534159634400-AGg",
+    "name": "bUAUT",
+    "properties": {
+      "element_id": "bUAUT",
+      "wf_folder": "bTurV0"
+    },
+    "actionCount": 6
+  },
+  {
+    "id": "bTuzD",
+    "type": "1488796042609x768734193128308700-AAX",
+    "name": "bUAWF",
+    "properties": {
+      "element_id": "bUAWF",
+      "wf_folder": "bTurV0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTvyV",
+    "type": "1488796042609x768734193128308700-AAX",
+    "name": "bUAWJ",
+    "properties": {
+      "element_id": "bUAWJ",
+      "wf_folder": "bTunV0"
+    },
+    "actionCount": 6
+  },
+  {
+    "id": "bTzIW",
+    "type": "CustomEvent",
+    "name": "bTzIW",
+    "properties": {
+      "event_name": "set date",
+      "wf_folder": "bTzfC",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.event",
+          "optional": false,
+          "param_id": "bTzIc",
+          "param_name": "event"
+        },
+        "1": {
+          "is_list": false,
+          "btype_id": "date",
+          "optional": false,
+          "param_id": "bTzcD",
+          "param_name": "date"
+        },
+        "2": {
+          "is_list": false,
+          "btype_id": "boolean",
+          "optional": true,
+          "param_id": "bTzhY",
+          "param_name": "first?"
+        }
+      }
+    },
+    "actionCount": 7
+  },
+  {
+    "id": "bTzdz",
+    "type": "ButtonClicked",
+    "name": "bUAUM",
+    "properties": {
+      "element_id": "bUAUM",
+      "wf_folder": "bTzfC"
+    },
+    "actionCount": 3
+  },
+  {
+    "id": "bTzer",
+    "type": "ConditionTrue",
+    "name": "bTzer",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_not_empty",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bUAVt"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time",
+      "wf_folder": "bTzfC"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTzhN",
+    "type": "ButtonClicked",
+    "name": "bUAVn",
+    "properties": {
+      "element_id": "bUAVn"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTzjV",
+    "type": "ButtonClicked",
+    "name": "bUAVz",
+    "properties": {
+      "element_id": "bUAVz"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTtsi0",
+    "type": "ButtonClicked",
+    "name": "bUAUx",
+    "properties": {
+      "element_id": "bUAUx",
+      "wf_folder": "bTtrg0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTtvD0",
+    "type": "ButtonClicked",
+    "name": "bUAUe",
+    "properties": {
+      "element_id": "bUAUe",
+      "wf_folder": "bTtvE0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTunb0",
+    "type": "CustomEvent",
+    "name": "bTunb0",
+    "properties": {
+      "event_name": "trigger trip creation",
+      "wf_folder": "bTunV0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTunm0",
+    "type": "1581095540181x938333534159634400-AGg",
+    "name": "bUAUX",
+    "properties": {
+      "element_id": "bUAUX",
+      "wf_folder": "bTunV0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTuoF0",
+    "type": "1581095540181x938333534159634400-AAI",
+    "name": "bUAWL",
+    "properties": {
+      "element_id": "bUAWL",
+      "wf_folder": "bTunV0"
+    },
+    "actionCount": 4
+  },
+  {
+    "id": "bTuoL0",
+    "type": "ButtonClicked",
+    "name": "bUAUw",
+    "properties": {
+      "element_id": "bUAUw",
+      "wf_folder": "bTtrg0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTuqT0",
+    "type": "CustomEvent",
+    "name": "bTuqT0",
+    "properties": {
+      "event_name": "trigger trip check",
+      "wf_folder": "bTunV0"
+    },
+    "actionCount": 2
+  },
+  {
+    "id": "bTuqh0",
+    "type": "1581095540181x938333534159634400-AGg",
+    "name": "bUAUY",
+    "properties": {
+      "element_id": "bUAUY",
+      "wf_folder": "bTunV0"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTuqx0",
+    "type": "1581095540181x938333534159634400-AAI",
+    "name": "bUAWP",
+    "properties": {
+      "element_id": "bUAWP",
+      "wf_folder": "bTunV0"
+    },
+    "actionCount": 1
+  }
+]

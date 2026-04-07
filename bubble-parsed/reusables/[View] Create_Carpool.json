@@ -1,0 +1,114 @@
+{
+  "id": "bTdrY4",
+  "name": "[View] Create_Carpool",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 2,
+    "element_type": "Group",
+    "group_type": "custom.event",
+    "order": 15,
+    "row_gap": 0,
+    "use_gap": true,
+    "fit_width": false,
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTppP0",
+        "param_name": "recurring screen?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "custom.showrecurringtrip__",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTdrX4"
+          },
+          "type": "GetElement",
+          "is_slidable": false,
+          "moved_to_top": true
+        }
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "boolean",
+        "optional": true,
+        "param_id": "bTrOp1",
+        "param_name": "individual days View?",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTrOq1"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTwYj1",
+        "param_name": "Confirm Trip Details Popup Text",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "entries": {
+            "0": {
+              "next": {
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTwYd1"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            }
+          },
+          "type": "TextExpression"
+        }
+      }
+    },
+    "min_width_px": 280,
+    "default_width": 1200,
+    "min_height_px": 280,
+    "lock_in_editor": true,
+    "vert_alignment": "flex-start",
+    "wf_folder_list": {
+      "bTpnV": "Confirm Trip Popup",
+      "bTpqE": "Recurring",
+      "bTrJs": "Recurring - Roundtrip",
+      "bTvNj": "Multi-day event view",
+      "bTwrz": "Overlay Popups",
+      "bTxoj": "Privacy",
+      "bTeIL4": "Creation Flow (NEW)",
+      "bTeJS4": "Toggles",
+      "bTeJT4": "Tooltips",
+      "bTeJX4": "Locations",
+      "bTejv0": "Trigger UX",
+      "bTrzT1": "Free Trip",
+      "bTsSQ0": "Draft Manager"
+    },
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web",
+    "container_vert_alignment": "flex-start"
+  },
+  "elementCount": 4,
+  "workflowCount": 84
+}

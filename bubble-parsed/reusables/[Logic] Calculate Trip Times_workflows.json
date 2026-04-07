@@ -1,0 +1,81 @@
+[
+  {
+    "id": "bTkTa1",
+    "type": "ConditionTrue",
+    "name": "bTkTa1",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "args": {
+              "next": {
+                "type": "Message",
+                "name": "get_group_data",
+                "is_slidable": false
+              },
+              "properties": {
+                "element_id": "bTpUZ"
+              },
+              "type": "GetElement",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "and_",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "is_visible",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTkYf1"
+        },
+        "type": "ThisElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTkUo1",
+    "type": "CustomEvent",
+    "name": "bTkUo1",
+    "properties": {
+      "event_name": "calculate trip times",
+      "breakpoint": false,
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.participation_to_an_event",
+          "optional": false,
+          "param_id": "bTcMP1",
+          "param_name": "Driver"
+        },
+        "1": {
+          "is_list": false,
+          "btype_id": "custom.participation_to_an_event",
+          "optional": false,
+          "param_id": "bTcMT1",
+          "param_name": "Rider"
+        },
+        "2": {
+          "is_list": false,
+          "btype_id": "date",
+          "optional": false,
+          "param_id": "bTkYL1",
+          "param_name": "Pickup start time"
+        },
+        "3": {
+          "is_list": false,
+          "btype_id": "date",
+          "optional": false,
+          "param_id": "bTkYM1",
+          "param_name": "Pickup end time"
+        }
+      },
+      "workflow_disabled": false
+    },
+    "actionCount": 12
+  }
+]

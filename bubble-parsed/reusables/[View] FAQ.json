@@ -1,0 +1,30 @@
+{
+  "id": "bTrZQ",
+  "name": "[View] FAQ",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 10,
+    "element_type": "Group",
+    "order": 16,
+    "row_gap": 30,
+    "use_gap": true,
+    "fit_width": false,
+    "fit_height": true,
+    "padding_top": 0,
+    "min_width_px": 40,
+    "padding_left": 15,
+    "default_width": 200,
+    "min_height_px": 400,
+    "padding_right": 15,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 2,
+  "workflowCount": 2
+}

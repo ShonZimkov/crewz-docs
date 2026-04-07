@@ -1,0 +1,139 @@
+[
+  {
+    "id": "bTmMn",
+    "type": "ButtonClicked",
+    "name": "bTmMD",
+    "properties": {
+      "element_id": "bTmMD"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTmMu",
+    "type": "CustomEvent",
+    "name": "bTmMu",
+    "properties": {
+      "event_name": "Navigate to trip details",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.participation_to_an_event",
+          "optional": false,
+          "param_id": "bTjWR0",
+          "param_name": "carpool"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTqzB",
+    "type": "ButtonClicked",
+    "name": "bTqyt",
+    "properties": {
+      "element_id": "bTqyt"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxAJ",
+    "type": "CustomEvent",
+    "name": "bTxAJ",
+    "properties": {
+      "event_name": "Navigate to profile from chat",
+      "wf_folder": "bTxBP",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "user",
+          "optional": false,
+          "param_id": "bTxAN",
+          "param_name": "user"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxAV",
+    "type": "ButtonClicked",
+    "name": "bTmjV0",
+    "properties": {
+      "element_id": "bTmjV0",
+      "wf_folder": "bTxBP"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxAn",
+    "type": "ButtonClicked",
+    "name": "bTxAb",
+    "properties": {
+      "element_id": "bTxAb",
+      "wf_folder": "bTxBP"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxAy",
+    "type": "ButtonClicked",
+    "name": "bTmik0",
+    "properties": {
+      "element_id": "bTmik0",
+      "wf_folder": "bTxBP"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTxBJ",
+    "type": "ButtonClicked",
+    "name": "bTmjP0",
+    "properties": {
+      "element_id": "bTmjP0",
+      "wf_folder": "bTxBP"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTmjH0",
+    "type": "ConditionTrue",
+    "name": "bTmjH0",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "next": {
+              "args": {
+                "next": {
+                  "type": "Message",
+                  "name": "custom.messages_counter_"
+                },
+                "properties": {
+                  "element_id": "bTmLf"
+                },
+                "type": "GetElement",
+                "is_slidable": false
+              },
+              "type": "Message",
+              "name": "not_equals",
+              "is_slidable": false
+            },
+            "type": "Message",
+            "name": "count",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "get_list_data",
+          "is_slidable": false
+        },
+        "properties": {
+          "element_id": "bTmLh"
+        },
+        "type": "GetElement",
+        "is_slidable": false
+      },
+      "run_when": "every_time"
+    },
+    "actionCount": 2
+  }
+]

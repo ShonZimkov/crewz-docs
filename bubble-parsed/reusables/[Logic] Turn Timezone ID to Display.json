@@ -1,0 +1,60 @@
+{
+  "id": "bUDPm",
+  "name": "[Logic] Turn Timezone ID to Display",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "background_style": "none",
+    "fit_width": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bUDQc",
+        "param_name": "13px",
+        "editor_type": "Checkbox"
+      },
+      "1": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bUDQd",
+        "param_name": "bold?",
+        "editor_type": "Checkbox"
+      },
+      "2": {
+        "is_list": false,
+        "btype_id": "custom.event",
+        "optional": true,
+        "param_id": "bUEXZ0",
+        "param_name": "Event",
+        "editor_type": "DynamicValue"
+      },
+      "3": {
+        "is_list": false,
+        "btype_id": "custom.participation_to_an_event",
+        "optional": true,
+        "param_id": "bUEXa0",
+        "param_name": "Trip",
+        "editor_type": "DynamicValue"
+      },
+      "4": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bUEZM0",
+        "param_name": "Trip's Destination?",
+        "editor_type": "Checkbox"
+      }
+    },
+    "single_width": false,
+    "default_width": 200,
+    "min_height_px": 200,
+    "element_version": 5,
+    "container_layout": "column",
+    "responsive_version": 1,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 1,
+  "workflowCount": 2
+}

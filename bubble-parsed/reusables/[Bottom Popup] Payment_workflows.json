@@ -1,0 +1,100 @@
+[
+  {
+    "id": "bTVJq",
+    "type": "ButtonClicked",
+    "name": "bTVJF",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_empty",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "stripe_payment_method_id_text",
+          "is_slidable": false
+        },
+        "type": "CurrentUser",
+        "is_slidable": false
+      },
+      "element_id": "bTVJF"
+    },
+    "actionCount": 14
+  },
+  {
+    "id": "bTpDQ",
+    "type": "ButtonClicked",
+    "name": "bTpCt",
+    "properties": {
+      "element_id": "bTpCt"
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTskv",
+    "type": "CustomEvent",
+    "name": "bTskv",
+    "properties": {
+      "event_name": "Invite Sent posthog trip funnel #5 ",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bTskR",
+          "param_name": "offer"
+        },
+        "1": {
+          "is_list": false,
+          "btype_id": "custom.participation_to_an_event",
+          "optional": false,
+          "param_id": "bTskX",
+          "param_name": "participation"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTsoN",
+    "type": "CustomEvent",
+    "name": "bTsoN",
+    "properties": {
+      "event_name": "post hog payment event",
+      "parameters": {
+        "0": {
+          "is_list": false,
+          "btype_id": "custom.offers_for_participation",
+          "optional": false,
+          "param_id": "bTsoX",
+          "param_name": "offer"
+        }
+      }
+    },
+    "actionCount": 1
+  },
+  {
+    "id": "bTjdz0",
+    "type": "ButtonClicked",
+    "name": "bTVJF",
+    "properties": {
+      "condition": {
+        "next": {
+          "next": {
+            "type": "Message",
+            "name": "is_not_empty",
+            "is_slidable": false
+          },
+          "type": "Message",
+          "name": "stripe_payment_method_id_text",
+          "is_slidable": false
+        },
+        "type": "CurrentUser",
+        "is_slidable": false
+      },
+      "element_id": "bTVJF"
+    },
+    "actionCount": 14
+  }
+]

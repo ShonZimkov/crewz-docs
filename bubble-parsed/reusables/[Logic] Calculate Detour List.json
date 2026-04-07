@@ -1,0 +1,101 @@
+{
+  "id": "bTpfw0",
+  "name": "[Logic] Calculate Detour List",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "custom.participation_to_an_event",
+        "optional": false,
+        "param_id": "bTpgC",
+        "param_name": "trip",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": true,
+        "btype_id": "custom.participation_to_an_event",
+        "optional": false,
+        "param_id": "bTpgD",
+        "param_name": "Best Matches (RIDER)",
+        "editor_type": "DynamicValue"
+      },
+      "2": {
+        "is_list": true,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTpgH",
+        "param_name": "output text list (RIDER)",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_list_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTphF"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "3": {
+        "is_list": true,
+        "btype_id": "custom.participation_to_an_event",
+        "optional": false,
+        "param_id": "bTpgm",
+        "param_name": "Best Matches (Driver)",
+        "editor_type": "DynamicValue"
+      },
+      "4": {
+        "is_list": true,
+        "btype_id": "text",
+        "optional": true,
+        "param_id": "bTpgn",
+        "param_name": "output text list (Driver)",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_list_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTphL"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "5": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": false,
+        "param_id": "bTpiN",
+        "param_name": "outside view RIDER",
+        "editor_type": "DynamicValue"
+      },
+      "6": {
+        "is_list": false,
+        "btype_id": "text",
+        "optional": false,
+        "param_id": "bTpiR",
+        "long_text": false,
+        "param_name": "outside view DRIVER",
+        "editor_type": "DynamicValue"
+      }
+    },
+    "min_width_px": 0,
+    "default_width": 200,
+    "min_height_px": 200,
+    "element_version": 5,
+    "container_layout": "column",
+    "custom_element_platform": "web"
+  },
+  "elementCount": 12,
+  "workflowCount": 6
+}

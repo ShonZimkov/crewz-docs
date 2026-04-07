@@ -1,0 +1,73 @@
+{
+  "id": "bTyjb",
+  "name": "[Component] Trip Privacy",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 280,
+    "width": 280,
+    "zindex": 23,
+    "border_color": "var(--color_bTHBV_default)",
+    "border_roundness": 5,
+    "element_type": "Group",
+    "group_type": "custom.participation_to_an_event",
+    "background_style": "bgcolor",
+    "border_style": "solid",
+    "order": 50,
+    "row_gap": 16,
+    "use_gap": true,
+    "fit_width": false,
+    "fit_height": true,
+    "parameters": {
+      "0": {
+        "is_list": false,
+        "btype_id": "custom.event",
+        "optional": true,
+        "param_id": "bTymD",
+        "param_name": "event",
+        "editor_type": "DynamicValue"
+      },
+      "1": {
+        "is_list": false,
+        "btype_id": "option.trip_privacy_settings",
+        "optional": true,
+        "param_id": "bTymH",
+        "param_name": "chosen privacy settings",
+        "editor_type": "DynamicValue",
+        "default_value": {
+          "next": {
+            "type": "Message",
+            "name": "get_group_data",
+            "is_slidable": false
+          },
+          "properties": {
+            "element_id": "bTylw"
+          },
+          "type": "GetElement",
+          "is_slidable": false
+        }
+      },
+      "2": {
+        "is_list": false,
+        "optional": true,
+        "param_id": "bUATv",
+        "param_name": "inside multi-day",
+        "editor_type": "Checkbox"
+      }
+    },
+    "padding_top": 16,
+    "min_width_px": 40,
+    "padding_left": 16,
+    "default_width": 480,
+    "min_height_px": 40,
+    "padding_right": 16,
+    "padding_bottom": 16,
+    "element_version": 5,
+    "horiz_alignment": "flex-start",
+    "container_layout": "column",
+    "responsive_version": 1,
+    "collapse_when_hidden": true,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 4,
+  "workflowCount": 5
+}

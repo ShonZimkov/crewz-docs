@@ -1,0 +1,22 @@
+{
+  "id": "bTrAl",
+  "name": "[Element] Menu Recurring Trip",
+  "type": "CustomDefinition",
+  "properties": {
+    "height": 200,
+    "width": 200,
+    "element_type": "Group",
+    "group_type": "custom.recurring_trip",
+    "background_style": "none",
+    "fit_width": true,
+    "single_width": false,
+    "default_width": 200,
+    "min_height_px": 200,
+    "element_version": 5,
+    "container_layout": "column",
+    "responsive_version": 1,
+    "custom_element_platform": "web"
+  },
+  "elementCount": 4,
+  "workflowCount": 9
+}

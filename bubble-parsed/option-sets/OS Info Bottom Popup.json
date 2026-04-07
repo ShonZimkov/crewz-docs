@@ -1,0 +1,18 @@
+{
+  "id": "os_info_bottom_popup",
+  "name": "OS Info Bottom Popup",
+  "display": "OS Info Bottom Popup",
+  "attributes": {
+    "text": {
+      "display": "Text",
+      "value": "text",
+      "creation_source": "editor"
+    },
+    "title": {
+      "display": "Title",
+      "value": "text",
+      "creation_source": "editor"
+    }
+  },
+  "options": {}
+}
